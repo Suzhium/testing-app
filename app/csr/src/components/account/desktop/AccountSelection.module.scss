@@ -1,0 +1,52 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+
+.accountSelection {
+    &__title {
+        color: $gray-dark;
+        font-size: 28px;
+        font-weight: 700;
+    }
+
+    &__sections {
+        margin-top: 30px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+    }
+}
+
+.section {
+    cursor: pointer;
+    flex: 40%;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 1px solid $gray-lightest;
+    background: $white;
+    display: flex;
+    flex-direction: column;
+
+    &__image {
+        width: 32px;
+        height: 32px;
+    }
+
+    &__title {
+        display: block;
+        color: $gray-dark;
+        margin-top: 8px;
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 150%; 
+        letter-spacing: 0.1px;
+    }
+
+    &__description {
+        display: block;
+        margin-top: 4px;
+        color: $gray-dark;
+        font-size: 13px;
+        line-height: 140%;
+        letter-spacing: 0.5px;
+    }
+}

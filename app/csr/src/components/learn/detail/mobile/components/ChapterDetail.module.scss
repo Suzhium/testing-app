@@ -1,0 +1,111 @@
+@import '@styles/utils/colors';
+@import '@styles/utils/mixins';
+
+.chapterDetail {
+    padding: 16px;
+
+    &__progressSection {
+        margin-top: 100px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    &__progress {
+        color: $gray-neutral;
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    &__progressBar {
+        width: 100%;
+    }
+
+    &__content {
+        margin-top: 15px;
+        padding-bottom: 90px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    &__buttons {
+        box-shadow: 0px -4px 8px 2px rgba(0, 20, 46, 0.05);
+        background: $white;
+        padding: 16px;
+        padding-bottom: 24px;
+        margin: 0 -16px -16px;
+        position: fixed;
+        width: 100%;
+        box-sizing: border-box;
+        bottom: 0;
+        display: flex;
+        justify-content: space-between;
+
+        & > button {
+            padding: 12px 0;
+            width: 48%;
+        }
+    }
+
+    &__backButton {
+        @include secondary-button;
+    }
+
+    &__nextButton {
+        @include primary-button;
+    }
+
+    &__message {
+        margin: 20px 0;
+        font-size: 13px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: $gray-dark;
+        box-shadow: 0px 4px 8px 2px rgba(106, 108, 115, 0.12);
+        background: $white;
+        padding: 12px;
+        border-radius: 8px;
+    }
+}
+
+.header {
+    padding: 16px;
+    display: flex;
+    position: fixed;
+    background: $white;
+    width: 100%;
+    top: 0;
+    left: 0;
+    box-shadow: 0px 4px 8px 2px rgba(0, 20, 46, 0.05);
+    box-sizing: border-box;
+
+    &__close {
+        color: $gray-neutral;
+        position: absolute;
+    }
+
+    &__subHeading {
+        margin: 0 auto;
+        width: 250px;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 4px;
+    }
+
+    &__chapter {
+        font-size: 9px;
+        color: $gray-dark;
+        letter-spacing: 1.25px;
+    }
+
+    &__title {
+        color: $gray-dark;
+        font-size: 17px;
+        font-weight: 600;
+        line-height: 130%;
+        letter-spacing: 0.5px;
+    }
+}

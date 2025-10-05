@@ -1,0 +1,413 @@
+@import "@styles/utils/mixins";
+@import "@styles/utils/colors";
+@import "@styles/index";
+
+.back {
+  position: absolute;
+  left: 84px;
+}
+
+.edit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 60px;
+  position: relative &__content {
+    width: 504px;
+  }
+
+  &__close {
+    color: $gray-neutral;
+    cursor: pointer;
+    position: absolute;
+    right: 84px;
+  }
+
+  &__button {
+    @include primary-button;
+    margin-top: 24px;
+    width: 100%;
+    font-size: 16px;
+    padding: 12px 0;
+  }
+}
+
+.focus {
+  width: 504px;
+
+  &__title {
+    color: $gray-dark;
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  &__form {
+    margin-top: 24px;
+
+    &__label {
+      color: $gray-dark;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.1px;
+    }
+
+    &__focusArea {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    &__query {
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    &__title {
+      margin-top: 4px;
+      color: $gray-dark;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 140%;
+      letter-spacing: 0.5px;
+    }
+
+    &__description {
+      margin-top: 4px;
+      color: $gray-neutral;
+      font-size: 14px;
+      line-height: 140%;
+      letter-spacing: 0.5px;
+    }
+
+    &__textarea {
+      margin: 16px 0;
+      border-radius: 4px;
+      border: 1px solid $gray-neutral-3;
+      background: $white;
+      resize: none;
+      padding: 8px 12px;
+      color: $gray-dark;
+      font-size: 16px;
+      line-height: 150%;
+      letter-spacing: 0.5px;
+      font-size: 15px;
+    }
+
+    &__select {
+      border-color: $gray-neutral-3 !important;
+      height: 52px;
+      cursor: pointer !important;
+    }
+  }
+
+  &__suggestedQuestions {
+    &__title {
+      color: $gray-neutral;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 140%;
+      letter-spacing: 0.5px;
+    }
+
+    &__items {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    &__item {
+      border-radius: 8px;
+      border: 1px solid $gray-lightest;
+      background: $white;
+      padding: 6px 16px;
+      color: $gray-neutral;
+      font-size: 15px;
+      font-weight: 500;
+      line-height: 136%;
+      letter-spacing: 0.3px;
+      cursor: pointer;
+    }
+  }
+}
+
+.personalInformation {
+  width: 504px;
+
+  &__title {
+    color: $gray-dark;
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  &__form {
+    margin-top: 24px;
+
+    &__select {
+      &__control {
+        height: 52px;
+        cursor: pointer;
+        border-color: $gray-lightest;
+      }
+    }
+
+    &__dateInput {
+      border-radius: 4px;
+      padding: 12px 16px;
+      border: 1px solid $gray-lightest;
+      background: $white;
+      color: $gray-neutral;
+      font-size: 16px;
+      line-height: 150%;
+      letter-spacing: 0.5px;
+
+      &::-webkit-calendar-picker-indicator {
+        display: none;
+      }
+    }
+
+    &__label {
+      color: $gray-dark;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.1px;
+    }
+
+    &__focusArea {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    &__query {
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    &__title {
+      margin-top: 4px;
+      color: $gray-dark;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 140%;
+      letter-spacing: 0.5px;
+    }
+
+    &__description {
+      margin-top: 4px;
+      color: $gray-neutral;
+      font-size: 14px;
+      line-height: 140%;
+      letter-spacing: 0.5px;
+    }
+
+    &__textarea {
+      margin: 16px 0;
+      border-radius: 4px;
+      border: 1px solid $gray-neutral-3;
+      background: $white;
+      resize: none;
+      padding: 8px 12px;
+      color: $gray-dark;
+      font-size: 16px;
+      line-height: 150%;
+      letter-spacing: 0.5px;
+      font-size: 15px;
+    }
+
+    &__select {
+      border-color: $gray-neutral-3 !important;
+      height: 52px;
+      cursor: pointer !important;
+    }
+  }
+}
+
+.treatmentJourney {
+  width: 504px;
+
+  &__title {
+    color: $gray-dark;
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  &__form {
+    margin-top: 24px;
+
+    &__label {
+      color: $gray-dark;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.1px;
+    }
+
+    &__focusArea {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    &__query {
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    &__title {
+      margin-top: 4px;
+      color: $gray-dark;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 140%;
+      letter-spacing: 0.5px;
+    }
+
+    &__description {
+      margin-top: 4px;
+      color: $gray-neutral;
+      font-size: 14px;
+      line-height: 140%;
+      letter-spacing: 0.5px;
+    }
+
+    &__textarea {
+      margin: 16px 0;
+      border-radius: 4px;
+      border: 1px solid $gray-neutral-3;
+      background: $white;
+      resize: none;
+      padding: 8px 12px;
+      color: $gray-dark;
+      font-size: 16px;
+      line-height: 150%;
+      letter-spacing: 0.5px;
+      font-size: 15px;
+    }
+
+    &__select {
+      border-color: $gray-neutral-3 !important;
+      height: 52px;
+      cursor: pointer !important;
+    }
+  }
+
+  &__options {
+    @include flex;
+    @include flex-col;
+    @include gap-y-4;
+  }
+
+  &__option {
+    all: unset;
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include justify-between;
+    @include px-4;
+    @include py-4;
+    @include border;
+    @include border-solid;
+    @include border-gray-400;
+    @include rounded-md;
+    @include text-gray-600;
+    @include bg-white;
+    @include cursor-pointer;
+    width: 93%;
+  }
+
+  &__optionSelected {
+    all: unset;
+    width: 93%;
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include justify-between;
+    @include px-4;
+    @include py-4;
+    @include border;
+    @include border-solid;
+    @include border-primary-400;
+    @include rounded-md;
+    @include text-gray-600;
+    @include bg-primary-100;
+    @include cursor-pointer;
+  }
+
+  &__other {
+    all: unset;
+    width: 100%;
+    position: relative;
+  }
+
+  &__other_select {
+    position: relative;
+    @include z-10;
+  }
+
+  &__other_input {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include justify-between;
+    @include px-4;
+    @include py-4;
+    @include border;
+    @include border-solid;
+    @include border-gray-200;
+    @include rounded-md;
+    @include text-gray-600;
+    @include bg-white;
+    @include text-base;
+
+    margin-top: 15px;
+    margin-left: 40px;
+    width: calc(100% - 76px);
+  }
+
+  &__other_decoration {
+    @include rounded-md;
+    border-left: 1px solid $gray-lightest;
+    border-bottom: 1px solid $gray-lightest;
+    position: absolute;
+    z-index: -1;
+    height: 90px;
+    width: 100px;
+    top: 15px;
+    left: 20px;
+  }
+
+  &__checkbox {
+    width: 20px;
+    height: 20px;
+    appearance: none;
+    border: 2px solid $gray-lightest;
+    border-radius: 4px;
+    cursor: pointer;
+    position: relative;
+
+    &:checked {
+      background-color: $zora-star;
+      border-color: $zora-star;
+
+      &::after {
+        content: "";
+        position: absolute;
+        left: 5px;
+        top: 0px;
+        width: 5px;
+        height: 10px;
+        border: solid white;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg);
+      }
+    }
+
+    &:focus {
+      outline: none;
+      box-shadow: 0 0 0 2px rgba($gray-dark, 0.3);
+    }
+  }
+}

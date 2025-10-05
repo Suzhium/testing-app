@@ -1,0 +1,624 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/utils/breakpoints";
+@import "@styles/index";
+
+body {
+  background: #f9f7f9;
+}
+
+.mobile {
+  @include mx-auto;
+  @include w-full;
+  @include mt-10;
+
+  &__canceled {
+    text-decoration: line-through;
+  }
+
+  &__overlay {
+    position: fixed;
+    height: 100vh;
+    width: 100vw;
+    background: rgba(#46484d40, 0.25);
+    z-index: 2;
+    top: 0;
+    left: 0;
+  }
+
+  &__header {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include px-4;
+  }
+
+  &__header_button {
+    all: unset;
+    @include cursor-pointer;
+  }
+
+  &__header_icon {
+    @include w-6;
+    @include h-6;
+    @include text-gray-500;
+  }
+
+  &__title {
+    font-size: 17px;
+    @include font-medium;
+    @include grow;
+    @include text-center;
+    @include text-gray-800;
+    @include pr-5;
+  }
+
+  &__container {
+    @include flex;
+    @include flex-col;
+    @include justify-between;
+    @include gap-y-4;
+    @include px-4;
+    @include py-7;
+  }
+
+  &__content {
+    @include flex-grow;
+    @include flex;
+    @include flex-col;
+    @include gap-y-5;
+  }
+
+  &__content_card {
+    @include bg-white;
+    @include px-4;
+    @include py-4;
+    @include rounded-lg;
+  }
+
+  &__content_header_row_test_image {
+    & img {
+      @include w-24;
+      @include h-24;
+      @include rounded-md;
+      object-fit: cover;
+    }
+  }
+
+  &__content_header_row_test_detail {
+    @include flex;
+    @include flex-col;
+    @include items-stretch;
+    @include w-full;
+    @include gap-y-2;
+  }
+
+  &__content_header {
+    @include bg-primary-100;
+    @include rounded-tl-lg;
+    @include rounded-tr-lg;
+    @include px-4;
+    @include py-4;
+    @include flex;
+    @include flex-col;
+    @include justify-between;
+    @include items-start;
+    @include gap-2;
+
+    // Apply styles only if not the last child
+    &:not(:last-child) {
+      @include -mx-4;
+      @include -mt-4;
+    }
+
+    &_course {
+      @include -m-4;
+      @include rounded-lg;
+    }
+  }
+
+  &__content_header_container {
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+  }
+
+  &__content_subheader {
+    @include bg-primary-100;
+    @include -mx-4;
+    @include -mt-8;
+    @include mb-4;
+    @include px-4;
+    @include py-4;
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+    @include items-center;
+  }
+
+  &__content_calendar_icon {
+    @include w-6;
+    @include h-6;
+    @include text-gray-500;
+  }
+
+  &__content_header_title_container {
+    @include flex;
+    @include flex-col;
+    @include gap-4;
+    @include w-full;
+  }
+
+  &__content_header_title_cta {
+    @include flex;
+    @include flex-col;
+    @include gap-4;
+  }
+
+  &__content_header_row_container {
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+    @include w-full;
+
+    &__cancelled {
+      background-color: $gray-neutral-2;
+      color: var(--neutral-n800, #46484d);
+      font-size: 13px;
+      line-height: 140%;
+      letter-spacing: 0.5px;
+
+      @include px-2;
+      @include py-0_5;
+      @include rounded;
+      @include text-sm;
+    }
+  }
+
+  &__content_header_google_meet_icon {
+    @include mt-1;
+    @include w-6;
+    @include h-6;
+  }
+
+  &__content_header_join_meeting_button {
+    @include primary-button;
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    margin-bottom: 8px;
+  }
+
+  &__content_header_copy_meeting_button {
+    @include w-6;
+    @include h-6;
+    @include mr-5;
+  }
+
+  &__content_header_copy_meeting_icon {
+    @include w-5;
+    @include h-5;
+  }
+
+  &__content_manage_appointment_button {
+    @include w-full;
+    @include py-3;
+    @include border-primary-500;
+    margin-top: 12px;
+  }
+
+  &__content_read_more_button {
+    all: unset;
+    @include text-base;
+    @include text-primary-500;
+    @include mt-2;
+    @include mb-5;
+    @include font-semibold;
+  }
+
+  &__content_header_title {
+    @include text-lg;
+    @include font-medium;
+    @include text-gray-700;
+  }
+
+  &__content_header_smaller_title {
+    font-size: 16px;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+
+  &__content_header_subtitle {
+    @include text-sm;
+    @include text-gray-500;
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-1;
+  }
+
+  &__content_header_icon {
+    @include hidden;
+    @include text-gray-500;
+    @include w-5;
+    @include h-5;
+  }
+
+  &__content_card_content {
+  }
+
+  &__content_card_content_row_bigger_title {
+    @include text-gray-800;
+
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 150%; /* 24px */
+    letter-spacing: 0.1px;
+  }
+
+  &__content_card_content_row_title {
+    @include text-gray-500;
+
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 150%; /* 22.5px */
+    letter-spacing: 0.1px;
+  }
+
+  &__content_card_content_row_detail {
+    @include text-gray-700;
+
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%; /* 22.5px */
+    letter-spacing: 0.5px;
+  }
+
+  &__content_card_title {
+    @include font-medium;
+    @include text-base;
+    @include text-gray-700;
+    @include mb-4;
+  }
+
+  &__content_address_container {
+    @include flex;
+    @include flex-row;
+    @include gap-x-2;
+    @include items-start;
+  }
+
+  &__content_address_icon {
+    @include w-6;
+    @include h-6;
+  }
+
+  &__content_address_col {
+    @include flex;
+    @include flex-col;
+  }
+
+  &__content_address_recipient {
+    @include mb-1;
+    @include text-base;
+    @include text-gray-700;
+  }
+
+  &__content_address_phone_number {
+    @include ml-2;
+    @include text-sm;
+    @include text-gray-500;
+    @include tracking-wide;
+  }
+
+  &__content_address_line {
+    @include text-sm;
+    @include text-gray-600;
+  }
+
+  &__content_card_product_container {
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+  }
+
+  &__content_card_product_box {
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+  }
+
+  &__content_card_product_image {
+    & img {
+      @include w-28;
+      @include h-28;
+      @include rounded-md;
+    }
+  }
+
+  &__content_card_product_details {
+    display: flex;
+    justify-content: space-between;
+    @include grow;
+  }
+
+  &__content_card_product_name {
+    @include text-base;
+    @include text-gray-700;
+  }
+
+  &__content_card_product_subname {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+  }
+
+  &__content_card_product_variant {
+    @include text-sm;
+    @include text-gray-500;
+  }
+
+  &__content_card_product_quantity {
+    @include text-sm;
+    @include text-gray-500;
+  }
+
+  &__content_card_product_pricing {
+    @include flex;
+    @include flex-col;
+    @include items-end;
+  }
+
+  &__content_card_product_original_price {
+    @include text-sm;
+    @include line-through;
+    @include text-gray-500;
+  }
+
+  &__content_card_product_final_price {
+    @include text-base;
+    @include text-gray-700;
+  }
+
+  &__content_card_product_divider {
+    @include border-0;
+    @include border-b;
+    @include border-solid;
+    @include my-2;
+    @include border-gray-200;
+  }
+
+  &__content_card_pricing_col {
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+  }
+
+  &__content_card_pricing_row {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+    @include text-sm;
+  }
+
+  &__content_card_pricing_row_name {
+    @include text-gray-700;
+  }
+
+  &__content_card_pricing_row_value {
+    @include text-gray-700;
+  }
+
+  &__content_card_pricing_row_name_orange {
+    @include text-primary-500;
+  }
+
+  &__content_card_pricing_row_value_orange {
+    @include text-primary-500;
+  }
+
+  &__content_card_footer {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+    @include items-center;
+    @include gap-x-2;
+  }
+
+  &__content_card_footer_total_title {
+    @include text-base;
+    @include grow;
+  }
+
+  &__content_card_footer_total {
+    @include flex;
+    @include flex-col;
+    @include gap-y-0;
+    @include items-end;
+  }
+
+  &__content_card_footer_price {
+    @include text-base;
+    @include text-gray-600;
+    @include font-semibold;
+  }
+
+  &__content_card_footer_saved_price {
+    @include -mt-1;
+    @include text-sm;
+    @include text-primary-500;
+  }
+
+  &__content_card_footer_total_arrow {
+  }
+
+  &__content_card_footer_arrow_icon {
+    @include w-5;
+    @include h-5;
+    @include text-gray-500;
+  }
+
+  &__sidebar {
+    @include flex-grow;
+    @include gap-y-2;
+    @include flex;
+    @include flex-col;
+  }
+
+  &__sidebar_card {
+    @include bg-white;
+    @include px-4;
+    @include py-4;
+    @include rounded-lg;
+  }
+
+  &__sidebar_title {
+    @include font-medium;
+    @include text-base;
+    @include text-gray-700;
+    @include mb-4;
+  }
+
+  &__sidebar_col {
+    @include flex-col;
+    @include flex;
+    @include gap-y-4;
+  }
+
+  &__sidebar_row {
+    @include flex-row;
+    @include flex;
+    @include justify-between;
+  }
+
+  &__sidebar_row_name {
+    @include text-sm;
+    @include text-gray-600;
+  }
+
+  &__sidebar_row_value {
+    @include text-sm;
+    @include text-gray-600;
+  }
+
+  &__sidebar_order_id_container {
+    @include flex-row;
+    @include flex;
+    @include justify-between;
+    @include items-center;
+    @include gap-x-2;
+  }
+
+  &__sidebar_order_id {
+    @include text-sm;
+    @include text-gray-600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    max-width: 220px;
+  }
+
+  &__sidebar_order_id_copy {
+    @include cursor-pointer;
+    @include text-gray-500;
+  }
+
+  &__sidebar_order_id_copy_icon {
+    @include w-5;
+    @include h-5;
+  }
+
+  &__sidebar_button {
+    @include mt-5;
+    @include w-full;
+    @include text-gray-700;
+  }
+
+  &__sidebar_help_caption {
+    @include text-sm;
+    @include text-gray-600;
+  }
+
+  &__sidebar_help_link {
+    @include text-primary-500;
+  }
+}
+
+.expandEnter {
+  max-height: 0;
+  overflow: hidden;
+}
+
+.expandEnterActive {
+  max-height: 500px; /* Adjust as needed */
+  transition: max-height 300ms ease-in;
+}
+
+.expandExit {
+  max-height: 500px;
+  overflow: hidden;
+}
+
+.expandExitActive {
+  max-height: 0;
+  transition: max-height 300ms ease-out;
+}
+
+.sheet {
+  position: fixed;
+  bottom: 0;
+  z-index: 3;
+  background: $white;
+  width: 100%;
+  border-radius: 16px 16px 0px 0px;
+  box-shadow: 0px 4px 10px 0px rgba(164, 168, 178, 0.15);
+  padding: 28px 20px 20px;
+  box-sizing: border-box;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: $gray-dark;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 130%;
+    letter-spacing: 0.5px;
+
+    & > svg {
+      color: $gray-neutral;
+    }
+  }
+
+  &__items {
+    margin-top: 16px;
+    border-radius: 4px;
+    background: $gray-neutral-2;
+    box-shadow: 0px 4px 10px 0px rgba(164, 168, 178, 0.15);
+  }
+
+  &__item {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: $gray-dark;
+    font-size: 15px;
+    line-height: 150%;
+    letter-spacing: 0.5px;
+    padding: 16px;
+
+    & > svg {
+      width: 18px;
+      height: 18px;
+      color: $gray-neutral;
+    }
+
+    &:not(:last-child) {
+      border-bottom: 1px solid $gray-lightest;
+    }
+  }
+}

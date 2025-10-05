@@ -1,0 +1,330 @@
+@import "@styles/index";
+@import "@styles/utils/mixins";
+@import "@styles/utils/colors";
+
+.desktop {
+  &__care_container {
+    @include bg-white;
+  }
+
+  &__care_background_band {
+    @include absolute;
+    @include w-full;
+    @include top-80;
+
+    height: 295px;
+    background: #e0dfff;
+  }
+
+  &__care_background_image {
+    @include absolute;
+
+    height: 395px;
+    top: 220px;
+    right: 2vw;
+    transition: right 0.2s ease-in-out;
+
+    @include lg {
+      right: 7vw;
+    }
+
+    @include xl {
+      right: 7vw;
+    }
+  }
+
+  &__care_advocate_card {
+    @include absolute;
+    @include bg-primary-50;
+    @include w-1_2;
+    @include px-10;
+    @include pt-10;
+    @include pb-7;
+    @include rounded-3xl;
+    @include shadow-lg;
+
+    top: 220px;
+    left: 2vw;
+    transition: left 0.2s ease-in-out;
+    max-width: 450px;
+
+    @include lg {
+      left: 10vw;
+      max-width: 500px;
+    }
+
+    @include xl {
+      left: 20vw;
+      max-width: 540px;
+    }
+  }
+
+  &__title {
+    @include text-4xl;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+
+  &__subtitle {
+    @include text-base;
+    @include text-gray-700;
+    @include font-light;
+  }
+
+  &__care_advocate_name {
+    @include text-primary-500;
+  }
+
+  &__help_title {
+    @include text-lg;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+
+  &__help_list {
+    @include flex;
+    @include flex-col;
+    @include gap-y-3;
+  }
+
+  &__help_item_container {
+    @include flex;
+    @include flex-row;
+    gap: 12px;
+    align-items: center;
+  }
+
+  &__help_detail {
+    @include text-base;
+    @include font-light;
+    @include text-gray-600;
+  }
+
+  &__help_icon {
+    @include w-10;
+    @include h-10;
+    @include bg-white;
+    @include rounded-full;
+    flex-shrink: 0;
+  }
+
+  &__care_buttons {
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+  }
+
+  &__care_video_call_icon {
+    @include text-white;
+  }
+
+  &__care_video_call_button {
+    @include primary-button;
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    font-size: 16px;
+    gap: 6px;
+  }
+
+  &__care_video_call_text {
+    @include text-white;
+  }
+
+  &__care_chat_icon {
+    @include text-primary-100;
+  }
+
+  &__care_chat_button {
+    @include secondary-button;
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    font-size: 16px;
+    gap: 6px;
+  }
+
+  &__care_chat_text {
+    @include text-primary-500;
+  }
+}
+
+.mobile {
+  &__care_container {
+    @include h-screen;
+    @include bg-white;
+
+    position: relative;
+  }
+
+  &__care__overlay {
+    position: fixed;
+    height: 100vh;
+    width: 100vw;
+    background: rgba(#46484d40, 0.25);
+    z-index: 2;
+    top: 0;
+    left: 0;
+  }
+
+  &__back_button {
+    @include absolute;
+    @include top-5;
+    @include left-5;
+    @include z-30;
+    @include bg-white;
+    @include rounded-full;
+    @include shadow-md;
+    @include p-2;
+    @include cursor-pointer;
+    @include flex;
+    @include items-center;
+    @include border;
+    @include border-solid;
+    @include border-gray-50;
+    @include cursor-pointer;
+  }
+
+  &__back_button_icon {
+    @include text-gray-500;
+    @include w-6;
+    @include h-6;
+  }
+
+  &__care_background_band {
+    @include absolute;
+    @include w-full;
+
+    top: 50px;
+    height: 120px;
+    background: #e0dfff;
+  }
+
+  &__care_background_image {
+    @include absolute;
+
+    height: 160px;
+    object-fit: cover;
+    top: 10px;
+
+    transition: right 0.2s ease-in-out;
+
+    @include lg {
+      right: 10vw;
+    }
+
+    @include xl {
+      right: 10vw;
+    }
+
+    &_container {
+      display: flex;
+      justify-content: center;
+      width: 100%;
+    }
+  }
+
+  &__care_advocate_card {
+    @include absolute;
+    @include px-5;
+    @include pt-10;
+    @include pb-7;
+
+    top: 160px;
+  }
+
+  &__title {
+    @include text-3xl;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+
+  &__subtitle {
+    @include text-base;
+    @include text-gray-700;
+    @include font-light;
+  }
+
+  &__care_advocate_name {
+    @include text-primary-500;
+  }
+
+  &__help_title {
+    @include text-lg;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+
+  &__help_list {
+    @include flex;
+    @include flex-col;
+    @include gap-y-6;
+  }
+
+  &__help_item_container {
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+    @include items-center;
+  }
+
+  &__help_detail {
+    @include text-base;
+    @include font-light;
+    @include text-gray-600;
+  }
+
+  &__help_icon {
+    @include bg-primary-50;
+    @include rounded-full;
+    flex-shrink: 0;
+  }
+
+  &__care_buttons {
+    @include fixed;
+    @include bottom-5;
+    @include flex;
+    @include flex-col;
+    @include gap-y-4;
+
+    width: calc(100% - 40px);
+  }
+
+  &__care_video_call_icon {
+    @include text-white;
+  }
+
+  &__care_video_call_button {
+    @include primary-button;
+    padding: 15px 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    font-size: 15px;
+  }
+
+  &__care_video_call_text {
+    @include text-white;
+  }
+
+  &__care_chat_icon {
+    @include text-primary-500;
+  }
+
+  &__care_chat_button {
+    @include secondary-button;
+    padding: 15px 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    font-size: 15px;
+  }
+
+  &__care_chat_text {
+    @include text-primary-500;
+  }
+}

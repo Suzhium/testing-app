@@ -1,0 +1,241 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+
+.checkoutConfirmation {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+
+    &__close {
+        margin-left: auto;
+        color: $gray-neutral;
+        cursor: pointer;
+    }
+}
+
+.header {
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    &__title {
+        color: $gray-dark;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 140%;
+    }
+
+    &__description {
+        color: $gray-dark;
+        font-size: 15px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+}
+
+.appointmentDetails {
+    margin-top: 24px;
+    padding: 20px;
+    border-radius: 8px;
+    background: $gray-lighter;
+
+    &__title {
+        color: $gray-dark;
+        font-size: 22px;
+        font-weight: 700;
+        display: block;
+        margin-bottom: 12px;
+    }
+
+    &__detail {
+        display: block;
+        color: $gray-neutral;
+        font-size: 13px;
+        line-height: 140%; 
+        letter-spacing: 0.5px;
+    }
+
+    &__group {
+        margin-top: 12px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__header {
+        color: $gray-neutral;
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 150%;
+        letter-spacing: 0.1px;
+        margin-bottom: 8px;
+        display: block;
+    }
+
+    &__descriptions {
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+    }
+
+    &__description {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        color: $gray-dark;
+        font-size: 15px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+        & > svg {
+            width: 18px;
+            height: 18px;
+            color: $gray-neutral;
+        }
+    }
+
+    &__text {
+        color: $gray-dark;
+        font-size: 15px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+}
+
+.priceDetails {
+    margin-top: 24px;
+    padding: 20px;
+    border-radius: 8px;
+    background: $gray-lighter;
+
+    &__title {
+        color: $gray-dark;
+        font-size: 22px;
+        font-weight: 700;
+        display: block;
+        margin-bottom: 12px;
+    }
+
+    &__calculation {
+        margin-top: 20px;
+        padding-bottom: 16px;
+        border-bottom: 1px solid $gray-lightest;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    &__cost {
+        display: flex;
+        justify-content: space-between;
+        color: $gray-dark;
+        font-size: 15px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+
+    &__discount {
+        display: flex;
+        justify-content: space-between;
+        color: $zora-star;
+        font-size: 15px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+
+    &__total {
+        color: $gray-dark;
+        font-size: 15px;
+        line-height: 150%; 
+        letter-spacing: 0.5px;
+    }
+
+    &__final {
+        margin-top: 16px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    &__pricing {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+    }
+
+    &__price {
+        color: $gray-dark;
+        font-size: 17px;
+        font-weight: 600;
+        line-height: 130%;
+        letter-spacing: 0.5px;
+    }
+
+    &__saved {
+        color: $zora-star;
+        font-size: 13px;
+        line-height: 140%;
+        letter-spacing: 0.5px;
+    }
+}
+
+.bookingPolicies {
+    margin-top: 24px;
+    padding: 20px;
+    border-radius: 8px;
+    background: $gray-lighter;
+
+    &__title {
+        color: $gray-dark;
+        font-size: 22px;
+        font-weight: 700;
+        display: block;
+        margin-bottom: 16px;
+    }
+
+    &__group {
+        margin-top: 12px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__header {
+        color: $gray-neutral;
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 150%;
+        letter-spacing: 0.1px;
+        margin-bottom: 8px;
+        display: block;
+    }
+
+    &__text {
+        color: $gray-dark;
+        font-size: 15px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+}
+
+.guest {
+    margin-top: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid $gray-lightest;
+
+    &__title {
+        display: block;
+        color: $gray-dark;
+        font-size: 26px;
+        font-weight: 700;
+    }
+
+    &__button {
+        @include primary-button;
+        padding: 12px 0;
+        margin-top: 16px;
+        width: 100%;
+        color: var(--neutral-n0, #FFF);
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 150%;
+        letter-spacing: 1px;
+    }
+}

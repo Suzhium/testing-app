@@ -1,0 +1,48 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/utils/breakpoints";
+@import "@styles/index";
+
+.productField {
+  &__accordion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: $gray-dark;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 16px 0;
+    border-bottom: 1px solid $gray-neutral-4;
+    cursor: pointer;
+
+    & > svg {
+      color: $gray-neutral;
+    }
+  }
+
+  &__content {
+    color: $gray-dark;
+    font-size: 16px;
+    line-height: 150%;
+
+    & > p {
+      padding-top: 10px;
+      padding-bottom: 10px;
+    }
+
+    & > ul {
+      padding-left: 15px;
+      padding-top: 0;
+      padding-bottom: 0;
+      margin-top: 0;
+      margin-bottom: 0;
+
+      & > li {
+        padding-top: 0;
+        padding-bottom: 0;
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+    }
+  }
+}

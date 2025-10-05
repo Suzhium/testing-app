@@ -1,0 +1,137 @@
+@import "@styles/utils/mixins";
+@import "@styles/utils/colors";
+@import "@styles/index";
+
+.cartSheet {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 16px 16px 0px 0px;
+  box-shadow: 0px 4px 10px 0px rgba(164, 168, 178, 0.15);
+  background: $white;
+  position: fixed;
+  bottom: 0;
+  padding: 20px;
+  z-index: 3;
+  padding-top: 10px;
+  &__image {
+    width: 90px;
+    height: 90px;
+    padding: 10px;
+    border-radius: 8px;
+    flex-shrink: 0;
+    @include shadow-lg;
+    @include border-2;
+    @include border-solid;
+    @include border-gray-50;
+
+    & > img {
+      object-fit: cover;
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  &__header {
+    @include my-3;
+    display: flex;
+    justify-content: flex-end;
+    color: $gray-neutral;
+  }
+
+  &__product {
+    @include items-center;
+    gap: 20px;
+    display: flex;
+  }
+
+  &__detail {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__title {
+    color: $gray-dark;
+    font-size: 15px;
+  }
+
+  &__price {
+    color: $gray-dark;
+    font-weight: 600;
+    font-size: 16px;
+  }
+
+  &__discountContainer {
+    @include flex;
+    @include flex-row;
+    @include gap-x-2;
+    @include items-center;
+  }
+
+  &__originalPrice {
+    @include text-sm;
+    @include text-gray-400;
+    @include line-through;
+  }
+
+  &__discount {
+    @include bg-primary-100;
+    @include p-1;
+    @include text-xs;
+    @include rounded-md;
+    @include text-primary-500;
+  }
+
+  &__footer {
+    margin-top: 32px;
+    padding-top: 32px;
+    border-top: 1px solid $gray-neutral-4;
+  }
+
+  &__button {
+    @include primary-button;
+    margin-top: 52px;
+    width: 100%;
+    padding: 12px 0;
+    font-size: 15px;
+  }
+}
+
+.quantity {
+  @include items-center;
+  display: flex;
+  justify-content: space-between;
+
+  &__text {
+    font-size: 15px;
+    color: $gray-dark;
+  }
+
+  &__input {
+    padding: 6px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid $gray-lightest;
+    width: 162px;
+    border-radius: 8px;
+
+    & > svg {
+      color: $gray-neutral-5;
+      cursor: pointer;
+    }
+
+    & > span {
+      color: $gray-dark;
+      font-weight: 600;
+      font-size: 15px;
+    }
+  }
+
+  &__current {
+    display: inline;
+    margin-top: 6px;
+    font-size: 12px;
+    color: $gray-neutral;
+  }
+}

@@ -1,0 +1,84 @@
+@import '@styles/utils/colors';
+.toggle {
+    text-align: center;
+  
+    &__switch {
+      position: relative;
+      width: 48px;
+      height: 24px;
+      background-color: #bbb;
+      border-radius: 20px;
+      display: inline-block;
+      cursor: pointer;
+      transition: background-color 0.3s ease-in;
+  
+      &:hover {
+        background-color: #999;
+      }
+    }
+  
+    &__checkbox {
+      display: none;
+  
+      &:checked + label {
+        background-color: $zora-star;
+  
+        .label__switch {
+          left: calc(100% - 23px);
+        }
+      }
+    }
+  }
+  
+  .label {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    border-radius: 20px;
+  
+    &__inner {
+      position: absolute;
+      width: 200%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: margin-left 0.3s ease-in-out;
+  
+      &::before,
+      &::after {
+        flex: 1;
+        text-align: center;
+        font-size: 14px;
+        font-weight: bold;
+        line-height: 36px;
+        color: #fff;
+      }
+  
+      &::before {
+        content: "YES";
+        background-color: #4caf50;
+        border-radius: 20px 0 0 20px;
+      }
+  
+      &::after {
+        content: "NO";
+        background-color: #bbb;
+        border-radius: 0 20px 20px 0;
+      }
+    }
+  
+    &__switch {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      background-color: #fff;
+      border-radius: 50%;
+      top: 3px;
+      left: 4px;
+      transition: left 0.3s ease-in-out, transform 0.3s ease-in-out;
+    }
+  }
+  

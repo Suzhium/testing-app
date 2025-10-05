@@ -1,0 +1,4128 @@
+@mixin p-0 {
+  padding: 0px;
+}
+@mixin px-0 {
+  padding-left: 0px;
+
+  padding-right: 0px;
+}
+@mixin py-0 {
+  padding-top: 0px;
+
+  padding-bottom: 0px;
+}
+@mixin ps-0 {
+  padding-inline-start: 0px;
+}
+@mixin pe-0 {
+  padding-inline-end: 0px;
+}
+@mixin pt-0 {
+  padding-top: 0px;
+}
+@mixin pr-0 {
+  padding-right: 0px;
+}
+@mixin pb-0 {
+  padding-bottom: 0px;
+}
+@mixin pl-0 {
+  padding-left: 0px;
+}
+@mixin p-px {
+  padding: 1px;
+}
+@mixin px-px {
+  padding-left: 1px;
+
+  padding-right: 1px;
+}
+@mixin py-px {
+  padding-top: 1px;
+
+  padding-bottom: 1px;
+}
+@mixin ps-px {
+  padding-inline-start: 1px;
+}
+@mixin pe-px {
+  padding-inline-end: 1px;
+}
+@mixin pt-px {
+  padding-top: 1px;
+}
+@mixin pr-px {
+  padding-right: 1px;
+}
+@mixin pb-px {
+  padding-bottom: 1px;
+}
+@mixin pl-px {
+  padding-left: 1px;
+}
+@mixin p-0_5 {
+  padding: 0.125rem; /* 2px */
+}
+@mixin px-0_5 {
+  padding-left: 0.125rem; /* 2px */
+
+  padding-right: 0.125rem; /* 2px */
+}
+@mixin py-0_5 {
+  padding-top: 0.125rem; /* 2px */
+
+  padding-bottom: 0.125rem; /* 2px */
+}
+@mixin ps-0_5 {
+  padding-inline-start: 0.125rem; /* 2px */
+}
+@mixin pe-0_5 {
+  padding-inline-end: 0.125rem; /* 2px */
+}
+@mixin pt-0_5 {
+  padding-top: 0.125rem; /* 2px */
+}
+@mixin pr-0_5 {
+  padding-right: 0.125rem; /* 2px */
+}
+@mixin pb-0_5 {
+  padding-bottom: 0.125rem; /* 2px */
+}
+@mixin pl-0_5 {
+  padding-left: 0.125rem; /* 2px */
+}
+@mixin p-1 {
+  padding: 0.25rem; /* 4px */
+}
+@mixin px-1 {
+  padding-left: 0.25rem; /* 4px */
+
+  padding-right: 0.25rem; /* 4px */
+}
+@mixin py-1 {
+  padding-top: 0.25rem; /* 4px */
+
+  padding-bottom: 0.25rem; /* 4px */
+}
+@mixin ps-1 {
+  padding-inline-start: 0.25rem; /* 4px */
+}
+@mixin pe-1 {
+  padding-inline-end: 0.25rem; /* 4px */
+}
+@mixin pt-1 {
+  padding-top: 0.25rem; /* 4px */
+}
+@mixin pr-1 {
+  padding-right: 0.25rem; /* 4px */
+}
+@mixin pb-1 {
+  padding-bottom: 0.25rem; /* 4px */
+}
+@mixin pl-1 {
+  padding-left: 0.25rem; /* 4px */
+}
+@mixin p-1_5 {
+  padding: 0.375rem; /* 6px */
+}
+@mixin px-1_5 {
+  padding-left: 0.375rem; /* 6px */
+
+  padding-right: 0.375rem; /* 6px */
+}
+@mixin py-1_5 {
+  padding-top: 0.375rem; /* 6px */
+
+  padding-bottom: 0.375rem; /* 6px */
+}
+@mixin ps-1_5 {
+  padding-inline-start: 0.375rem; /* 6px */
+}
+@mixin pe-1_5 {
+  padding-inline-end: 0.375rem; /* 6px */
+}
+@mixin pt-1_5 {
+  padding-top: 0.375rem; /* 6px */
+}
+@mixin pr-1_5 {
+  padding-right: 0.375rem; /* 6px */
+}
+@mixin pb-1_5 {
+  padding-bottom: 0.375rem; /* 6px */
+}
+@mixin pl-1_5 {
+  padding-left: 0.375rem; /* 6px */
+}
+@mixin p-2 {
+  padding: 0.5rem; /* 8px */
+}
+@mixin px-2 {
+  padding-left: 0.5rem; /* 8px */
+
+  padding-right: 0.5rem; /* 8px */
+}
+@mixin py-2 {
+  padding-top: 0.5rem; /* 8px */
+
+  padding-bottom: 0.5rem; /* 8px */
+}
+@mixin ps-2 {
+  padding-inline-start: 0.5rem; /* 8px */
+}
+@mixin pe-2 {
+  padding-inline-end: 0.5rem; /* 8px */
+}
+@mixin pt-2 {
+  padding-top: 0.5rem; /* 8px */
+}
+@mixin pr-2 {
+  padding-right: 0.5rem; /* 8px */
+}
+@mixin pb-2 {
+  padding-bottom: 0.5rem; /* 8px */
+}
+@mixin pl-2 {
+  padding-left: 0.5rem; /* 8px */
+}
+@mixin p-2_5 {
+  padding: 0.625rem; /* 10px */
+}
+@mixin px-2_5 {
+  padding-left: 0.625rem; /* 10px */
+
+  padding-right: 0.625rem; /* 10px */
+}
+@mixin py-2_5 {
+  padding-top: 0.625rem; /* 10px */
+
+  padding-bottom: 0.625rem; /* 10px */
+}
+@mixin ps-2_5 {
+  padding-inline-start: 0.625rem; /* 10px */
+}
+@mixin pe-2_5 {
+  padding-inline-end: 0.625rem; /* 10px */
+}
+@mixin pt-2_5 {
+  padding-top: 0.625rem; /* 10px */
+}
+@mixin pr-2_5 {
+  padding-right: 0.625rem; /* 10px */
+}
+@mixin pb-2_5 {
+  padding-bottom: 0.625rem; /* 10px */
+}
+@mixin pl-2_5 {
+  padding-left: 0.625rem; /* 10px */
+}
+@mixin p-3 {
+  padding: 0.75rem; /* 12px */
+}
+@mixin px-3 {
+  padding-left: 0.75rem; /* 12px */
+
+  padding-right: 0.75rem; /* 12px */
+}
+@mixin py-3 {
+  padding-top: 0.75rem; /* 12px */
+
+  padding-bottom: 0.75rem; /* 12px */
+}
+@mixin ps-3 {
+  padding-inline-start: 0.75rem; /* 12px */
+}
+@mixin pe-3 {
+  padding-inline-end: 0.75rem; /* 12px */
+}
+@mixin pt-3 {
+  padding-top: 0.75rem; /* 12px */
+}
+@mixin pr-3 {
+  padding-right: 0.75rem; /* 12px */
+}
+@mixin pb-3 {
+  padding-bottom: 0.75rem; /* 12px */
+}
+@mixin pl-3 {
+  padding-left: 0.75rem; /* 12px */
+}
+@mixin p-3_5 {
+  padding: 0.875rem; /* 14px */
+}
+@mixin px-3_5 {
+  padding-left: 0.875rem; /* 14px */
+
+  padding-right: 0.875rem; /* 14px */
+}
+@mixin py-3_5 {
+  padding-top: 0.875rem; /* 14px */
+
+  padding-bottom: 0.875rem; /* 14px */
+}
+@mixin ps-3_5 {
+  padding-inline-start: 0.875rem; /* 14px */
+}
+@mixin pe-3_5 {
+  padding-inline-end: 0.875rem; /* 14px */
+}
+@mixin pt-3_5 {
+  padding-top: 0.875rem; /* 14px */
+}
+@mixin pr-3_5 {
+  padding-right: 0.875rem; /* 14px */
+}
+@mixin pb-3_5 {
+  padding-bottom: 0.875rem; /* 14px */
+}
+@mixin pl-3_5 {
+  padding-left: 0.875rem; /* 14px */
+}
+@mixin p-4 {
+  padding: 1rem; /* 16px */
+}
+@mixin px-4 {
+  padding-left: 1rem; /* 16px */
+
+  padding-right: 1rem; /* 16px */
+}
+@mixin py-4 {
+  padding-top: 1rem; /* 16px */
+
+  padding-bottom: 1rem; /* 16px */
+}
+@mixin ps-4 {
+  padding-inline-start: 1rem; /* 16px */
+}
+@mixin pe-4 {
+  padding-inline-end: 1rem; /* 16px */
+}
+@mixin pt-4 {
+  padding-top: 1rem; /* 16px */
+}
+@mixin pr-4 {
+  padding-right: 1rem; /* 16px */
+}
+@mixin pb-4 {
+  padding-bottom: 1rem; /* 16px */
+}
+@mixin pl-4 {
+  padding-left: 1rem; /* 16px */
+}
+@mixin p-5 {
+  padding: 1.25rem; /* 20px */
+}
+@mixin px-5 {
+  padding-left: 1.25rem; /* 20px */
+
+  padding-right: 1.25rem; /* 20px */
+}
+@mixin py-5 {
+  padding-top: 1.25rem; /* 20px */
+
+  padding-bottom: 1.25rem; /* 20px */
+}
+@mixin ps-5 {
+  padding-inline-start: 1.25rem; /* 20px */
+}
+@mixin pe-5 {
+  padding-inline-end: 1.25rem; /* 20px */
+}
+@mixin pt-5 {
+  padding-top: 1.25rem; /* 20px */
+}
+@mixin pr-5 {
+  padding-right: 1.25rem; /* 20px */
+}
+@mixin pb-5 {
+  padding-bottom: 1.25rem; /* 20px */
+}
+@mixin pl-5 {
+  padding-left: 1.25rem; /* 20px */
+}
+@mixin p-6 {
+  padding: 1.5rem; /* 24px */
+}
+@mixin px-6 {
+  padding-left: 1.5rem; /* 24px */
+
+  padding-right: 1.5rem; /* 24px */
+}
+@mixin py-6 {
+  padding-top: 1.5rem; /* 24px */
+
+  padding-bottom: 1.5rem; /* 24px */
+}
+@mixin ps-6 {
+  padding-inline-start: 1.5rem; /* 24px */
+}
+@mixin pe-6 {
+  padding-inline-end: 1.5rem; /* 24px */
+}
+@mixin pt-6 {
+  padding-top: 1.5rem; /* 24px */
+}
+@mixin pr-6 {
+  padding-right: 1.5rem; /* 24px */
+}
+@mixin pb-6 {
+  padding-bottom: 1.5rem; /* 24px */
+}
+@mixin pl-6 {
+  padding-left: 1.5rem; /* 24px */
+}
+@mixin p-7 {
+  padding: 1.75rem; /* 28px */
+}
+@mixin px-7 {
+  padding-left: 1.75rem; /* 28px */
+
+  padding-right: 1.75rem; /* 28px */
+}
+@mixin py-7 {
+  padding-top: 1.75rem; /* 28px */
+
+  padding-bottom: 1.75rem; /* 28px */
+}
+@mixin ps-7 {
+  padding-inline-start: 1.75rem; /* 28px */
+}
+@mixin pe-7 {
+  padding-inline-end: 1.75rem; /* 28px */
+}
+@mixin pt-7 {
+  padding-top: 1.75rem; /* 28px */
+}
+@mixin pr-7 {
+  padding-right: 1.75rem; /* 28px */
+}
+@mixin pb-7 {
+  padding-bottom: 1.75rem; /* 28px */
+}
+@mixin pl-7 {
+  padding-left: 1.75rem; /* 28px */
+}
+@mixin p-8 {
+  padding: 2rem; /* 32px */
+}
+@mixin px-8 {
+  padding-left: 2rem; /* 32px */
+
+  padding-right: 2rem; /* 32px */
+}
+@mixin py-8 {
+  padding-top: 2rem; /* 32px */
+
+  padding-bottom: 2rem; /* 32px */
+}
+@mixin ps-8 {
+  padding-inline-start: 2rem; /* 32px */
+}
+@mixin pe-8 {
+  padding-inline-end: 2rem; /* 32px */
+}
+@mixin pt-8 {
+  padding-top: 2rem; /* 32px */
+}
+@mixin pr-8 {
+  padding-right: 2rem; /* 32px */
+}
+@mixin pb-8 {
+  padding-bottom: 2rem; /* 32px */
+}
+@mixin pl-8 {
+  padding-left: 2rem; /* 32px */
+}
+@mixin p-9 {
+  padding: 2.25rem; /* 36px */
+}
+@mixin px-9 {
+  padding-left: 2.25rem; /* 36px */
+
+  padding-right: 2.25rem; /* 36px */
+}
+@mixin py-9 {
+  padding-top: 2.25rem; /* 36px */
+
+  padding-bottom: 2.25rem; /* 36px */
+}
+@mixin ps-9 {
+  padding-inline-start: 2.25rem; /* 36px */
+}
+@mixin pe-9 {
+  padding-inline-end: 2.25rem; /* 36px */
+}
+@mixin pt-9 {
+  padding-top: 2.25rem; /* 36px */
+}
+@mixin pr-9 {
+  padding-right: 2.25rem; /* 36px */
+}
+@mixin pb-9 {
+  padding-bottom: 2.25rem; /* 36px */
+}
+@mixin pl-9 {
+  padding-left: 2.25rem; /* 36px */
+}
+@mixin p-10 {
+  padding: 2.5rem; /* 40px */
+}
+@mixin px-10 {
+  padding-left: 2.5rem; /* 40px */
+
+  padding-right: 2.5rem; /* 40px */
+}
+@mixin py-10 {
+  padding-top: 2.5rem; /* 40px */
+
+  padding-bottom: 2.5rem; /* 40px */
+}
+@mixin ps-10 {
+  padding-inline-start: 2.5rem; /* 40px */
+}
+@mixin pe-10 {
+  padding-inline-end: 2.5rem; /* 40px */
+}
+@mixin pt-10 {
+  padding-top: 2.5rem; /* 40px */
+}
+@mixin pr-10 {
+  padding-right: 2.5rem; /* 40px */
+}
+@mixin pb-10 {
+  padding-bottom: 2.5rem; /* 40px */
+}
+@mixin pl-10 {
+  padding-left: 2.5rem; /* 40px */
+}
+@mixin p-11 {
+  padding: 2.75rem; /* 44px */
+}
+@mixin px-11 {
+  padding-left: 2.75rem; /* 44px */
+
+  padding-right: 2.75rem; /* 44px */
+}
+@mixin py-11 {
+  padding-top: 2.75rem; /* 44px */
+
+  padding-bottom: 2.75rem; /* 44px */
+}
+@mixin ps-11 {
+  padding-inline-start: 2.75rem; /* 44px */
+}
+@mixin pe-11 {
+  padding-inline-end: 2.75rem; /* 44px */
+}
+@mixin pt-11 {
+  padding-top: 2.75rem; /* 44px */
+}
+@mixin pr-11 {
+  padding-right: 2.75rem; /* 44px */
+}
+@mixin pb-11 {
+  padding-bottom: 2.75rem; /* 44px */
+}
+@mixin pl-11 {
+  padding-left: 2.75rem; /* 44px */
+}
+@mixin p-12 {
+  padding: 3rem; /* 48px */
+}
+@mixin px-12 {
+  padding-left: 3rem; /* 48px */
+
+  padding-right: 3rem; /* 48px */
+}
+@mixin py-12 {
+  padding-top: 3rem; /* 48px */
+
+  padding-bottom: 3rem; /* 48px */
+}
+@mixin ps-12 {
+  padding-inline-start: 3rem; /* 48px */
+}
+@mixin pe-12 {
+  padding-inline-end: 3rem; /* 48px */
+}
+@mixin pt-12 {
+  padding-top: 3rem; /* 48px */
+}
+@mixin pr-12 {
+  padding-right: 3rem; /* 48px */
+}
+@mixin pb-12 {
+  padding-bottom: 3rem; /* 48px */
+}
+@mixin pl-12 {
+  padding-left: 3rem; /* 48px */
+}
+@mixin p-14 {
+  padding: 3.5rem; /* 56px */
+}
+@mixin px-14 {
+  padding-left: 3.5rem; /* 56px */
+
+  padding-right: 3.5rem; /* 56px */
+}
+@mixin py-14 {
+  padding-top: 3.5rem; /* 56px */
+
+  padding-bottom: 3.5rem; /* 56px */
+}
+@mixin ps-14 {
+  padding-inline-start: 3.5rem; /* 56px */
+}
+@mixin pe-14 {
+  padding-inline-end: 3.5rem; /* 56px */
+}
+@mixin pt-14 {
+  padding-top: 3.5rem; /* 56px */
+}
+@mixin pr-14 {
+  padding-right: 3.5rem; /* 56px */
+}
+@mixin pb-14 {
+  padding-bottom: 3.5rem; /* 56px */
+}
+@mixin pl-14 {
+  padding-left: 3.5rem; /* 56px */
+}
+@mixin p-16 {
+  padding: 4rem; /* 64px */
+}
+@mixin px-16 {
+  padding-left: 4rem; /* 64px */
+
+  padding-right: 4rem; /* 64px */
+}
+@mixin py-16 {
+  padding-top: 4rem; /* 64px */
+
+  padding-bottom: 4rem; /* 64px */
+}
+@mixin ps-16 {
+  padding-inline-start: 4rem; /* 64px */
+}
+@mixin pe-16 {
+  padding-inline-end: 4rem; /* 64px */
+}
+@mixin pt-16 {
+  padding-top: 4rem; /* 64px */
+}
+@mixin pr-16 {
+  padding-right: 4rem; /* 64px */
+}
+@mixin pb-16 {
+  padding-bottom: 4rem; /* 64px */
+}
+@mixin pl-16 {
+  padding-left: 4rem; /* 64px */
+}
+@mixin p-20 {
+  padding: 5rem; /* 80px */
+}
+@mixin px-20 {
+  padding-left: 5rem; /* 80px */
+
+  padding-right: 5rem; /* 80px */
+}
+@mixin py-20 {
+  padding-top: 5rem; /* 80px */
+
+  padding-bottom: 5rem; /* 80px */
+}
+@mixin ps-20 {
+  padding-inline-start: 5rem; /* 80px */
+}
+@mixin pe-20 {
+  padding-inline-end: 5rem; /* 80px */
+}
+@mixin pt-20 {
+  padding-top: 5rem; /* 80px */
+}
+@mixin pr-20 {
+  padding-right: 5rem; /* 80px */
+}
+@mixin pb-20 {
+  padding-bottom: 5rem; /* 80px */
+}
+@mixin pl-20 {
+  padding-left: 5rem; /* 80px */
+}
+@mixin p-24 {
+  padding: 6rem; /* 96px */
+}
+@mixin px-24 {
+  padding-left: 6rem; /* 96px */
+
+  padding-right: 6rem; /* 96px */
+}
+@mixin py-24 {
+  padding-top: 6rem; /* 96px */
+
+  padding-bottom: 6rem; /* 96px */
+}
+@mixin ps-24 {
+  padding-inline-start: 6rem; /* 96px */
+}
+@mixin pe-24 {
+  padding-inline-end: 6rem; /* 96px */
+}
+@mixin pt-24 {
+  padding-top: 6rem; /* 96px */
+}
+@mixin pr-24 {
+  padding-right: 6rem; /* 96px */
+}
+@mixin pb-24 {
+  padding-bottom: 6rem; /* 96px */
+}
+@mixin pl-24 {
+  padding-left: 6rem; /* 96px */
+}
+@mixin p-28 {
+  padding: 7rem; /* 112px */
+}
+@mixin px-28 {
+  padding-left: 7rem; /* 112px */
+  padding-right: 7rem; /* 112px */
+}
+@mixin py-28 {
+  padding-top: 7rem; /* 112px */
+  padding-bottom: 7rem; /* 112px */
+}
+@mixin ps-28 {
+  padding-inline-start: 7rem; /* 112px */
+}
+@mixin pe-28 {
+  padding-inline-end: 7rem; /* 112px */
+}
+@mixin pt-28 {
+  padding-top: 7rem; /* 112px */
+}
+@mixin pr-28 {
+  padding-right: 7rem; /* 112px */
+}
+@mixin pb-28 {
+  padding-bottom: 7rem; /* 112px */
+}
+@mixin pl-28 {
+  padding-left: 7rem; /* 112px */
+}
+@mixin p-32 {
+  padding: 8rem; /* 128px */
+}
+@mixin px-32 {
+  padding-left: 8rem; /* 128px */
+
+  padding-right: 8rem; /* 128px */
+}
+@mixin py-32 {
+  padding-top: 8rem; /* 128px */
+
+  padding-bottom: 8rem; /* 128px */
+}
+@mixin ps-32 {
+  padding-inline-start: 8rem; /* 128px */
+}
+@mixin pe-32 {
+  padding-inline-end: 8rem; /* 128px */
+}
+@mixin pt-32 {
+  padding-top: 8rem; /* 128px */
+}
+@mixin pr-32 {
+  padding-right: 8rem; /* 128px */
+}
+@mixin pb-32 {
+  padding-bottom: 8rem; /* 128px */
+}
+@mixin pl-32 {
+  padding-left: 8rem; /* 128px */
+}
+@mixin p-36 {
+  padding: 9rem; /* 144px */
+}
+@mixin px-36 {
+  padding-left: 9rem; /* 144px */
+
+  padding-right: 9rem; /* 144px */
+}
+@mixin py-36 {
+  padding-top: 9rem; /* 144px */
+
+  padding-bottom: 9rem; /* 144px */
+}
+@mixin ps-36 {
+  padding-inline-start: 9rem; /* 144px */
+}
+@mixin pe-36 {
+  padding-inline-end: 9rem; /* 144px */
+}
+@mixin pt-36 {
+  padding-top: 9rem; /* 144px */
+}
+@mixin pr-36 {
+  padding-right: 9rem; /* 144px */
+}
+@mixin pb-36 {
+  padding-bottom: 9rem; /* 144px */
+}
+@mixin pl-36 {
+  padding-left: 9rem; /* 144px */
+}
+@mixin p-40 {
+  padding: 10rem; /* 160px */
+}
+@mixin px-40 {
+  padding-left: 10rem; /* 160px */
+
+  padding-right: 10rem; /* 160px */
+}
+@mixin py-40 {
+  padding-top: 10rem; /* 160px */
+
+  padding-bottom: 10rem; /* 160px */
+}
+@mixin ps-40 {
+  padding-inline-start: 10rem; /* 160px */
+}
+@mixin pe-40 {
+  padding-inline-end: 10rem; /* 160px */
+}
+@mixin pt-40 {
+  padding-top: 10rem; /* 160px */
+}
+@mixin pr-40 {
+  padding-right: 10rem; /* 160px */
+}
+@mixin pb-40 {
+  padding-bottom: 10rem; /* 160px */
+}
+@mixin pl-40 {
+  padding-left: 10rem; /* 160px */
+}
+@mixin p-44 {
+  padding: 11rem; /* 176px */
+}
+@mixin px-44 {
+  padding-left: 11rem; /* 176px */
+
+  padding-right: 11rem; /* 176px */
+}
+@mixin py-44 {
+  padding-top: 11rem; /* 176px */
+
+  padding-bottom: 11rem; /* 176px */
+}
+@mixin ps-44 {
+  padding-inline-start: 11rem; /* 176px */
+}
+@mixin pe-44 {
+  padding-inline-end: 11rem; /* 176px */
+}
+@mixin pt-44 {
+  padding-top: 11rem; /* 176px */
+}
+@mixin pr-44 {
+  padding-right: 11rem; /* 176px */
+}
+@mixin pb-44 {
+  padding-bottom: 11rem; /* 176px */
+}
+@mixin pl-44 {
+  padding-left: 11rem; /* 176px */
+}
+@mixin p-48 {
+  padding: 12rem; /* 192px */
+}
+@mixin px-48 {
+  padding-left: 12rem; /* 192px */
+  padding-right: 12rem; /* 192px */
+}
+@mixin py-48 {
+  padding-top: 12rem; /* 192px */
+  padding-bottom: 12rem; /* 192px */
+}
+@mixin ps-48 {
+  padding-inline-start: 12rem; /* 192px */
+}
+@mixin pe-48 {
+  padding-inline-end: 12rem; /* 192px */
+}
+@mixin pt-48 {
+  padding-top: 12rem; /* 192px */
+}
+@mixin pr-48 {
+  padding-right: 12rem; /* 192px */
+}
+@mixin pb-48 {
+  padding-bottom: 12rem; /* 192px */
+}
+@mixin pl-48 {
+  padding-left: 12rem; /* 192px */
+}
+@mixin p-52 {
+  padding: 13rem; /* 208px */
+}
+@mixin px-52 {
+  padding-left: 13rem; /* 208px */
+
+  padding-right: 13rem; /* 208px */
+}
+@mixin py-52 {
+  padding-top: 13rem; /* 208px */
+
+  padding-bottom: 13rem; /* 208px */
+}
+@mixin ps-52 {
+  padding-inline-start: 13rem; /* 208px */
+}
+@mixin pe-52 {
+  padding-inline-end: 13rem; /* 208px */
+}
+@mixin pt-52 {
+  padding-top: 13rem; /* 208px */
+}
+@mixin pr-52 {
+  padding-right: 13rem; /* 208px */
+}
+@mixin pb-52 {
+  padding-bottom: 13rem; /* 208px */
+}
+@mixin pl-52 {
+  padding-left: 13rem; /* 208px */
+}
+@mixin p-56 {
+  padding: 14rem; /* 224px */
+}
+@mixin px-56 {
+  padding-left: 14rem; /* 224px */
+
+  padding-right: 14rem; /* 224px */
+}
+@mixin py-56 {
+  padding-top: 14rem; /* 224px */
+
+  padding-bottom: 14rem; /* 224px */
+}
+@mixin ps-56 {
+  padding-inline-start: 14rem; /* 224px */
+}
+@mixin pe-56 {
+  padding-inline-end: 14rem; /* 224px */
+}
+@mixin pt-56 {
+  padding-top: 14rem; /* 224px */
+}
+@mixin pr-56 {
+  padding-right: 14rem; /* 224px */
+}
+@mixin pb-56 {
+  padding-bottom: 14rem; /* 224px */
+}
+@mixin pl-56 {
+  padding-left: 14rem; /* 224px */
+}
+@mixin p-60 {
+  padding: 15rem; /* 240px */
+}
+@mixin px-60 {
+  padding-left: 15rem; /* 240px */
+
+  padding-right: 15rem; /* 240px */
+}
+@mixin py-60 {
+  padding-top: 15rem; /* 240px */
+
+  padding-bottom: 15rem; /* 240px */
+}
+@mixin ps-60 {
+  padding-inline-start: 15rem; /* 240px */
+}
+@mixin pe-60 {
+  padding-inline-end: 15rem; /* 240px */
+}
+@mixin pt-60 {
+  padding-top: 15rem; /* 240px */
+}
+@mixin pr-60 {
+  padding-right: 15rem; /* 240px */
+}
+@mixin pb-60 {
+  padding-bottom: 15rem; /* 240px */
+}
+@mixin pl-60 {
+  padding-left: 15rem; /* 240px */
+}
+@mixin p-64 {
+  padding: 16rem; /* 256px */
+}
+@mixin px-64 {
+  padding-left: 16rem; /* 256px */
+
+  padding-right: 16rem; /* 256px */
+}
+@mixin py-64 {
+  padding-top: 16rem; /* 256px */
+
+  padding-bottom: 16rem; /* 256px */
+}
+@mixin ps-64 {
+  padding-inline-start: 16rem; /* 256px */
+}
+@mixin pe-64 {
+  padding-inline-end: 16rem; /* 256px */
+}
+@mixin pt-64 {
+  padding-top: 16rem; /* 256px */
+}
+@mixin pr-64 {
+  padding-right: 16rem; /* 256px */
+}
+@mixin pb-64 {
+  padding-bottom: 16rem; /* 256px */
+}
+@mixin pl-64 {
+  padding-left: 16rem; /* 256px */
+}
+@mixin p-72 {
+  padding: 18rem; /* 288px */
+}
+@mixin px-72 {
+  padding-left: 18rem; /* 288px */
+
+  padding-right: 18rem; /* 288px */
+}
+@mixin py-72 {
+  padding-top: 18rem; /* 288px */
+
+  padding-bottom: 18rem; /* 288px */
+}
+@mixin ps-72 {
+  padding-inline-start: 18rem; /* 288px */
+}
+@mixin pe-72 {
+  padding-inline-end: 18rem; /* 288px */
+}
+@mixin pt-72 {
+  padding-top: 18rem; /* 288px */
+}
+@mixin pr-72 {
+  padding-right: 18rem; /* 288px */
+}
+@mixin pb-72 {
+  padding-bottom: 18rem; /* 288px */
+}
+@mixin pl-72 {
+  padding-left: 18rem; /* 288px */
+}
+@mixin p-80 {
+  padding: 20rem; /* 320px */
+}
+@mixin px-80 {
+  padding-left: 20rem; /* 320px */
+
+  padding-right: 20rem; /* 320px */
+}
+@mixin py-80 {
+  padding-top: 20rem; /* 320px */
+
+  padding-bottom: 20rem; /* 320px */
+}
+@mixin ps-80 {
+  padding-inline-start: 20rem; /* 320px */
+}
+@mixin pe-80 {
+  padding-inline-end: 20rem; /* 320px */
+}
+@mixin pt-80 {
+  padding-top: 20rem; /* 320px */
+}
+@mixin pr-80 {
+  padding-right: 20rem; /* 320px */
+}
+@mixin pb-80 {
+  padding-bottom: 20rem; /* 320px */
+}
+@mixin pl-80 {
+  padding-left: 20rem; /* 320px */
+}
+@mixin p-96 {
+  padding: 24rem; /* 384px */
+}
+@mixin px-96 {
+  padding-left: 24rem; /* 384px */
+
+  padding-right: 24rem; /* 384px */
+}
+@mixin py-96 {
+  padding-top: 24rem; /* 384px */
+
+  padding-bottom: 24rem; /* 384px */
+}
+@mixin ps-96 {
+  padding-inline-start: 24rem; /* 384px */
+}
+@mixin pe-96 {
+  padding-inline-end: 24rem; /* 384px */
+}
+@mixin pt-96 {
+  padding-top: 24rem; /* 384px */
+}
+@mixin pr-96 {
+  padding-right: 24rem; /* 384px */
+}
+@mixin pb-96 {
+  padding-bottom: 24rem; /* 384px */
+}
+@mixin pl-96 {
+  padding-left: 24rem; /* 384px */
+}
+@mixin m-0 {
+  margin: 0px;
+}
+@mixin mx-0 {
+  margin-left: 0px;
+  margin-right: 0px;
+}
+@mixin my-0 {
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+@mixin ms-0 {
+  margin-inline-start: 0px;
+}
+@mixin me-0 {
+  margin-inline-end: 0px;
+}
+@mixin mt-0 {
+  margin-top: 0px;
+}
+@mixin mr-0 {
+  margin-right: 0px;
+}
+@mixin mb-0 {
+  margin-bottom: 0px;
+}
+@mixin ml-0 {
+  margin-left: 0px;
+}
+
+@mixin -m-px {
+  margin: -1px;
+}
+@mixin -mx-px {
+  margin-left: -1px;
+  margin-right: -1px;
+}
+@mixin -my-px {
+  margin-top: -1px;
+  margin-bottom: -1px;
+}
+@mixin -ms-px {
+  margin-inline-start: -1px;
+}
+@mixin -me-px {
+  margin-inline-end: -1px;
+}
+@mixin -mt-px {
+  margin-top: -1px;
+}
+@mixin -mr-px {
+  margin-right: -1px;
+}
+@mixin -mb-px {
+  margin-bottom: -1px;
+}
+@mixin -ml-px {
+  margin-left: -1px;
+}
+@mixin -m-0_5 {
+  margin: -0.125rem; /* 2px */
+}
+@mixin -mx-0_5 {
+  margin-left: -0.125rem; /* 2px */
+  margin-right: -0.125rem; /* 2px */
+}
+@mixin -my-0_5 {
+  margin-top: -0.125rem; /* 2px */
+  margin-bottom: -0.125rem; /* 2px */
+}
+@mixin -ms-0_5 {
+  margin-inline-start: -0.125rem; /* 2px */
+}
+@mixin -me-0_5 {
+  margin-inline-end: -0.125rem; /* 2px */
+}
+@mixin -mt-0_5 {
+  margin-top: -0.125rem; /* 2px */
+}
+@mixin -mr-0_5 {
+  margin-right: -0.125rem; /* 2px */
+}
+@mixin -mb-0_5 {
+  margin-bottom: -0.125rem; /* 2px */
+}
+@mixin -ml-0_5 {
+  margin-left: -0.125rem; /* 2px */
+}
+@mixin -m-1 {
+  margin: -0.25rem; /* 4px */
+}
+@mixin -mx-1 {
+  margin-left: -0.25rem; /* 4px */
+  margin-right: -0.25rem; /* 4px */
+}
+@mixin -my-1 {
+  margin-top: -0.25rem; /* 4px */
+  margin-bottom: -0.25rem; /* 4px */
+}
+@mixin -ms-1 {
+  margin-inline-start: -0.25rem; /* 4px */
+}
+@mixin -me-1 {
+  margin-inline-end: -0.25rem; /* 4px */
+}
+@mixin -mt-1 {
+  margin-top: -0.25rem; /* 4px */
+}
+@mixin -mr-1 {
+  margin-right: -0.25rem; /* 4px */
+}
+@mixin -mb-1 {
+  margin-bottom: -0.25rem; /* 4px */
+}
+@mixin -ml-1 {
+  margin-left: -0.25rem; /* 4px */
+}
+@mixin -m-1_5 {
+  margin: -0.375rem; /* 6px */
+}
+@mixin -mx-1_5 {
+  margin-left: -0.375rem; /* 6px */
+  margin-right: -0.375rem; /* 6px */
+}
+@mixin -my-1_5 {
+  margin-top: -0.375rem; /* 6px */
+  margin-bottom: -0.375rem; /* 6px */
+}
+@mixin -ms-1_5 {
+  margin-inline-start: -0.375rem; /* 6px */
+}
+@mixin -me-1_5 {
+  margin-inline-end: -0.375rem; /* 6px */
+}
+@mixin -mt-1_5 {
+  margin-top: -0.375rem; /* 6px */
+}
+@mixin -mr-1_5 {
+  margin-right: -0.375rem; /* 6px */
+}
+@mixin -mb-1_5 {
+  margin-bottom: -0.375rem; /* 6px */
+}
+@mixin -ml-1_5 {
+  margin-left: -0.375rem; /* 6px */
+}
+@mixin -m-2 {
+  margin: -0.5rem; /* 8px */
+}
+@mixin -mx-2 {
+  margin-left: -0.5rem; /* 8px */
+  margin-right: -0.5rem; /* 8px */
+}
+@mixin -my-2 {
+  margin-top: -0.5rem; /* 8px */
+  margin-bottom: -0.5rem; /* 8px */
+}
+@mixin -ms-2 {
+  margin-inline-start: -0.5rem; /* 8px */
+}
+@mixin -me-2 {
+  margin-inline-end: -0.5rem; /* 8px */
+}
+@mixin -mt-2 {
+  margin-top: -0.5rem; /* 8px */
+}
+@mixin -mr-2 {
+  margin-right: -0.5rem; /* 8px */
+}
+@mixin -mb-2 {
+  margin-bottom: -0.5rem; /* 8px */
+}
+@mixin -ml-2 {
+  margin-left: -0.5rem; /* 8px */
+}
+@mixin -m-2_5 {
+  margin: -0.625rem; /* 10px */
+}
+@mixin -mx-2_5 {
+  margin-left: -0.625rem; /* 10px */
+  margin-right: -0.625rem; /* 10px */
+}
+@mixin -my-2_5 {
+  margin-top: -0.625rem; /* 10px */
+  margin-bottom: -0.625rem; /* 10px */
+}
+@mixin -ms-2_5 {
+  margin-inline-start: -0.625rem; /* 10px */
+}
+@mixin -me-2_5 {
+  margin-inline-end: -0.625rem; /* 10px */
+}
+@mixin -mt-2_5 {
+  margin-top: -0.625rem; /* 10px */
+}
+@mixin -mr-2_5 {
+  margin-right: -0.625rem; /* 10px */
+}
+@mixin -mb-2_5 {
+  margin-bottom: -0.625rem; /* 10px */
+}
+@mixin -ml-2_5 {
+  margin-left: -0.625rem; /* 10px */
+}
+@mixin -m-3 {
+  margin: -0.75rem; /* 12px */
+}
+@mixin -mx-3 {
+  margin-left: -0.75rem; /* 12px */
+  margin-right: -0.75rem; /* 12px */
+}
+@mixin -my-3 {
+  margin-top: -0.75rem; /* 12px */
+  margin-bottom: -0.75rem; /* 12px */
+}
+@mixin -ms-3 {
+  margin-inline-start: -0.75rem; /* 12px */
+}
+@mixin -me-3 {
+  margin-inline-end: -0.75rem; /* 12px */
+}
+@mixin -mt-3 {
+  margin-top: -0.75rem; /* 12px */
+}
+@mixin -mr-3 {
+  margin-right: -0.75rem; /* 12px */
+}
+@mixin -mb-3 {
+  margin-bottom: -0.75rem; /* 12px */
+}
+@mixin -ml-3 {
+  margin-left: -0.75rem; /* 12px */
+}
+@mixin -m-3_5 {
+  margin: -0.875rem; /* 14px */
+}
+@mixin -mx-3_5 {
+  margin-left: -0.875rem; /* 14px */
+  margin-right: -0.875rem; /* 14px */
+}
+@mixin -my-3_5 {
+  margin-top: -0.875rem; /* 14px */
+  margin-bottom: -0.875rem; /* 14px */
+}
+@mixin -ms-3_5 {
+  margin-inline-start: -0.875rem; /* 14px */
+}
+@mixin -me-3_5 {
+  margin-inline-end: -0.875rem; /* 14px */
+}
+@mixin -mt-3_5 {
+  margin-top: -0.875rem; /* 14px */
+}
+@mixin -mr-3_5 {
+  margin-right: -0.875rem; /* 14px */
+}
+@mixin -mb-3_5 {
+  margin-bottom: -0.875rem; /* 14px */
+}
+@mixin -ml-3_5 {
+  margin-left: -0.875rem; /* 14px */
+}
+@mixin -m-4 {
+  margin: -1rem; /* 16px */
+}
+@mixin -mx-4 {
+  margin-left: -1rem; /* 16px */
+  margin-right: -1rem; /* 16px */
+}
+@mixin -my-4 {
+  margin-top: -1rem; /* 16px */
+  margin-bottom: -1rem; /* 16px */
+}
+@mixin -ms-4 {
+  margin-inline-start: -1rem; /* 16px */
+}
+@mixin -me-4 {
+  margin-inline-end: -1rem; /* 16px */
+}
+@mixin -mt-4 {
+  margin-top: -1rem; /* 16px */
+}
+@mixin -mr-4 {
+  margin-right: -1rem; /* 16px */
+}
+@mixin -mb-4 {
+  margin-bottom: -1rem; /* 16px */
+}
+@mixin -ml-4 {
+  margin-left: -1rem; /* 16px */
+}
+@mixin -m-5 {
+  margin: -1.25rem; /* 20px */
+}
+@mixin -mx-5 {
+  margin-left: -1.25rem; /* 20px */
+  margin-right: -1.25rem; /* 20px */
+}
+@mixin -my-5 {
+  margin-top: -1.25rem; /* 20px */
+  margin-bottom: -1.25rem; /* 20px */
+}
+@mixin -ms-5 {
+  margin-inline-start: -1.25rem; /* 20px */
+}
+@mixin -me-5 {
+  margin-inline-end: -1.25rem; /* 20px */
+}
+@mixin -mt-5 {
+  margin-top: -1.25rem; /* 20px */
+}
+@mixin -mr-5 {
+  margin-right: -1.25rem; /* 20px */
+}
+@mixin -mb-5 {
+  margin-bottom: -1.25rem; /* 20px */
+}
+@mixin -ml-5 {
+  margin-left: -1.25rem; /* 20px */
+}
+@mixin -m-6 {
+  margin: -1.5rem; /* 24px */
+}
+@mixin -mx-6 {
+  margin-left: -1.5rem; /* 24px */
+  margin-right: -1.5rem; /* 24px */
+}
+@mixin -my-6 {
+  margin-top: -1.5rem; /* 24px */
+  margin-bottom: -1.5rem; /* 24px */
+}
+@mixin -ms-6 {
+  margin-inline-start: -1.5rem; /* 24px */
+}
+@mixin -me-6 {
+  margin-inline-end: -1.5rem; /* 24px */
+}
+@mixin -mt-6 {
+  margin-top: -1.5rem; /* 24px */
+}
+@mixin -mr-6 {
+  margin-right: -1.5rem; /* 24px */
+}
+@mixin -mb-6 {
+  margin-bottom: -1.5rem; /* 24px */
+}
+@mixin -ml-6 {
+  margin-left: -1.5rem; /* 24px */
+}
+@mixin -m-7 {
+  margin: -1.75rem; /* 28px */
+}
+@mixin -mx-7 {
+  margin-left: -1.75rem; /* 28px */
+  margin-right: -1.75rem; /* 28px */
+}
+@mixin -my-7 {
+  margin-top: -1.75rem; /* 28px */
+  margin-bottom: -1.75rem; /* 28px */
+}
+@mixin -ms-7 {
+  margin-inline-start: -1.75rem; /* 28px */
+}
+@mixin -me-7 {
+  margin-inline-end: -1.75rem; /* 28px */
+}
+@mixin -mt-7 {
+  margin-top: -1.75rem; /* 28px */
+}
+@mixin -mr-7 {
+  margin-right: -1.75rem; /* 28px */
+}
+@mixin -mb-7 {
+  margin-bottom: -1.75rem; /* 28px */
+}
+@mixin -ml-7 {
+  margin-left: -1.75rem; /* 28px */
+}
+@mixin -m-8 {
+  margin: -2rem; /* 32px */
+}
+@mixin -mx-8 {
+  margin-left: -2rem; /* 32px */
+  margin-right: -2rem; /* 32px */
+}
+@mixin -my-8 {
+  margin-top: -2rem; /* 32px */
+  margin-bottom: -2rem; /* 32px */
+}
+@mixin -ms-8 {
+  margin-inline-start: -2rem; /* 32px */
+}
+@mixin -me-8 {
+  margin-inline-end: -2rem; /* 32px */
+}
+@mixin -mt-8 {
+  margin-top: -2rem; /* 32px */
+}
+@mixin -mr-8 {
+  margin-right: -2rem; /* 32px */
+}
+@mixin -mb-8 {
+  margin-bottom: -2rem; /* 32px */
+}
+@mixin -ml-8 {
+  margin-left: -2rem; /* 32px */
+}
+@mixin -m-9 {
+  margin: -2.25rem; /* 36px */
+}
+@mixin -mx-9 {
+  margin-left: -2.25rem; /* 36px */
+  margin-right: -2.25rem; /* 36px */
+}
+@mixin -my-9 {
+  margin-top: -2.25rem; /* 36px */
+  margin-bottom: -2.25rem; /* 36px */
+}
+@mixin -ms-9 {
+  margin-inline-start: -2.25rem; /* 36px */
+}
+@mixin -me-9 {
+  margin-inline-end: -2.25rem; /* 36px */
+}
+@mixin -mt-9 {
+  margin-top: -2.25rem; /* 36px */
+}
+@mixin -mr-9 {
+  margin-right: -2.25rem; /* 36px */
+}
+@mixin -mb-9 {
+  margin-bottom: -2.25rem; /* 36px */
+}
+@mixin -ml-9 {
+  margin-left: -2.25rem; /* 36px */
+}
+@mixin -m-10 {
+  margin: -2.5rem; /* 40px */
+}
+@mixin -mx-10 {
+  margin-left: -2.5rem; /* 40px */
+  margin-right: -2.5rem; /* 40px */
+}
+@mixin -my-10 {
+  margin-top: -2.5rem; /* 40px */
+  margin-bottom: -2.5rem; /* 40px */
+}
+@mixin -ms-10 {
+  margin-inline-start: -2.5rem; /* 40px */
+}
+@mixin -me-10 {
+  margin-inline-end: -2.5rem; /* 40px */
+}
+@mixin -mt-10 {
+  margin-top: -2.5rem; /* 40px */
+}
+@mixin -mr-10 {
+  margin-right: -2.5rem; /* 40px */
+}
+@mixin -mb-10 {
+  margin-bottom: -2.5rem; /* 40px */
+}
+@mixin -ml-10 {
+  margin-left: -2.5rem; /* 40px */
+}
+@mixin -m-11 {
+  margin: -2.75rem; /* 44px */
+}
+@mixin -mx-11 {
+  margin-left: -2.75rem; /* 44px */
+  margin-right: -2.75rem; /* 44px */
+}
+@mixin -my-11 {
+  margin-top: -2.75rem; /* 44px */
+  margin-bottom: -2.75rem; /* 44px */
+}
+@mixin -ms-11 {
+  margin-inline-start: -2.75rem; /* 44px */
+}
+@mixin -me-11 {
+  margin-inline-end: -2.75rem; /* 44px */
+}
+@mixin -mt-11 {
+  margin-top: -2.75rem; /* 44px */
+}
+@mixin -mr-11 {
+  margin-right: -2.75rem; /* 44px */
+}
+@mixin -mb-11 {
+  margin-bottom: -2.75rem; /* 44px */
+}
+@mixin -ml-11 {
+  margin-left: -2.75rem; /* 44px */
+}
+@mixin -m-12 {
+  margin: -3rem; /* 48px */
+}
+@mixin -mx-12 {
+  margin-left: -3rem; /* 48px */
+  margin-right: -3rem; /* 48px */
+}
+@mixin -my-12 {
+  margin-top: -3rem; /* 48px */
+  margin-bottom: -3rem; /* 48px */
+}
+@mixin -ms-12 {
+  margin-inline-start: -3rem; /* 48px */
+}
+@mixin -me-12 {
+  margin-inline-end: -3rem; /* 48px */
+}
+@mixin -mt-12 {
+  margin-top: -3rem; /* 48px */
+}
+@mixin -mr-12 {
+  margin-right: -3rem; /* 48px */
+}
+@mixin -mb-12 {
+  margin-bottom: -3rem; /* 48px */
+}
+@mixin -ml-12 {
+  margin-left: -3rem; /* 48px */
+}
+@mixin -m-14 {
+  margin: -3.5rem; /* 56px */
+}
+@mixin -mx-14 {
+  margin-left: -3.5rem; /* 56px */
+  margin-right: -3.5rem; /* 56px */
+}
+@mixin -my-14 {
+  margin-top: -3.5rem; /* 56px */
+  margin-bottom: -3.5rem; /* 56px */
+}
+@mixin -ms-14 {
+  margin-inline-start: -3.5rem; /* 56px */
+}
+@mixin -me-14 {
+  margin-inline-end: -3.5rem; /* 56px */
+}
+@mixin -mt-14 {
+  margin-top: -3.5rem; /* 56px */
+}
+@mixin -mr-14 {
+  margin-right: -3.5rem; /* 56px */
+}
+@mixin -mb-14 {
+  margin-bottom: -3.5rem; /* 56px */
+}
+@mixin -ml-14 {
+  margin-left: -3.5rem; /* 56px */
+}
+@mixin -m-16 {
+  margin: -4rem; /* 64px */
+}
+@mixin -mx-16 {
+  margin-left: -4rem; /* 64px */
+  margin-right: -4rem; /* 64px */
+}
+@mixin -my-16 {
+  margin-top: -4rem; /* 64px */
+  margin-bottom: -4rem; /* 64px */
+}
+@mixin -ms-16 {
+  margin-inline-start: -4rem; /* 64px */
+}
+@mixin -me-16 {
+  margin-inline-end: -4rem; /* 64px */
+}
+@mixin -mt-16 {
+  margin-top: -4rem; /* 64px */
+}
+@mixin -mr-16 {
+  margin-right: -4rem; /* 64px */
+}
+@mixin -mb-16 {
+  margin-bottom: -4rem; /* 64px */
+}
+@mixin -ml-16 {
+  margin-left: -4rem; /* 64px */
+}
+@mixin -m-20 {
+  margin: -5rem; /* 80px */
+}
+@mixin -mx-20 {
+  margin-left: -5rem; /* 80px */
+  margin-right: -5rem; /* 80px */
+}
+@mixin -my-20 {
+  margin-top: -5rem; /* 80px */
+  margin-bottom: -5rem; /* 80px */
+}
+@mixin -ms-20 {
+  margin-inline-start: -5rem; /* 80px */
+}
+@mixin -me-20 {
+  margin-inline-end: -5rem; /* 80px */
+}
+@mixin -mt-20 {
+  margin-top: -5rem; /* 80px */
+}
+@mixin -mr-20 {
+  margin-right: -5rem; /* 80px */
+}
+@mixin -mb-20 {
+  margin-bottom: -5rem; /* 80px */
+}
+@mixin -ml-20 {
+  margin-left: -5rem; /* 80px */
+}
+@mixin -m-24 {
+  margin: -6rem; /* 96px */
+}
+@mixin -mx-24 {
+  margin-left: -6rem; /* 96px */
+  margin-right: -6rem; /* 96px */
+}
+@mixin -my-24 {
+  margin-top: -6rem; /* 96px */
+  margin-bottom: -6rem; /* 96px */
+}
+@mixin -ms-24 {
+  margin-inline-start: -6rem; /* 96px */
+}
+@mixin -me-24 {
+  margin-inline-end: -6rem; /* 96px */
+}
+@mixin -mt-24 {
+  margin-top: -6rem; /* 96px */
+}
+@mixin -mr-24 {
+  margin-right: -6rem; /* 96px */
+}
+@mixin -mb-24 {
+  margin-bottom: -6rem; /* 96px */
+}
+@mixin -ml-24 {
+  margin-left: -6rem; /* 96px */
+}
+@mixin -m-28 {
+  margin: -7rem; /* 112px */
+}
+@mixin -mx-28 {
+  margin-left: -7rem; /* 112px */
+  margin-right: -7rem; /* 112px */
+}
+@mixin -my-28 {
+  margin-top: -7rem; /* 112px */
+  margin-bottom: -7rem; /* 112px */
+}
+@mixin -ms-28 {
+  margin-inline-start: -7rem; /* 112px */
+}
+@mixin -me-28 {
+  margin-inline-end: -7rem; /* 112px */
+}
+@mixin -mt-28 {
+  margin-top: -7rem; /* 112px */
+}
+@mixin -mr-28 {
+  margin-right: -7rem; /* 112px */
+}
+@mixin -mb-28 {
+  margin-bottom: -7rem; /* 112px */
+}
+@mixin -ml-28 {
+  margin-left: -7rem; /* 112px */
+}
+@mixin -m-32 {
+  margin: -8rem; /* 128px */
+}
+@mixin -mx-32 {
+  margin-left: -8rem; /* 128px */
+  margin-right: -8rem; /* 128px */
+}
+@mixin -my-32 {
+  margin-top: -8rem; /* 128px */
+  margin-bottom: -8rem; /* 128px */
+}
+@mixin -ms-32 {
+  margin-inline-start: -8rem; /* 128px */
+}
+@mixin -me-32 {
+  margin-inline-end: -8rem; /* 128px */
+}
+@mixin -mt-32 {
+  margin-top: -8rem; /* 128px */
+}
+@mixin -mr-32 {
+  margin-right: -8rem; /* 128px */
+}
+@mixin -mb-32 {
+  margin-bottom: -8rem; /* 128px */
+}
+@mixin -ml-32 {
+  margin-left: -8rem; /* 128px */
+}
+@mixin -m-36 {
+  margin: -9rem; /* 144px */
+}
+@mixin -mx-36 {
+  margin-left: -9rem; /* 144px */
+  margin-right: -9rem; /* 144px */
+}
+@mixin -my-36 {
+  margin-top: -9rem; /* 144px */
+  margin-bottom: -9rem; /* 144px */
+}
+@mixin -ms-36 {
+  margin-inline-start: -9rem; /* 144px */
+}
+@mixin -me-36 {
+  margin-inline-end: -9rem; /* 144px */
+}
+@mixin -mt-36 {
+  margin-top: -9rem; /* 144px */
+}
+@mixin -mr-36 {
+  margin-right: -9rem; /* 144px */
+}
+@mixin -mb-36 {
+  margin-bottom: -9rem; /* 144px */
+}
+@mixin -ml-36 {
+  margin-left: -9rem; /* 144px */
+}
+@mixin -m-40 {
+  margin: -10rem; /* 160px */
+}
+@mixin -mx-40 {
+  margin-left: -10rem; /* 160px */
+  margin-right: -10rem; /* 160px */
+}
+@mixin -my-40 {
+  margin-top: -10rem; /* 160px */
+  margin-bottom: -10rem; /* 160px */
+}
+@mixin -ms-40 {
+  margin-inline-start: -10rem; /* 160px */
+}
+@mixin -me-40 {
+  margin-inline-end: -10rem; /* 160px */
+}
+@mixin -mt-40 {
+  margin-top: -10rem; /* 160px */
+}
+@mixin -mr-40 {
+  margin-right: -10rem; /* 160px */
+}
+@mixin -mb-40 {
+  margin-bottom: -10rem; /* 160px */
+}
+@mixin -ml-40 {
+  margin-left: -10rem; /* 160px */
+}
+@mixin -m-44 {
+  margin: -11rem; /* 176px */
+}
+@mixin -mx-44 {
+  margin-left: -11rem; /* 176px */
+  margin-right: -11rem; /* 176px */
+}
+@mixin -my-44 {
+  margin-top: -11rem; /* 176px */
+  margin-bottom: -11rem; /* 176px */
+}
+@mixin -ms-44 {
+  margin-inline-start: -11rem; /* 176px */
+}
+@mixin -me-44 {
+  margin-inline-end: -11rem; /* 176px */
+}
+@mixin -mt-44 {
+  margin-top: -11rem; /* 176px */
+}
+@mixin -mr-44 {
+  margin-right: -11rem; /* 176px */
+}
+@mixin -mb-44 {
+  margin-bottom: -11rem; /* 176px */
+}
+@mixin -ml-44 {
+  margin-left: -11rem; /* 176px */
+}
+@mixin -m-48 {
+  margin: -12rem; /* 192px */
+}
+@mixin -mx-48 {
+  margin-left: -12rem; /* 192px */
+  margin-right: -12rem; /* 192px */
+}
+@mixin -my-48 {
+  margin-top: -12rem; /* 192px */
+  margin-bottom: -12rem; /* 192px */
+}
+@mixin -ms-48 {
+  margin-inline-start: -12rem; /* 192px */
+}
+@mixin -me-48 {
+  margin-inline-end: -12rem; /* 192px */
+}
+@mixin -mt-48 {
+  margin-top: -12rem; /* 192px */
+}
+@mixin -mr-48 {
+  margin-right: -12rem; /* 192px */
+}
+@mixin -mb-48 {
+  margin-bottom: -12rem; /* 192px */
+}
+@mixin -ml-48 {
+  margin-left: -12rem; /* 192px */
+}
+@mixin -m-52 {
+  margin: -13rem; /* 208px */
+}
+@mixin -mx-52 {
+  margin-left: -13rem; /* 208px */
+  margin-right: -13rem; /* 208px */
+}
+@mixin -my-52 {
+  margin-top: -13rem; /* 208px */
+  margin-bottom: -13rem; /* 208px */
+}
+@mixin -ms-52 {
+  margin-inline-start: -13rem; /* 208px */
+}
+@mixin -me-52 {
+  margin-inline-end: -13rem; /* 208px */
+}
+@mixin -mt-52 {
+  margin-top: -13rem; /* 208px */
+}
+@mixin -mr-52 {
+  margin-right: -13rem; /* 208px */
+}
+@mixin -mb-52 {
+  margin-bottom: -13rem; /* 208px */
+}
+@mixin -ml-52 {
+  margin-left: -13rem; /* 208px */
+}
+@mixin -m-56 {
+  margin: -14rem; /* 224px */
+}
+@mixin -mx-56 {
+  margin-left: -14rem; /* 224px */
+  margin-right: -14rem; /* 224px */
+}
+@mixin -my-56 {
+  margin-top: -14rem; /* 224px */
+  margin-bottom: -14rem; /* 224px */
+}
+@mixin -ms-56 {
+  margin-inline-start: -14rem; /* 224px */
+}
+@mixin -me-56 {
+  margin-inline-end: -14rem; /* 224px */
+}
+@mixin -mt-56 {
+  margin-top: -14rem; /* 224px */
+}
+@mixin -mr-56 {
+  margin-right: -14rem; /* 224px */
+}
+@mixin -mb-56 {
+  margin-bottom: -14rem; /* 224px */
+}
+@mixin -ml-56 {
+  margin-left: -14rem; /* 224px */
+}
+@mixin -m-60 {
+  margin: -15rem; /* 240px */
+}
+@mixin -mx-60 {
+  margin-left: -15rem; /* 240px */
+  margin-right: -15rem; /* 240px */
+}
+@mixin -my-60 {
+  margin-top: -15rem; /* 240px */
+  margin-bottom: -15rem; /* 240px */
+}
+@mixin -ms-60 {
+  margin-inline-start: -15rem; /* 240px */
+}
+@mixin -me-60 {
+  margin-inline-end: -15rem; /* 240px */
+}
+@mixin -mt-60 {
+  margin-top: -15rem; /* 240px */
+}
+@mixin -mr-60 {
+  margin-right: -15rem; /* 240px */
+}
+@mixin -mb-60 {
+  margin-bottom: -15rem; /* 240px */
+}
+@mixin -ml-60 {
+  margin-left: -15rem; /* 240px */
+}
+@mixin -m-64 {
+  margin: -16rem; /* 256px */
+}
+@mixin -mx-64 {
+  margin-left: -16rem; /* 256px */
+  margin-right: -16rem; /* 256px */
+}
+@mixin -my-64 {
+  margin-top: -16rem; /* 256px */
+  margin-bottom: -16rem; /* 256px */
+}
+@mixin -ms-64 {
+  margin-inline-start: -16rem; /* 256px */
+}
+@mixin -me-64 {
+  margin-inline-end: -16rem; /* 256px */
+}
+@mixin -mt-64 {
+  margin-top: -16rem; /* 256px */
+}
+@mixin -mr-64 {
+  margin-right: -16rem; /* 256px */
+}
+@mixin -mb-64 {
+  margin-bottom: -16rem; /* 256px */
+}
+@mixin -ml-64 {
+  margin-left: -16rem; /* 256px */
+}
+@mixin -m-72 {
+  margin: -18rem; /* 288px */
+}
+@mixin -mx-72 {
+  margin-left: -18rem; /* 288px */
+  margin-right: -18rem; /* 288px */
+}
+@mixin -my-72 {
+  margin-top: -18rem; /* 288px */
+  margin-bottom: -18rem; /* 288px */
+}
+@mixin -ms-72 {
+  margin-inline-start: -18rem; /* 288px */
+}
+@mixin -me-72 {
+  margin-inline-end: -18rem; /* 288px */
+}
+@mixin -mt-72 {
+  margin-top: -18rem; /* 288px */
+}
+@mixin -mr-72 {
+  margin-right: -18rem; /* 288px */
+}
+@mixin -mb-72 {
+  margin-bottom: -18rem; /* 288px */
+}
+@mixin -ml-72 {
+  margin-left: -18rem; /* 288px */
+}
+@mixin -m-80 {
+  margin: -20rem; /* 320px */
+}
+@mixin -mx-80 {
+  margin-left: -20rem; /* 320px */
+  margin-right: -20rem; /* 320px */
+}
+@mixin -my-80 {
+  margin-top: -20rem; /* 320px */
+  margin-bottom: -20rem; /* 320px */
+}
+@mixin -ms-80 {
+  margin-inline-start: -20rem; /* 320px */
+}
+@mixin -me-80 {
+  margin-inline-end: -20rem; /* 320px */
+}
+@mixin -mt-80 {
+  margin-top: -20rem; /* 320px */
+}
+@mixin -mr-80 {
+  margin-right: -20rem; /* 320px */
+}
+@mixin -mb-80 {
+  margin-bottom: -20rem; /* 320px */
+}
+@mixin -ml-80 {
+  margin-left: -20rem; /* 320px */
+}
+@mixin -m-96 {
+  margin: -24rem; /* 384px */
+}
+@mixin -mx-96 {
+  margin-left: -24rem; /* 384px */
+  margin-right: -24rem; /* 384px */
+}
+@mixin -my-96 {
+  margin-top: -24rem; /* 384px */
+  margin-bottom: -24rem; /* 384px */
+}
+@mixin -ms-96 {
+  margin-inline-start: -24rem; /* 384px */
+}
+@mixin -me-96 {
+  margin-inline-end: -24rem; /* 384px */
+}
+@mixin -mt-96 {
+  margin-top: -24rem; /* 384px */
+}
+@mixin -mr-96 {
+  margin-right: -24rem; /* 384px */
+}
+@mixin -mb-96 {
+  margin-bottom: -24rem; /* 384px */
+}
+@mixin -ml-96 {
+  margin-left: -24rem; /* 384px */
+}
+
+@mixin m-px {
+  margin: 1px;
+}
+@mixin mx-px {
+  margin-left: 1px;
+  margin-right: 1px;
+}
+@mixin my-px {
+  margin-top: 1px;
+  margin-bottom: 1px;
+}
+@mixin ms-px {
+  margin-inline-start: 1px;
+}
+@mixin me-px {
+  margin-inline-end: 1px;
+}
+@mixin mt-px {
+  margin-top: 1px;
+}
+@mixin mr-px {
+  margin-right: 1px;
+}
+@mixin mb-px {
+  margin-bottom: 1px;
+}
+@mixin ml-px {
+  margin-left: 1px;
+}
+@mixin m-0_5 {
+  margin: 0.125rem; /* 2px */
+}
+@mixin mx-0_5 {
+  margin-left: 0.125rem; /* 2px */
+  margin-right: 0.125rem; /* 2px */
+}
+@mixin my-0_5 {
+  margin-top: 0.125rem; /* 2px */
+  margin-bottom: 0.125rem; /* 2px */
+}
+@mixin ms-0_5 {
+  margin-inline-start: 0.125rem; /* 2px */
+}
+@mixin me-0_5 {
+  margin-inline-end: 0.125rem; /* 2px */
+}
+@mixin mt-0_5 {
+  margin-top: 0.125rem; /* 2px */
+}
+@mixin mr-0_5 {
+  margin-right: 0.125rem; /* 2px */
+}
+@mixin mb-0_5 {
+  margin-bottom: 0.125rem; /* 2px */
+}
+@mixin ml-0_5 {
+  margin-left: 0.125rem; /* 2px */
+}
+@mixin m-1 {
+  margin: 0.25rem; /* 4px */
+}
+@mixin mx-1 {
+  margin-left: 0.25rem; /* 4px */
+  margin-right: 0.25rem; /* 4px */
+}
+@mixin my-1 {
+  margin-top: 0.25rem; /* 4px */
+  margin-bottom: 0.25rem; /* 4px */
+}
+@mixin ms-1 {
+  margin-inline-start: 0.25rem; /* 4px */
+}
+@mixin me-1 {
+  margin-inline-end: 0.25rem; /* 4px */
+}
+@mixin mt-1 {
+  margin-top: 0.25rem; /* 4px */
+}
+@mixin mr-1 {
+  margin-right: 0.25rem; /* 4px */
+}
+@mixin mb-1 {
+  margin-bottom: 0.25rem; /* 4px */
+}
+@mixin ml-1 {
+  margin-left: 0.25rem; /* 4px */
+}
+@mixin m-1_5 {
+  margin: 0.375rem; /* 6px */
+}
+@mixin mx-1_5 {
+  margin-left: 0.375rem; /* 6px */
+  margin-right: 0.375rem; /* 6px */
+}
+@mixin my-1_5 {
+  margin-top: 0.375rem; /* 6px */
+  margin-bottom: 0.375rem; /* 6px */
+}
+@mixin ms-1_5 {
+  margin-inline-start: 0.375rem; /* 6px */
+}
+@mixin me-1_5 {
+  margin-inline-end: 0.375rem; /* 6px */
+}
+@mixin mt-1_5 {
+  margin-top: 0.375rem; /* 6px */
+}
+@mixin mr-1_5 {
+  margin-right: 0.375rem; /* 6px */
+}
+@mixin mb-1_5 {
+  margin-bottom: 0.375rem; /* 6px */
+}
+@mixin ml-1_5 {
+  margin-left: 0.375rem; /* 6px */
+}
+@mixin m-2 {
+  margin: 0.5rem; /* 8px */
+}
+@mixin mx-2 {
+  margin-left: 0.5rem; /* 8px */
+  margin-right: 0.5rem; /* 8px */
+}
+@mixin my-2 {
+  margin-top: 0.5rem; /* 8px */
+  margin-bottom: 0.5rem; /* 8px */
+}
+@mixin ms-2 {
+  margin-inline-start: 0.5rem; /* 8px */
+}
+@mixin me-2 {
+  margin-inline-end: 0.5rem; /* 8px */
+}
+@mixin mt-2 {
+  margin-top: 0.5rem; /* 8px */
+}
+@mixin mr-2 {
+  margin-right: 0.5rem; /* 8px */
+}
+@mixin mb-2 {
+  margin-bottom: 0.5rem; /* 8px */
+}
+@mixin ml-2 {
+  margin-left: 0.5rem; /* 8px */
+}
+@mixin m-2_5 {
+  margin: 0.625rem; /* 10px */
+}
+@mixin mx-2_5 {
+  margin-left: 0.625rem; /* 10px */
+  margin-right: 0.625rem; /* 10px */
+}
+@mixin my-2_5 {
+  margin-top: 0.625rem; /* 10px */
+  margin-bottom: 0.625rem; /* 10px */
+}
+@mixin ms-2_5 {
+  margin-inline-start: 0.625rem; /* 10px */
+}
+@mixin me-2_5 {
+  margin-inline-end: 0.625rem; /* 10px */
+}
+@mixin mt-2_5 {
+  margin-top: 0.625rem; /* 10px */
+}
+@mixin mr-2_5 {
+  margin-right: 0.625rem; /* 10px */
+}
+@mixin mb-2_5 {
+  margin-bottom: 0.625rem; /* 10px */
+}
+@mixin ml-2_5 {
+  margin-left: 0.625rem; /* 10px */
+}
+@mixin m-3 {
+  margin: 0.75rem; /* 12px */
+}
+@mixin mx-3 {
+  margin-left: 0.75rem; /* 12px */
+  margin-right: 0.75rem; /* 12px */
+}
+@mixin my-3 {
+  margin-top: 0.75rem; /* 12px */
+  margin-bottom: 0.75rem; /* 12px */
+}
+@mixin ms-3 {
+  margin-inline-start: 0.75rem; /* 12px */
+}
+@mixin me-3 {
+  margin-inline-end: 0.75rem; /* 12px */
+}
+@mixin mt-3 {
+  margin-top: 0.75rem; /* 12px */
+}
+@mixin mr-3 {
+  margin-right: 0.75rem; /* 12px */
+}
+@mixin mb-3 {
+  margin-bottom: 0.75rem; /* 12px */
+}
+@mixin ml-3 {
+  margin-left: 0.75rem; /* 12px */
+}
+@mixin m-3_5 {
+  margin: 0.875rem; /* 14px */
+}
+@mixin mx-3_5 {
+  margin-left: 0.875rem; /* 14px */
+  margin-right: 0.875rem; /* 14px */
+}
+@mixin my-3_5 {
+  margin-top: 0.875rem; /* 14px */
+  margin-bottom: 0.875rem; /* 14px */
+}
+@mixin ms-3_5 {
+  margin-inline-start: 0.875rem; /* 14px */
+}
+@mixin me-3_5 {
+  margin-inline-end: 0.875rem; /* 14px */
+}
+@mixin mt-3_5 {
+  margin-top: 0.875rem; /* 14px */
+}
+@mixin mr-3_5 {
+  margin-right: 0.875rem; /* 14px */
+}
+@mixin mb-3_5 {
+  margin-bottom: 0.875rem; /* 14px */
+}
+@mixin ml-3_5 {
+  margin-left: 0.875rem; /* 14px */
+}
+@mixin m-4 {
+  margin: 1rem; /* 16px */
+}
+@mixin mx-4 {
+  margin-left: 1rem; /* 16px */
+  margin-right: 1rem; /* 16px */
+}
+@mixin my-4 {
+  margin-top: 1rem; /* 16px */
+  margin-bottom: 1rem; /* 16px */
+}
+@mixin ms-4 {
+  margin-inline-start: 1rem; /* 16px */
+}
+@mixin me-4 {
+  margin-inline-end: 1rem; /* 16px */
+}
+@mixin mt-4 {
+  margin-top: 1rem; /* 16px */
+}
+@mixin mr-4 {
+  margin-right: 1rem; /* 16px */
+}
+@mixin mb-4 {
+  margin-bottom: 1rem; /* 16px */
+}
+@mixin ml-4 {
+  margin-left: 1rem; /* 16px */
+}
+@mixin m-5 {
+  margin: 1.25rem; /* 20px */
+}
+@mixin mx-5 {
+  margin-left: 1.25rem; /* 20px */
+  margin-right: 1.25rem; /* 20px */
+}
+@mixin my-5 {
+  margin-top: 1.25rem; /* 20px */
+  margin-bottom: 1.25rem; /* 20px */
+}
+@mixin ms-5 {
+  margin-inline-start: 1.25rem; /* 20px */
+}
+@mixin me-5 {
+  margin-inline-end: 1.25rem; /* 20px */
+}
+@mixin mt-5 {
+  margin-top: 1.25rem; /* 20px */
+}
+@mixin mr-5 {
+  margin-right: 1.25rem; /* 20px */
+}
+@mixin mb-5 {
+  margin-bottom: 1.25rem; /* 20px */
+}
+@mixin ml-5 {
+  margin-left: 1.25rem; /* 20px */
+}
+@mixin m-6 {
+  margin: 1.5rem; /* 24px */
+}
+@mixin mx-6 {
+  margin-left: 1.5rem; /* 24px */
+  margin-right: 1.5rem; /* 24px */
+}
+@mixin my-6 {
+  margin-top: 1.5rem; /* 24px */
+  margin-bottom: 1.5rem; /* 24px */
+}
+@mixin ms-6 {
+  margin-inline-start: 1.5rem; /* 24px */
+}
+@mixin me-6 {
+  margin-inline-end: 1.5rem; /* 24px */
+}
+@mixin mt-6 {
+  margin-top: 1.5rem; /* 24px */
+}
+@mixin mr-6 {
+  margin-right: 1.5rem; /* 24px */
+}
+@mixin mb-6 {
+  margin-bottom: 1.5rem; /* 24px */
+}
+@mixin ml-6 {
+  margin-left: 1.5rem; /* 24px */
+}
+@mixin m-7 {
+  margin: 1.75rem; /* 28px */
+}
+@mixin mx-7 {
+  margin-left: 1.75rem; /* 28px */
+  margin-right: 1.75rem; /* 28px */
+}
+@mixin my-7 {
+  margin-top: 1.75rem; /* 28px */
+  margin-bottom: 1.75rem; /* 28px */
+}
+@mixin ms-7 {
+  margin-inline-start: 1.75rem; /* 28px */
+}
+@mixin me-7 {
+  margin-inline-end: 1.75rem; /* 28px */
+}
+@mixin mt-7 {
+  margin-top: 1.75rem; /* 28px */
+}
+@mixin mr-7 {
+  margin-right: 1.75rem; /* 28px */
+}
+@mixin mb-7 {
+  margin-bottom: 1.75rem; /* 28px */
+}
+@mixin ml-7 {
+  margin-left: 1.75rem; /* 28px */
+}
+@mixin m-8 {
+  margin: 2rem; /* 32px */
+}
+@mixin mx-8 {
+  margin-left: 2rem; /* 32px */
+  margin-right: 2rem; /* 32px */
+}
+@mixin my-8 {
+  margin-top: 2rem; /* 32px */
+  margin-bottom: 2rem; /* 32px */
+}
+@mixin ms-8 {
+  margin-inline-start: 2rem; /* 32px */
+}
+@mixin me-8 {
+  margin-inline-end: 2rem; /* 32px */
+}
+@mixin mt-8 {
+  margin-top: 2rem; /* 32px */
+}
+@mixin mr-8 {
+  margin-right: 2rem; /* 32px */
+}
+@mixin mb-8 {
+  margin-bottom: 2rem; /* 32px */
+}
+@mixin ml-8 {
+  margin-left: 2rem; /* 32px */
+}
+@mixin m-9 {
+  margin: 2.25rem; /* 36px */
+}
+@mixin mx-9 {
+  margin-left: 2.25rem; /* 36px */
+  margin-right: 2.25rem; /* 36px */
+}
+@mixin my-9 {
+  margin-top: 2.25rem; /* 36px */
+  margin-bottom: 2.25rem; /* 36px */
+}
+@mixin ms-9 {
+  margin-inline-start: 2.25rem; /* 36px */
+}
+@mixin me-9 {
+  margin-inline-end: 2.25rem; /* 36px */
+}
+@mixin mt-9 {
+  margin-top: 2.25rem; /* 36px */
+}
+@mixin mr-9 {
+  margin-right: 2.25rem; /* 36px */
+}
+@mixin mb-9 {
+  margin-bottom: 2.25rem; /* 36px */
+}
+@mixin ml-9 {
+  margin-left: 2.25rem; /* 36px */
+}
+@mixin m-10 {
+  margin: 2.5rem; /* 40px */
+}
+@mixin mx-10 {
+  margin-left: 2.5rem; /* 40px */
+  margin-right: 2.5rem; /* 40px */
+}
+@mixin my-10 {
+  margin-top: 2.5rem; /* 40px */
+  margin-bottom: 2.5rem; /* 40px */
+}
+@mixin ms-10 {
+  margin-inline-start: 2.5rem; /* 40px */
+}
+@mixin me-10 {
+  margin-inline-end: 2.5rem; /* 40px */
+}
+@mixin mt-10 {
+  margin-top: 2.5rem; /* 40px */
+}
+@mixin mr-10 {
+  margin-right: 2.5rem; /* 40px */
+}
+@mixin mb-10 {
+  margin-bottom: 2.5rem; /* 40px */
+}
+@mixin ml-10 {
+  margin-left: 2.5rem; /* 40px */
+}
+@mixin m-11 {
+  margin: 2.75rem; /* 44px */
+}
+@mixin mx-11 {
+  margin-left: 2.75rem; /* 44px */
+  margin-right: 2.75rem; /* 44px */
+}
+@mixin my-11 {
+  margin-top: 2.75rem; /* 44px */
+  margin-bottom: 2.75rem; /* 44px */
+}
+@mixin ms-11 {
+  margin-inline-start: 2.75rem; /* 44px */
+}
+@mixin me-11 {
+  margin-inline-end: 2.75rem; /* 44px */
+}
+@mixin mt-11 {
+  margin-top: 2.75rem; /* 44px */
+}
+@mixin mr-11 {
+  margin-right: 2.75rem; /* 44px */
+}
+@mixin mb-11 {
+  margin-bottom: 2.75rem; /* 44px */
+}
+@mixin ml-11 {
+  margin-left: 2.75rem; /* 44px */
+}
+@mixin m-12 {
+  margin: 3rem; /* 48px */
+}
+@mixin mx-12 {
+  margin-left: 3rem; /* 48px */
+  margin-right: 3rem; /* 48px */
+}
+@mixin my-12 {
+  margin-top: 3rem; /* 48px */
+  margin-bottom: 3rem; /* 48px */
+}
+@mixin ms-12 {
+  margin-inline-start: 3rem; /* 48px */
+}
+@mixin me-12 {
+  margin-inline-end: 3rem; /* 48px */
+}
+@mixin mt-12 {
+  margin-top: 3rem; /* 48px */
+}
+@mixin mr-12 {
+  margin-right: 3rem; /* 48px */
+}
+@mixin mb-12 {
+  margin-bottom: 3rem; /* 48px */
+}
+@mixin ml-12 {
+  margin-left: 3rem; /* 48px */
+}
+@mixin m-14 {
+  margin: 3.5rem; /* 56px */
+}
+@mixin mx-14 {
+  margin-left: 3.5rem; /* 56px */
+  margin-right: 3.5rem; /* 56px */
+}
+@mixin my-14 {
+  margin-top: 3.5rem; /* 56px */
+  margin-bottom: 3.5rem; /* 56px */
+}
+@mixin ms-14 {
+  margin-inline-start: 3.5rem; /* 56px */
+}
+@mixin me-14 {
+  margin-inline-end: 3.5rem; /* 56px */
+}
+@mixin mt-14 {
+  margin-top: 3.5rem; /* 56px */
+}
+@mixin mr-14 {
+  margin-right: 3.5rem; /* 56px */
+}
+@mixin mb-14 {
+  margin-bottom: 3.5rem; /* 56px */
+}
+@mixin ml-14 {
+  margin-left: 3.5rem; /* 56px */
+}
+@mixin m-16 {
+  margin: 4rem; /* 64px */
+}
+@mixin mx-16 {
+  margin-left: 4rem; /* 64px */
+  margin-right: 4rem; /* 64px */
+}
+@mixin my-16 {
+  margin-top: 4rem; /* 64px */
+  margin-bottom: 4rem; /* 64px */
+}
+@mixin ms-16 {
+  margin-inline-start: 4rem; /* 64px */
+}
+@mixin me-16 {
+  margin-inline-end: 4rem; /* 64px */
+}
+@mixin mt-16 {
+  margin-top: 4rem; /* 64px */
+}
+@mixin mr-16 {
+  margin-right: 4rem; /* 64px */
+}
+@mixin mb-16 {
+  margin-bottom: 4rem; /* 64px */
+}
+@mixin ml-16 {
+  margin-left: 4rem; /* 64px */
+}
+@mixin m-20 {
+  margin: 5rem; /* 80px */
+}
+@mixin mx-20 {
+  margin-left: 5rem; /* 80px */
+  margin-right: 5rem; /* 80px */
+}
+@mixin my-20 {
+  margin-top: 5rem; /* 80px */
+  margin-bottom: 5rem; /* 80px */
+}
+@mixin ms-20 {
+  margin-inline-start: 5rem; /* 80px */
+}
+@mixin me-20 {
+  margin-inline-end: 5rem; /* 80px */
+}
+@mixin mt-20 {
+  margin-top: 5rem; /* 80px */
+}
+@mixin mr-20 {
+  margin-right: 5rem; /* 80px */
+}
+@mixin mb-20 {
+  margin-bottom: 5rem; /* 80px */
+}
+@mixin ml-20 {
+  margin-left: 5rem; /* 80px */
+}
+@mixin m-24 {
+  margin: 6rem; /* 96px */
+}
+@mixin mx-24 {
+  margin-left: 6rem; /* 96px */
+  margin-right: 6rem; /* 96px */
+}
+@mixin my-24 {
+  margin-top: 6rem; /* 96px */
+  margin-bottom: 6rem; /* 96px */
+}
+@mixin ms-24 {
+  margin-inline-start: 6rem; /* 96px */
+}
+@mixin me-24 {
+  margin-inline-end: 6rem; /* 96px */
+}
+@mixin mt-24 {
+  margin-top: 6rem; /* 96px */
+}
+@mixin mr-24 {
+  margin-right: 6rem; /* 96px */
+}
+@mixin mb-24 {
+  margin-bottom: 6rem; /* 96px */
+}
+@mixin ml-24 {
+  margin-left: 6rem; /* 96px */
+}
+@mixin m-28 {
+  margin: 7rem; /* 112px */
+}
+@mixin mx-28 {
+  margin-left: 7rem; /* 112px */
+  margin-right: 7rem; /* 112px */
+}
+@mixin my-28 {
+  margin-top: 7rem; /* 112px */
+  margin-bottom: 7rem; /* 112px */
+}
+@mixin ms-28 {
+  margin-inline-start: 7rem; /* 112px */
+}
+@mixin me-28 {
+  margin-inline-end: 7rem; /* 112px */
+}
+@mixin mt-28 {
+  margin-top: 7rem; /* 112px */
+}
+@mixin mr-28 {
+  margin-right: 7rem; /* 112px */
+}
+@mixin mb-28 {
+  margin-bottom: 7rem; /* 112px */
+}
+@mixin ml-28 {
+  margin-left: 7rem; /* 112px */
+}
+@mixin m-32 {
+  margin: 8rem; /* 128px */
+}
+@mixin mx-32 {
+  margin-left: 8rem; /* 128px */
+  margin-right: 8rem; /* 128px */
+}
+@mixin my-32 {
+  margin-top: 8rem; /* 128px */
+  margin-bottom: 8rem; /* 128px */
+}
+@mixin ms-32 {
+  margin-inline-start: 8rem; /* 128px */
+}
+@mixin me-32 {
+  margin-inline-end: 8rem; /* 128px */
+}
+@mixin mt-32 {
+  margin-top: 8rem; /* 128px */
+}
+@mixin mr-32 {
+  margin-right: 8rem; /* 128px */
+}
+@mixin mb-32 {
+  margin-bottom: 8rem; /* 128px */
+}
+@mixin ml-32 {
+  margin-left: 8rem; /* 128px */
+}
+@mixin m-36 {
+  margin: 9rem; /* 144px */
+}
+@mixin mx-36 {
+  margin-left: 9rem; /* 144px */
+  margin-right: 9rem; /* 144px */
+}
+@mixin my-36 {
+  margin-top: 9rem; /* 144px */
+  margin-bottom: 9rem; /* 144px */
+}
+@mixin ms-36 {
+  margin-inline-start: 9rem; /* 144px */
+}
+@mixin me-36 {
+  margin-inline-end: 9rem; /* 144px */
+}
+@mixin mt-36 {
+  margin-top: 9rem; /* 144px */
+}
+@mixin mr-36 {
+  margin-right: 9rem; /* 144px */
+}
+@mixin mb-36 {
+  margin-bottom: 9rem; /* 144px */
+}
+@mixin ml-36 {
+  margin-left: 9rem; /* 144px */
+}
+@mixin m-40 {
+  margin: 10rem; /* 160px */
+}
+@mixin mx-40 {
+  margin-left: 10rem; /* 160px */
+  margin-right: 10rem; /* 160px */
+}
+@mixin my-40 {
+  margin-top: 10rem; /* 160px */
+  margin-bottom: 10rem; /* 160px */
+}
+@mixin ms-40 {
+  margin-inline-start: 10rem; /* 160px */
+}
+@mixin me-40 {
+  margin-inline-end: 10rem; /* 160px */
+}
+@mixin mt-40 {
+  margin-top: 10rem; /* 160px */
+}
+@mixin mr-40 {
+  margin-right: 10rem; /* 160px */
+}
+@mixin mb-40 {
+  margin-bottom: 10rem; /* 160px */
+}
+@mixin ml-40 {
+  margin-left: 10rem; /* 160px */
+}
+@mixin m-44 {
+  margin: 11rem; /* 176px */
+}
+@mixin mx-44 {
+  margin-left: 11rem; /* 176px */
+  margin-right: 11rem; /* 176px */
+}
+@mixin my-44 {
+  margin-top: 11rem; /* 176px */
+  margin-bottom: 11rem; /* 176px */
+}
+@mixin ms-44 {
+  margin-inline-start: 11rem; /* 176px */
+}
+@mixin me-44 {
+  margin-inline-end: 11rem; /* 176px */
+}
+@mixin mt-44 {
+  margin-top: 11rem; /* 176px */
+}
+@mixin mr-44 {
+  margin-right: 11rem; /* 176px */
+}
+@mixin mb-44 {
+  margin-bottom: 11rem; /* 176px */
+}
+@mixin ml-44 {
+  margin-left: 11rem; /* 176px */
+}
+@mixin m-48 {
+  margin: 12rem; /* 192px */
+}
+@mixin mx-48 {
+  margin-left: 12rem; /* 192px */
+  margin-right: 12rem; /* 192px */
+}
+@mixin my-48 {
+  margin-top: 12rem; /* 192px */
+  margin-bottom: 12rem; /* 192px */
+}
+@mixin ms-48 {
+  margin-inline-start: 12rem; /* 192px */
+}
+@mixin me-48 {
+  margin-inline-end: 12rem; /* 192px */
+}
+@mixin mt-48 {
+  margin-top: 12rem; /* 192px */
+}
+@mixin mr-48 {
+  margin-right: 12rem; /* 192px */
+}
+@mixin mb-48 {
+  margin-bottom: 12rem; /* 192px */
+}
+@mixin ml-48 {
+  margin-left: 12rem; /* 192px */
+}
+@mixin m-52 {
+  margin: 13rem; /* 208px */
+}
+@mixin mx-52 {
+  margin-left: 13rem; /* 208px */
+  margin-right: 13rem; /* 208px */
+}
+@mixin my-52 {
+  margin-top: 13rem; /* 208px */
+  margin-bottom: 13rem; /* 208px */
+}
+@mixin ms-52 {
+  margin-inline-start: 13rem; /* 208px */
+}
+@mixin me-52 {
+  margin-inline-end: 13rem; /* 208px */
+}
+@mixin mt-52 {
+  margin-top: 13rem; /* 208px */
+}
+@mixin mr-52 {
+  margin-right: 13rem; /* 208px */
+}
+@mixin mb-52 {
+  margin-bottom: 13rem; /* 208px */
+}
+@mixin ml-52 {
+  margin-left: 13rem; /* 208px */
+}
+@mixin m-56 {
+  margin: 14rem; /* 224px */
+}
+@mixin mx-56 {
+  margin-left: 14rem; /* 224px */
+  margin-right: 14rem; /* 224px */
+}
+@mixin my-56 {
+  margin-top: 14rem; /* 224px */
+  margin-bottom: 14rem; /* 224px */
+}
+@mixin ms-56 {
+  margin-inline-start: 14rem; /* 224px */
+}
+@mixin me-56 {
+  margin-inline-end: 14rem; /* 224px */
+}
+@mixin mt-56 {
+  margin-top: 14rem; /* 224px */
+}
+@mixin mr-56 {
+  margin-right: 14rem; /* 224px */
+}
+@mixin mb-56 {
+  margin-bottom: 14rem; /* 224px */
+}
+@mixin ml-56 {
+  margin-left: 14rem; /* 224px */
+}
+@mixin m-60 {
+  margin: 15rem; /* 240px */
+}
+@mixin mx-60 {
+  margin-left: 15rem; /* 240px */
+  margin-right: 15rem; /* 240px */
+}
+@mixin my-60 {
+  margin-top: 15rem; /* 240px */
+  margin-bottom: 15rem; /* 240px */
+}
+@mixin ms-60 {
+  margin-inline-start: 15rem; /* 240px */
+}
+@mixin me-60 {
+  margin-inline-end: 15rem; /* 240px */
+}
+@mixin mt-60 {
+  margin-top: 15rem; /* 240px */
+}
+@mixin mr-60 {
+  margin-right: 15rem; /* 240px */
+}
+@mixin mb-60 {
+  margin-bottom: 15rem; /* 240px */
+}
+@mixin ml-60 {
+  margin-left: 15rem; /* 240px */
+}
+@mixin m-64 {
+  margin: 16rem; /* 256px */
+}
+@mixin mx-64 {
+  margin-left: 16rem; /* 256px */
+  margin-right: 16rem; /* 256px */
+}
+@mixin my-64 {
+  margin-top: 16rem; /* 256px */
+  margin-bottom: 16rem; /* 256px */
+}
+@mixin ms-64 {
+  margin-inline-start: 16rem; /* 256px */
+}
+@mixin me-64 {
+  margin-inline-end: 16rem; /* 256px */
+}
+@mixin mt-64 {
+  margin-top: 16rem; /* 256px */
+}
+@mixin mr-64 {
+  margin-right: 16rem; /* 256px */
+}
+@mixin mb-64 {
+  margin-bottom: 16rem; /* 256px */
+}
+@mixin ml-64 {
+  margin-left: 16rem; /* 256px */
+}
+@mixin m-72 {
+  margin: 18rem; /* 288px */
+}
+@mixin mx-72 {
+  margin-left: 18rem; /* 288px */
+  margin-right: 18rem; /* 288px */
+}
+@mixin my-72 {
+  margin-top: 18rem; /* 288px */
+  margin-bottom: 18rem; /* 288px */
+}
+@mixin ms-72 {
+  margin-inline-start: 18rem; /* 288px */
+}
+@mixin me-72 {
+  margin-inline-end: 18rem; /* 288px */
+}
+@mixin mt-72 {
+  margin-top: 18rem; /* 288px */
+}
+@mixin mr-72 {
+  margin-right: 18rem; /* 288px */
+}
+@mixin mb-72 {
+  margin-bottom: 18rem; /* 288px */
+}
+@mixin ml-72 {
+  margin-left: 18rem; /* 288px */
+}
+@mixin m-80 {
+  margin: 20rem; /* 320px */
+}
+@mixin mx-80 {
+  margin-left: 20rem; /* 320px */
+  margin-right: 20rem; /* 320px */
+}
+@mixin my-80 {
+  margin-top: 20rem; /* 320px */
+  margin-bottom: 20rem; /* 320px */
+}
+@mixin ms-80 {
+  margin-inline-start: 20rem; /* 320px */
+}
+@mixin me-80 {
+  margin-inline-end: 20rem; /* 320px */
+}
+@mixin mt-80 {
+  margin-top: 20rem; /* 320px */
+}
+@mixin mr-80 {
+  margin-right: 20rem; /* 320px */
+}
+@mixin mb-80 {
+  margin-bottom: 20rem; /* 320px */
+}
+@mixin ml-80 {
+  margin-left: 20rem; /* 320px */
+}
+@mixin m-96 {
+  margin: 24rem; /* 384px */
+}
+@mixin mx-96 {
+  margin-left: 24rem; /* 384px */
+  margin-right: 24rem; /* 384px */
+}
+@mixin my-96 {
+  margin-top: 24rem; /* 384px */
+  margin-bottom: 24rem; /* 384px */
+}
+@mixin ms-96 {
+  margin-inline-start: 24rem; /* 384px */
+}
+@mixin me-96 {
+  margin-inline-end: 24rem; /* 384px */
+}
+@mixin mt-96 {
+  margin-top: 24rem; /* 384px */
+}
+@mixin mr-96 {
+  margin-right: 24rem; /* 384px */
+}
+@mixin mb-96 {
+  margin-bottom: 24rem; /* 384px */
+}
+@mixin ml-96 {
+  margin-left: 24rem; /* 384px */
+}
+@mixin m-auto {
+  margin: auto;
+}
+@mixin mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+@mixin my-auto {
+  margin-top: auto;
+  margin-bottom: auto;
+}
+@mixin ms-auto {
+  margin-inline-start: auto;
+}
+@mixin me-auto {
+  margin-inline-end: auto;
+}
+@mixin mt-auto {
+  margin-top: auto;
+}
+@mixin mr-auto {
+  margin-right: auto;
+}
+@mixin mb-auto {
+  margin-bottom: auto;
+}
+@mixin ml-auto {
+  margin-left: auto;
+}
+.space_m_0 {
+  margin: 0px;
+}
+.space_mx_0 {
+  margin-left: 0px;
+  margin-right: 0px;
+}
+.space_my_0 {
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+.space_ms_0 {
+  margin-inline-start: 0px;
+}
+.space_me_0 {
+  margin-inline-end: 0px;
+}
+.space_mt_0 {
+  margin-top: 0px;
+}
+.space_mr_0 {
+  margin-right: 0px;
+}
+.space_mb_0 {
+  margin-bottom: 0px;
+}
+.space_ml_0 {
+  margin-left: 0px;
+}
+.space_m_px {
+  margin: 1px;
+}
+.space_mx_px {
+  margin-left: 1px;
+  margin-right: 1px;
+}
+.space_my_px {
+  margin-top: 1px;
+  margin-bottom: 1px;
+}
+.space_ms_px {
+  margin-inline-start: 1px;
+}
+.space_me_px {
+  margin-inline-end: 1px;
+}
+.space_mt_px {
+  margin-top: 1px;
+}
+.space_mr_px {
+  margin-right: 1px;
+}
+.space_mb_px {
+  margin-bottom: 1px;
+}
+.space_ml_px {
+  margin-left: 1px;
+}
+.space_m_0_5 {
+  margin: 0.125rem; /* 2px */
+}
+.space_mx_0_5 {
+  margin-left: 0.125rem; /* 2px */
+  margin-right: 0.125rem; /* 2px */
+}
+.space_my_0_5 {
+  margin-top: 0.125rem; /* 2px */
+  margin-bottom: 0.125rem; /* 2px */
+}
+.space_ms_0_5 {
+  margin-inline-start: 0.125rem; /* 2px */
+}
+.space_me_0_5 {
+  margin-inline-end: 0.125rem; /* 2px */
+}
+.space_mt_0_5 {
+  margin-top: 0.125rem; /* 2px */
+}
+.space_mr_0_5 {
+  margin-right: 0.125rem; /* 2px */
+}
+.space_mb_0_5 {
+  margin-bottom: 0.125rem; /* 2px */
+}
+.space_ml_0_5 {
+  margin-left: 0.125rem; /* 2px */
+}
+.space_m_1 {
+  margin: 0.25rem; /* 4px */
+}
+.space_mx_1 {
+  margin-left: 0.25rem; /* 4px */
+  margin-right: 0.25rem; /* 4px */
+}
+.space_my_1 {
+  margin-top: 0.25rem; /* 4px */
+  margin-bottom: 0.25rem; /* 4px */
+}
+.space_ms_1 {
+  margin-inline-start: 0.25rem; /* 4px */
+}
+.space_me_1 {
+  margin-inline-end: 0.25rem; /* 4px */
+}
+.space_mt_1 {
+  margin-top: 0.25rem; /* 4px */
+}
+.space_mr_1 {
+  margin-right: 0.25rem; /* 4px */
+}
+.space_mb_1 {
+  margin-bottom: 0.25rem; /* 4px */
+}
+.space_ml_1 {
+  margin-left: 0.25rem; /* 4px */
+}
+.space_m_1_5 {
+  margin: 0.375rem; /* 6px */
+}
+.space_mx_1_5 {
+  margin-left: 0.375rem; /* 6px */
+  margin-right: 0.375rem; /* 6px */
+}
+.space_my_1_5 {
+  margin-top: 0.375rem; /* 6px */
+  margin-bottom: 0.375rem; /* 6px */
+}
+.space_ms_1_5 {
+  margin-inline-start: 0.375rem; /* 6px */
+}
+.space_me_1_5 {
+  margin-inline-end: 0.375rem; /* 6px */
+}
+.space_mt_1_5 {
+  margin-top: 0.375rem; /* 6px */
+}
+.space_mr_1_5 {
+  margin-right: 0.375rem; /* 6px */
+}
+.space_mb_1_5 {
+  margin-bottom: 0.375rem; /* 6px */
+}
+.space_ml_1_5 {
+  margin-left: 0.375rem; /* 6px */
+}
+.space_m_2 {
+  margin: 0.5rem; /* 8px */
+}
+.space_mx_2 {
+  margin-left: 0.5rem; /* 8px */
+  margin-right: 0.5rem; /* 8px */
+}
+.space_my_2 {
+  margin-top: 0.5rem; /* 8px */
+  margin-bottom: 0.5rem; /* 8px */
+}
+.space_ms_2 {
+  margin-inline-start: 0.5rem; /* 8px */
+}
+.space_me_2 {
+  margin-inline-end: 0.5rem; /* 8px */
+}
+.space_mt_2 {
+  margin-top: 0.5rem; /* 8px */
+}
+.space_mr_2 {
+  margin-right: 0.5rem; /* 8px */
+}
+.space_mb_2 {
+  margin-bottom: 0.5rem; /* 8px */
+}
+.space_ml_2 {
+  margin-left: 0.5rem; /* 8px */
+}
+.space_m_2_5 {
+  margin: 0.625rem; /* 10px */
+}
+.space_mx_2_5 {
+  margin-left: 0.625rem; /* 10px */
+  margin-right: 0.625rem; /* 10px */
+}
+.space_my_2_5 {
+  margin-top: 0.625rem; /* 10px */
+  margin-bottom: 0.625rem; /* 10px */
+}
+.space_ms_2_5 {
+  margin-inline-start: 0.625rem; /* 10px */
+}
+.space_me_2_5 {
+  margin-inline-end: 0.625rem; /* 10px */
+}
+.space_mt_2_5 {
+  margin-top: 0.625rem; /* 10px */
+}
+.space_mr_2_5 {
+  margin-right: 0.625rem; /* 10px */
+}
+.space_mb_2_5 {
+  margin-bottom: 0.625rem; /* 10px */
+}
+.space_ml_2_5 {
+  margin-left: 0.625rem; /* 10px */
+}
+.space_m_3 {
+  margin: 0.75rem; /* 12px */
+}
+.space_mx_3 {
+  margin-left: 0.75rem; /* 12px */
+  margin-right: 0.75rem; /* 12px */
+}
+.space_my_3 {
+  margin-top: 0.75rem; /* 12px */
+  margin-bottom: 0.75rem; /* 12px */
+}
+.space_ms_3 {
+  margin-inline-start: 0.75rem; /* 12px */
+}
+.space_me_3 {
+  margin-inline-end: 0.75rem; /* 12px */
+}
+.space_mt_3 {
+  margin-top: 0.75rem; /* 12px */
+}
+.space_mr_3 {
+  margin-right: 0.75rem; /* 12px */
+}
+.space_mb_3 {
+  margin-bottom: 0.75rem; /* 12px */
+}
+.space_ml_3 {
+  margin-left: 0.75rem; /* 12px */
+}
+.space_m_3_5 {
+  margin: 0.875rem; /* 14px */
+}
+.space_mx_3_5 {
+  margin-left: 0.875rem; /* 14px */
+  margin-right: 0.875rem; /* 14px */
+}
+.space_my_3_5 {
+  margin-top: 0.875rem; /* 14px */
+  margin-bottom: 0.875rem; /* 14px */
+}
+.space_ms_3_5 {
+  margin-inline-start: 0.875rem; /* 14px */
+}
+.space_me_3_5 {
+  margin-inline-end: 0.875rem; /* 14px */
+}
+.space_mt_3_5 {
+  margin-top: 0.875rem; /* 14px */
+}
+.space_mr_3_5 {
+  margin-right: 0.875rem; /* 14px */
+}
+.space_mb_3_5 {
+  margin-bottom: 0.875rem; /* 14px */
+}
+.space_ml_3_5 {
+  margin-left: 0.875rem; /* 14px */
+}
+.space_m_4 {
+  margin: 1rem; /* 16px */
+}
+.space_mx_4 {
+  margin-left: 1rem; /* 16px */
+  margin-right: 1rem; /* 16px */
+}
+.space_my_4 {
+  margin-top: 1rem; /* 16px */
+  margin-bottom: 1rem; /* 16px */
+}
+.space_ms_4 {
+  margin-inline-start: 1rem; /* 16px */
+}
+.space_me_4 {
+  margin-inline-end: 1rem; /* 16px */
+}
+.space_mt_4 {
+  margin-top: 1rem; /* 16px */
+}
+.space_mr_4 {
+  margin-right: 1rem; /* 16px */
+}
+.space_mb_4 {
+  margin-bottom: 1rem; /* 16px */
+}
+.space_ml_4 {
+  margin-left: 1rem; /* 16px */
+}
+.space_m_5 {
+  margin: 1.25rem; /* 20px */
+}
+.space_mx_5 {
+  margin-left: 1.25rem; /* 20px */
+  margin-right: 1.25rem; /* 20px */
+}
+.space_my_5 {
+  margin-top: 1.25rem; /* 20px */
+  margin-bottom: 1.25rem; /* 20px */
+}
+.space_ms_5 {
+  margin-inline-start: 1.25rem; /* 20px */
+}
+.space_me_5 {
+  margin-inline-end: 1.25rem; /* 20px */
+}
+.space_mt_5 {
+  margin-top: 1.25rem; /* 20px */
+}
+.space_mr_5 {
+  margin-right: 1.25rem; /* 20px */
+}
+.space_mb_5 {
+  margin-bottom: 1.25rem; /* 20px */
+}
+.space_ml_5 {
+  margin-left: 1.25rem; /* 20px */
+}
+.space_m_6 {
+  margin: 1.5rem; /* 24px */
+}
+.space_mx_6 {
+  margin-left: 1.5rem; /* 24px */
+  margin-right: 1.5rem; /* 24px */
+}
+.space_my_6 {
+  margin-top: 1.5rem; /* 24px */
+  margin-bottom: 1.5rem; /* 24px */
+}
+.space_ms_6 {
+  margin-inline-start: 1.5rem; /* 24px */
+}
+.space_me_6 {
+  margin-inline-end: 1.5rem; /* 24px */
+}
+.space_mt_6 {
+  margin-top: 1.5rem; /* 24px */
+}
+.space_mr_6 {
+  margin-right: 1.5rem; /* 24px */
+}
+.space_mb_6 {
+  margin-bottom: 1.5rem; /* 24px */
+}
+.space_ml_6 {
+  margin-left: 1.5rem; /* 24px */
+}
+.space_m_7 {
+  margin: 1.75rem; /* 28px */
+}
+.space_mx_7 {
+  margin-left: 1.75rem; /* 28px */
+  margin-right: 1.75rem; /* 28px */
+}
+.space_my_7 {
+  margin-top: 1.75rem; /* 28px */
+  margin-bottom: 1.75rem; /* 28px */
+}
+.space_ms_7 {
+  margin-inline-start: 1.75rem; /* 28px */
+}
+.space_me_7 {
+  margin-inline-end: 1.75rem; /* 28px */
+}
+.space_mt_7 {
+  margin-top: 1.75rem; /* 28px */
+}
+.space_mr_7 {
+  margin-right: 1.75rem; /* 28px */
+}
+.space_mb_7 {
+  margin-bottom: 1.75rem; /* 28px */
+}
+.space_ml_7 {
+  margin-left: 1.75rem; /* 28px */
+}
+.space_m_8 {
+  margin: 2rem; /* 32px */
+}
+.space_mx_8 {
+  margin-left: 2rem; /* 32px */
+  margin-right: 2rem; /* 32px */
+}
+.space_my_8 {
+  margin-top: 2rem; /* 32px */
+  margin-bottom: 2rem; /* 32px */
+}
+.space_ms_8 {
+  margin-inline-start: 2rem; /* 32px */
+}
+.space_me_8 {
+  margin-inline-end: 2rem; /* 32px */
+}
+.space_mt_8 {
+  margin-top: 2rem; /* 32px */
+}
+.space_mr_8 {
+  margin-right: 2rem; /* 32px */
+}
+.space_mb_8 {
+  margin-bottom: 2rem; /* 32px */
+}
+.space_ml_8 {
+  margin-left: 2rem; /* 32px */
+}
+.space_m_9 {
+  margin: 2.25rem; /* 36px */
+}
+.space_mx_9 {
+  margin-left: 2.25rem; /* 36px */
+  margin-right: 2.25rem; /* 36px */
+}
+.space_my_9 {
+  margin-top: 2.25rem; /* 36px */
+  margin-bottom: 2.25rem; /* 36px */
+}
+.space_ms_9 {
+  margin-inline-start: 2.25rem; /* 36px */
+}
+.space_me_9 {
+  margin-inline-end: 2.25rem; /* 36px */
+}
+.space_mt_9 {
+  margin-top: 2.25rem; /* 36px */
+}
+.space_mr_9 {
+  margin-right: 2.25rem; /* 36px */
+}
+.space_mb_9 {
+  margin-bottom: 2.25rem; /* 36px */
+}
+.space_ml_9 {
+  margin-left: 2.25rem; /* 36px */
+}
+.space_m_10 {
+  margin: 2.5rem; /* 40px */
+}
+.space_mx_10 {
+  margin-left: 2.5rem; /* 40px */
+  margin-right: 2.5rem; /* 40px */
+}
+.space_my_10 {
+  margin-top: 2.5rem; /* 40px */
+  margin-bottom: 2.5rem; /* 40px */
+}
+.space_ms_10 {
+  margin-inline-start: 2.5rem; /* 40px */
+}
+.space_me_10 {
+  margin-inline-end: 2.5rem; /* 40px */
+}
+.space_mt_10 {
+  margin-top: 2.5rem; /* 40px */
+}
+.space_mr_10 {
+  margin-right: 2.5rem; /* 40px */
+}
+.space_mb_10 {
+  margin-bottom: 2.5rem; /* 40px */
+}
+.space_ml_10 {
+  margin-left: 2.5rem; /* 40px */
+}
+.space_m_11 {
+  margin: 2.75rem; /* 44px */
+}
+.space_mx_11 {
+  margin-left: 2.75rem; /* 44px */
+  margin-right: 2.75rem; /* 44px */
+}
+.space_my_11 {
+  margin-top: 2.75rem; /* 44px */
+  margin-bottom: 2.75rem; /* 44px */
+}
+.space_ms_11 {
+  margin-inline-start: 2.75rem; /* 44px */
+}
+.space_me_11 {
+  margin-inline-end: 2.75rem; /* 44px */
+}
+.space_mt_11 {
+  margin-top: 2.75rem; /* 44px */
+}
+.space_mr_11 {
+  margin-right: 2.75rem; /* 44px */
+}
+.space_mb_11 {
+  margin-bottom: 2.75rem; /* 44px */
+}
+.space_ml_11 {
+  margin-left: 2.75rem; /* 44px */
+}
+.space_m_12 {
+  margin: 3rem; /* 48px */
+}
+.space_mx_12 {
+  margin-left: 3rem; /* 48px */
+  margin-right: 3rem; /* 48px */
+}
+.space_my_12 {
+  margin-top: 3rem; /* 48px */
+  margin-bottom: 3rem; /* 48px */
+}
+.space_ms_12 {
+  margin-inline-start: 3rem; /* 48px */
+}
+.space_me_12 {
+  margin-inline-end: 3rem; /* 48px */
+}
+.space_mt_12 {
+  margin-top: 3rem; /* 48px */
+}
+.space_mr_12 {
+  margin-right: 3rem; /* 48px */
+}
+.space_mb_12 {
+  margin-bottom: 3rem; /* 48px */
+}
+.space_ml_12 {
+  margin-left: 3rem; /* 48px */
+}
+.space_m_14 {
+  margin: 3.5rem; /* 56px */
+}
+.space_mx_14 {
+  margin-left: 3.5rem; /* 56px */
+  margin-right: 3.5rem; /* 56px */
+}
+.space_my_14 {
+  margin-top: 3.5rem; /* 56px */
+  margin-bottom: 3.5rem; /* 56px */
+}
+.space_ms_14 {
+  margin-inline-start: 3.5rem; /* 56px */
+}
+.space_me_14 {
+  margin-inline-end: 3.5rem; /* 56px */
+}
+.space_mt_14 {
+  margin-top: 3.5rem; /* 56px */
+}
+.space_mr_14 {
+  margin-right: 3.5rem; /* 56px */
+}
+.space_mb_14 {
+  margin-bottom: 3.5rem; /* 56px */
+}
+.space_ml_14 {
+  margin-left: 3.5rem; /* 56px */
+}
+.space_m_16 {
+  margin: 4rem; /* 64px */
+}
+.space_mx_16 {
+  margin-left: 4rem; /* 64px */
+  margin-right: 4rem; /* 64px */
+}
+.space_my_16 {
+  margin-top: 4rem; /* 64px */
+  margin-bottom: 4rem; /* 64px */
+}
+.space_ms_16 {
+  margin-inline-start: 4rem; /* 64px */
+}
+.space_me_16 {
+  margin-inline-end: 4rem; /* 64px */
+}
+.space_mt_16 {
+  margin-top: 4rem; /* 64px */
+}
+.space_mr_16 {
+  margin-right: 4rem; /* 64px */
+}
+.space_mb_16 {
+  margin-bottom: 4rem; /* 64px */
+}
+.space_ml_16 {
+  margin-left: 4rem; /* 64px */
+}
+.space_m_20 {
+  margin: 5rem; /* 80px */
+}
+.space_mx_20 {
+  margin-left: 5rem; /* 80px */
+  margin-right: 5rem; /* 80px */
+}
+.space_my_20 {
+  margin-top: 5rem; /* 80px */
+  margin-bottom: 5rem; /* 80px */
+}
+.space_ms_20 {
+  margin-inline-start: 5rem; /* 80px */
+}
+.space_me_20 {
+  margin-inline-end: 5rem; /* 80px */
+}
+.space_mt_20 {
+  margin-top: 5rem; /* 80px */
+}
+.space_mr_20 {
+  margin-right: 5rem; /* 80px */
+}
+.space_mb_20 {
+  margin-bottom: 5rem; /* 80px */
+}
+.space_ml_20 {
+  margin-left: 5rem; /* 80px */
+}
+.space_m_24 {
+  margin: 6rem; /* 96px */
+}
+.space_mx_24 {
+  margin-left: 6rem; /* 96px */
+  margin-right: 6rem; /* 96px */
+}
+.space_my_24 {
+  margin-top: 6rem; /* 96px */
+  margin-bottom: 6rem; /* 96px */
+}
+.space_ms_24 {
+  margin-inline-start: 6rem; /* 96px */
+}
+.space_me_24 {
+  margin-inline-end: 6rem; /* 96px */
+}
+.space_mt_24 {
+  margin-top: 6rem; /* 96px */
+}
+.space_mr_24 {
+  margin-right: 6rem; /* 96px */
+}
+.space_mb_24 {
+  margin-bottom: 6rem; /* 96px */
+}
+.space_ml_24 {
+  margin-left: 6rem; /* 96px */
+}
+.space_m_28 {
+  margin: 7rem; /* 112px */
+}
+.space_mx_28 {
+  margin-left: 7rem; /* 112px */
+  margin-right: 7rem; /* 112px */
+}
+.space_my_28 {
+  margin-top: 7rem; /* 112px */
+  margin-bottom: 7rem; /* 112px */
+}
+.space_ms_28 {
+  margin-inline-start: 7rem; /* 112px */
+}
+.space_me_28 {
+  margin-inline-end: 7rem; /* 112px */
+}
+.space_mt_28 {
+  margin-top: 7rem; /* 112px */
+}
+.space_mr_28 {
+  margin-right: 7rem; /* 112px */
+}
+.space_mb_28 {
+  margin-bottom: 7rem; /* 112px */
+}
+.space_ml_28 {
+  margin-left: 7rem; /* 112px */
+}
+.space_m_32 {
+  margin: 8rem; /* 128px */
+}
+.space_mx_32 {
+  margin-left: 8rem; /* 128px */
+  margin-right: 8rem; /* 128px */
+}
+.space_my_32 {
+  margin-top: 8rem; /* 128px */
+  margin-bottom: 8rem; /* 128px */
+}
+.space_ms_32 {
+  margin-inline-start: 8rem; /* 128px */
+}
+.space_me_32 {
+  margin-inline-end: 8rem; /* 128px */
+}
+.space_mt_32 {
+  margin-top: 8rem; /* 128px */
+}
+.space_mr_32 {
+  margin-right: 8rem; /* 128px */
+}
+.space_mb_32 {
+  margin-bottom: 8rem; /* 128px */
+}
+.space_ml_32 {
+  margin-left: 8rem; /* 128px */
+}
+.space_m_36 {
+  margin: 9rem; /* 144px */
+}
+.space_mx_36 {
+  margin-left: 9rem; /* 144px */
+  margin-right: 9rem; /* 144px */
+}
+.space_my_36 {
+  margin-top: 9rem; /* 144px */
+  margin-bottom: 9rem; /* 144px */
+}
+.space_ms_36 {
+  margin-inline-start: 9rem; /* 144px */
+}
+.space_me_36 {
+  margin-inline-end: 9rem; /* 144px */
+}
+.space_mt_36 {
+  margin-top: 9rem; /* 144px */
+}
+.space_mr_36 {
+  margin-right: 9rem; /* 144px */
+}
+.space_mb_36 {
+  margin-bottom: 9rem; /* 144px */
+}
+.space_ml_36 {
+  margin-left: 9rem; /* 144px */
+}
+.space_m_40 {
+  margin: 10rem; /* 160px */
+}
+.space_mx_40 {
+  margin-left: 10rem; /* 160px */
+  margin-right: 10rem; /* 160px */
+}
+.space_my_40 {
+  margin-top: 10rem; /* 160px */
+  margin-bottom: 10rem; /* 160px */
+}
+.space_ms_40 {
+  margin-inline-start: 10rem; /* 160px */
+}
+.space_me_40 {
+  margin-inline-end: 10rem; /* 160px */
+}
+.space_mt_40 {
+  margin-top: 10rem; /* 160px */
+}
+.space_mr_40 {
+  margin-right: 10rem; /* 160px */
+}
+.space_mb_40 {
+  margin-bottom: 10rem; /* 160px */
+}
+.space_ml_40 {
+  margin-left: 10rem; /* 160px */
+}
+.space_m_44 {
+  margin: 11rem; /* 176px */
+}
+.space_mx_44 {
+  margin-left: 11rem; /* 176px */
+  margin-right: 11rem; /* 176px */
+}
+.space_my_44 {
+  margin-top: 11rem; /* 176px */
+  margin-bottom: 11rem; /* 176px */
+}
+.space_ms_44 {
+  margin-inline-start: 11rem; /* 176px */
+}
+.space_me_44 {
+  margin-inline-end: 11rem; /* 176px */
+}
+.space_mt_44 {
+  margin-top: 11rem; /* 176px */
+}
+.space_mr_44 {
+  margin-right: 11rem; /* 176px */
+}
+.space_mb_44 {
+  margin-bottom: 11rem; /* 176px */
+}
+.space_ml_44 {
+  margin-left: 11rem; /* 176px */
+}
+.space_m_48 {
+  margin: 12rem; /* 192px */
+}
+.space_mx_48 {
+  margin-left: 12rem; /* 192px */
+  margin-right: 12rem; /* 192px */
+}
+.space_my_48 {
+  margin-top: 12rem; /* 192px */
+  margin-bottom: 12rem; /* 192px */
+}
+.space_ms_48 {
+  margin-inline-start: 12rem; /* 192px */
+}
+.space_me_48 {
+  margin-inline-end: 12rem; /* 192px */
+}
+.space_mt_48 {
+  margin-top: 12rem; /* 192px */
+}
+.space_mr_48 {
+  margin-right: 12rem; /* 192px */
+}
+.space_mb_48 {
+  margin-bottom: 12rem; /* 192px */
+}
+.space_ml_48 {
+  margin-left: 12rem; /* 192px */
+}
+.space_m_52 {
+  margin: 13rem; /* 208px */
+}
+.space_mx_52 {
+  margin-left: 13rem; /* 208px */
+  margin-right: 13rem; /* 208px */
+}
+.space_my_52 {
+  margin-top: 13rem; /* 208px */
+  margin-bottom: 13rem; /* 208px */
+}
+.space_ms_52 {
+  margin-inline-start: 13rem; /* 208px */
+}
+.space_me_52 {
+  margin-inline-end: 13rem; /* 208px */
+}
+.space_mt_52 {
+  margin-top: 13rem; /* 208px */
+}
+.space_mr_52 {
+  margin-right: 13rem; /* 208px */
+}
+.space_mb_52 {
+  margin-bottom: 13rem; /* 208px */
+}
+.space_ml_52 {
+  margin-left: 13rem; /* 208px */
+}
+.space_m_56 {
+  margin: 14rem; /* 224px */
+}
+.space_mx_56 {
+  margin-left: 14rem; /* 224px */
+  margin-right: 14rem; /* 224px */
+}
+.space_my_56 {
+  margin-top: 14rem; /* 224px */
+  margin-bottom: 14rem; /* 224px */
+}
+.space_ms_56 {
+  margin-inline-start: 14rem; /* 224px */
+}
+.space_me_56 {
+  margin-inline-end: 14rem; /* 224px */
+}
+.space_mt_56 {
+  margin-top: 14rem; /* 224px */
+}
+.space_mr_56 {
+  margin-right: 14rem; /* 224px */
+}
+.space_mb_56 {
+  margin-bottom: 14rem; /* 224px */
+}
+.space_ml_56 {
+  margin-left: 14rem; /* 224px */
+}
+.space_m_60 {
+  margin: 15rem; /* 240px */
+}
+.space_mx_60 {
+  margin-left: 15rem; /* 240px */
+  margin-right: 15rem; /* 240px */
+}
+.space_my_60 {
+  margin-top: 15rem; /* 240px */
+  margin-bottom: 15rem; /* 240px */
+}
+.space_ms_60 {
+  margin-inline-start: 15rem; /* 240px */
+}
+.space_me_60 {
+  margin-inline-end: 15rem; /* 240px */
+}
+.space_mt_60 {
+  margin-top: 15rem; /* 240px */
+}
+.space_mr_60 {
+  margin-right: 15rem; /* 240px */
+}
+.space_mb_60 {
+  margin-bottom: 15rem; /* 240px */
+}
+.space_ml_60 {
+  margin-left: 15rem; /* 240px */
+}
+.space_m_64 {
+  margin: 16rem; /* 256px */
+}
+.space_mx_64 {
+  margin-left: 16rem; /* 256px */
+  margin-right: 16rem; /* 256px */
+}
+.space_my_64 {
+  margin-top: 16rem; /* 256px */
+  margin-bottom: 16rem; /* 256px */
+}
+.space_ms_64 {
+  margin-inline-start: 16rem; /* 256px */
+}
+.space_me_64 {
+  margin-inline-end: 16rem; /* 256px */
+}
+.space_mt_64 {
+  margin-top: 16rem; /* 256px */
+}
+.space_mr_64 {
+  margin-right: 16rem; /* 256px */
+}
+.space_mb_64 {
+  margin-bottom: 16rem; /* 256px */
+}
+.space_ml_64 {
+  margin-left: 16rem; /* 256px */
+}
+.space_m_72 {
+  margin: 18rem; /* 288px */
+}
+.space_mx_72 {
+  margin-left: 18rem; /* 288px */
+  margin-right: 18rem; /* 288px */
+}
+.space_my_72 {
+  margin-top: 18rem; /* 288px */
+  margin-bottom: 18rem; /* 288px */
+}
+.space_ms_72 {
+  margin-inline-start: 18rem; /* 288px */
+}
+.space_me_72 {
+  margin-inline-end: 18rem; /* 288px */
+}
+.space_mt_72 {
+  margin-top: 18rem; /* 288px */
+}
+.space_mr_72 {
+  margin-right: 18rem; /* 288px */
+}
+.space_mb_72 {
+  margin-bottom: 18rem; /* 288px */
+}
+.space_ml_72 {
+  margin-left: 18rem; /* 288px */
+}
+.space_m_80 {
+  margin: 20rem; /* 320px */
+}
+.space_mx_80 {
+  margin-left: 20rem; /* 320px */
+  margin-right: 20rem; /* 320px */
+}
+.space_my_80 {
+  margin-top: 20rem; /* 320px */
+  margin-bottom: 20rem; /* 320px */
+}
+.space_ms_80 {
+  margin-inline-start: 20rem; /* 320px */
+}
+.space_me_80 {
+  margin-inline-end: 20rem; /* 320px */
+}
+.space_mt_80 {
+  margin-top: 20rem; /* 320px */
+}
+.space_mr_80 {
+  margin-right: 20rem; /* 320px */
+}
+.space_mb_80 {
+  margin-bottom: 20rem; /* 320px */
+}
+.space_ml_80 {
+  margin-left: 20rem; /* 320px */
+}
+.space_m_96 {
+  margin: 24rem; /* 384px */
+}
+.space_mx_96 {
+  margin-left: 24rem; /* 384px */
+  margin-right: 24rem; /* 384px */
+}
+.space_my_96 {
+  margin-top: 24rem; /* 384px */
+  margin-bottom: 24rem; /* 384px */
+}
+.space_ms_96 {
+  margin-inline-start: 24rem; /* 384px */
+}
+.space_me_96 {
+  margin-inline-end: 24rem; /* 384px */
+}
+.space_mt_96 {
+  margin-top: 24rem; /* 384px */
+}
+.space_mr_96 {
+  margin-right: 24rem; /* 384px */
+}
+.space_mb_96 {
+  margin-bottom: 24rem; /* 384px */
+}
+.space_ml_96 {
+  margin-left: 24rem; /* 384px */
+}

@@ -1,0 +1,62 @@
+@import url("./colors.scss");
+@import "@styles/utils/breakpoints";
+
+@mixin primary-button {
+  background: $zora-star;
+  color: $white;
+  border: none;
+  border-radius: 32px;
+  font-weight: 600;
+  font-family: Inter;
+  cursor: pointer;
+  transition: 0.3s;
+
+  &:disabled {
+    background: $zora-star-disabled;
+    cursor: not-allowed;
+  }
+
+  @media (min-width: $tablet) {
+    &:hover {
+      background: $zora-star-disabled;
+    }
+  }
+}
+
+@mixin secondary-button {
+  background: $white;
+  color: $zora-star;
+  border: none;
+  border-radius: 32px;
+  font-weight: 600;
+  font-family: Inter;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 1px solid $zora-star;
+
+  &:disabled {
+    border-color: $zora-star-disabled;
+    color: $zora-star-disabled;
+    cursor: not-allowed;
+  }
+}
+
+@mixin default-button {
+  background: $white;
+  color: $gray-neutral;
+  border: none;
+  border-radius: 32px;
+  font-weight: 600;
+  font-family: Inter;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 1px solid $gray-neutral-5;
+  display: flex;
+  align-items: center;
+
+  &:disabled {
+    cursor: not-allowed;
+    color: $gray-neutral-3;
+    border: 1px solid $gray-lightest;
+  }
+}

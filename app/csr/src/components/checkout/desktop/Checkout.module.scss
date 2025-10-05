@@ -1,0 +1,33 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/utils/breakpoints";
+@import "@styles/index";
+
+body {
+  background: white !important;
+}
+
+.checkout {
+  &__navbar {
+    background: $gray-neutral-2;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 76px;
+
+    & > img {
+      width: 76.757px;
+      height: 20px;
+    }
+
+    & > span {
+      color: $gray-neutral;
+      font-size: 18px;
+    }
+
+    &Title {
+      font-weight: 700;
+      font-size: 24px;
+    }
+  }
+}

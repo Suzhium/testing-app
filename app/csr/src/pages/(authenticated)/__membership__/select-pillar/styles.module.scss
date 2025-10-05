@@ -1,0 +1,201 @@
+@import "@styles/index";
+
+.select_pillar_desktop {
+  &__content {
+    @include pl-5;
+    @include bg-white;
+    @include mx-auto;
+    @include max-w-2xl;
+    @include lg {
+      @include max-w-4xl;
+    }
+  }
+
+  &__header {
+    @include font-semibold;
+    @include text-2xl;
+    @include text-gray-600;
+    @include text-center;
+  }
+
+  &__container {
+    @include ml-16;
+    @include grid;
+    @include grid-cols-2;
+    @include gap-4;
+  }
+
+  &__card {
+    @include border;
+    @include border-gray-200;
+    @include rounded-lg;
+    @include border-solid;
+    @include px-4;
+    @include py-3;
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+
+    &:hover {
+      @include cursor-pointer;
+      @include bg-gray-50;
+    }
+  }
+
+  &__card_selected {
+    @include border;
+    @include border-primary-500;
+    @include rounded-lg;
+    @include bg-primary-50;
+    @include border-solid;
+    @include px-4;
+    @include py-3;
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+    @include w-full;
+
+    &:hover {
+      @include cursor-pointer;
+      @include bg-primary-100;
+    }
+  }
+
+  &__card_image {
+    @include w-14;
+    @include h-14;
+  }
+
+  &__card_title {
+    @include text-base;
+    @include font-semibold;
+    @include text-gray-600;
+  }
+  &__card_description {
+    @include text-sm;
+    @include font-light;
+    @include text-gray-600;
+    @include tracking-wider;
+  }
+  &__action {
+    @include w-full;
+    @include max-w-2xl;
+    @include lg {
+      @include max-w-4xl;
+    }
+    @include px-10;
+  }
+
+  &__action_button {
+    @include w-full;
+  }
+}
+
+.select_pillar_mobile {
+  &__content {
+    @include px-10;
+    @include bg-white;
+    @include mx-auto;
+  }
+
+  &__header {
+    @include flex;
+    @include flex-row;
+  }
+
+  &__header_back {
+    @include text-gray-600;
+  }
+
+  &__header_text {
+    @include font-medium;
+    @include text-xl;
+    @include text-gray-800;
+    @include text-center;
+    @include flex-grow;
+  }
+
+  &__container {
+    @include flex;
+    @include flex-col;
+    @include justify-center;
+    @include items-center;
+    @include gap-y-4;
+  }
+
+  &__card {
+    @include border;
+    @include border-gray-200;
+    @include rounded-lg;
+    @include border-solid;
+    @include px-4;
+    @include py-3;
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+    @include w-full;
+
+    &:hover {
+      @include cursor-pointer;
+      @include bg-gray-50;
+    }
+  }
+
+  &__card_selected {
+    @include border;
+    @include border-primary-500;
+    @include rounded-lg;
+    @include bg-primary-50;
+    @include border-solid;
+    @include px-4;
+    @include py-3;
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+    @include w-full;
+
+    &:hover {
+      @include cursor-pointer;
+      @include bg-primary-100;
+    }
+  }
+
+  &__card_image {
+    @include w-14;
+    @include h-14;
+  }
+
+  &__card_title {
+    @include text-base;
+    @include font-semibold;
+    @include text-gray-600;
+  }
+  &__card_description {
+    @include text-sm;
+    @include font-light;
+    @include text-gray-600;
+    @include tracking-wider;
+  }
+  &__action {
+    @include z-10;
+    @include fixed;
+    @include bottom-0;
+    @include left-0;
+    @include bg-white;
+    @include h-12;
+    @include px-5;
+    @include py-5;
+    width: calc(100% - 20px);
+  }
+
+  &__action_button {
+    @include rounded-full;
+    @include border-0;
+    @include py-3;
+    @include text-white;
+    @include text-base;
+    @include font-medium;
+    @include tracking-wide;
+    @include bg-primary-500;
+  }
+}

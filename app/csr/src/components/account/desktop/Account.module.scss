@@ -1,0 +1,30 @@
+.account {
+  @media screen and (min-width: 769px)   {
+    padding: 56px 30px;
+  }
+
+  @media screen and (min-width: 900px)   {
+    padding: 56px 80px;
+  }
+
+  @media screen and (min-width: 1100px) {
+    padding: 56px 130px;
+  }
+
+  @media screen and (min-width: 1300px) {
+    padding: 56px 230px;
+  }
+
+  max-width: 1100px;
+  margin-left: auto;
+    margin-right: auto;
+
+  &__content {
+    display: flex;
+    gap: 48px;
+  }
+
+  &__section {
+    width: 456px;
+  }
+}

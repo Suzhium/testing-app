@@ -1,0 +1,52 @@
+@import '@styles/utils/colors';
+@import '@styles/utils/mixins';
+
+.membershipDialog {
+    display: flex;
+    flex-direction: column;
+
+    &__header {
+        display: flex;
+        justify-content: space-between;
+
+        & > span {
+            color: $gray-dark;
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        & > svg {
+            color: $gray-neutral;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+    }
+
+    &__description {
+        display: block;
+        margin-top: 20px;
+        font-size: 16px;
+        color: $gray-dark;
+    }
+
+    &__footer {
+        margin-top: 28px;
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+
+        & > button {
+            padding: 8px 24px;
+            font-size: 16px;
+            width: 100%;
+        }
+    }
+
+    &__cancel {
+        @include secondary-button;
+    }
+
+    &__continue {
+        @include primary-button;
+    }
+}

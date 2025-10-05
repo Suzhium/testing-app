@@ -1,0 +1,46 @@
+@import "@styles/index";
+
+.shop {
+  display: flex;
+  justify-content: center;
+
+  &__container {
+    @include flex;
+    @include my-20;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1128px;
+  }
+
+  &__empty_container {
+    @include flex;
+    @include flex-col;
+    @include my-20;
+    @include items-center;
+    @include max-w-xl;
+  }
+
+  &__empty_image {
+    width: 140px;
+    height: auto;
+    background-size: cover;
+  }
+
+  &__empty_title {
+    @include mt-5;
+    @include text-primary-500;
+    @include font-bold;
+    font-size: 32px;
+  }
+
+  &__empty_subtitle {
+    @include mt-2;
+    @include text-center;
+    @include text-base;
+    @include text-gray-500;
+  }
+}
+
+.container {
+  @include bg-gray-50;
+}

@@ -1,0 +1,53 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/utils/breakpoints";
+
+.learn {
+    background: $sky-blue-light;
+
+    &__header {
+        padding: 16px;
+    }
+
+    &__subHeading {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        position: fixed;
+        background: $sky-blue-light;
+        margin: -16px;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 16px;
+        box-shadow: 0px 4px 8px 2px rgba(0, 20, 46, 0.05);
+
+        & > svg {
+            color: $gray-neutral;
+        }
+
+        & > span {
+            color: $gray-dark;
+            font-size: 24px;
+            font-weight: 700;
+            line-height: 140%;
+        }
+    }
+
+    &__description {
+        margin-top: 55px;
+        display: block;
+        color: $gray-dark;
+        font-size: 15px;
+    }
+
+    &__modules {
+        border-radius: 20px 20px 0px 0px;
+        background: $white;
+        margin-top: 18px;
+        padding: 24px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        padding-top: 48px;
+    }
+}

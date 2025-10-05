@@ -1,0 +1,111 @@
+@import '@styles/utils/colors';
+@import '@styles/utils/mixins';
+
+.moduleDrawer {
+    &__heading {
+        position: relative;
+    }
+
+    &__close {
+        position: absolute;
+        top: 25px;
+        right: 29px;
+        cursor: pointer;
+        background: $white;
+        padding: 12px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0px 4px 8px 2px rgba(106, 108, 115, 0.12);
+
+        & > svg {
+            color: $gray-neutral;
+        }
+    }
+
+    &__thumbnail {
+        height: 250px;
+        width: 100%;
+        object-fit: cover;
+        object-position: top;
+    }
+
+    &__content {
+        padding: 36px;
+    }
+
+    &__header {
+        color: $gray-dark;
+        font-size: 28px;
+        font-weight: 700;
+        border-bottom: 1px solid $gray-lightest;
+        padding-bottom: 20px;
+    }
+
+    &__chapters {
+        margin-top: 28px;
+    }
+
+    &__button {
+        @include primary-button;
+        width: 100%;
+        margin-top: 28px;
+        padding: 12px;
+    }
+
+    &__description {
+        display: block;
+        margin-top: 20px;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 140%;
+        letter-spacing: 0.5px;
+    }
+
+    &__chapters {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        padding-right: 36px;
+    }
+}
+
+.chapter {
+    padding: 16px;
+    width: 100%;
+    background: $zora-star-lightest;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px 2px rgba(106, 108, 115, 0.12);
+    cursor: pointer;
+
+    &__lock {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 8px;
+    }
+
+    &__locked {
+        background: $gray-neutral-2;
+        cursor: not-allowed;
+    }
+
+    &__title {
+        color: $gray-dark;
+        font-weight: 600;
+        font-size: 16px;
+    }
+
+    &__progress {
+        color: $gray-neutral;
+        font-weight: 600;
+        font-size: 13px;
+        margin-top: 10px;
+
+        & > span {
+            display: block;
+            margin-bottom: 8px;
+        }
+    }
+}

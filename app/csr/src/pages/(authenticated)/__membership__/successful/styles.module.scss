@@ -1,0 +1,409 @@
+@import "@styles/index";
+@import "@styles/utils/colors";
+
+.membership_successful_desktop {
+  &__container {
+    @include pt-10;
+    @include w-full;
+    @include mx-auto;
+    @include max-w-5xl;
+  }
+
+  &__logo {
+    @include text-center;
+    @include mb-20;
+
+    & img {
+      @include w-20;
+    }
+  }
+
+  &__header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    @include pb-4;
+  }
+
+  &__close {
+    color: $gray-neutral;
+    position: absolute;
+    left: 0;
+    cursor: pointer;
+  }
+
+  &__title {
+    @include text-3xl;
+    @include font-semibold;
+    @include text-gray-700;
+    @include text-center;
+  }
+
+  &__subtitle {
+    @include text-base;
+    @include text-center;
+    @include text-gray-500;
+  }
+
+  &__column {
+    @include flex;
+    @include flex-row;
+    @include gap-x-5;
+    @include justify-between;
+    @include py-10;
+  }
+
+  &__left_column {
+    @include w-7-12;
+  }
+
+  &__right_column {
+    @include w-5-12;
+    @include flex;
+    @include flex-col;
+    @include gap-y-5;
+  }
+
+  &__card {
+    @include bg-gray-100;
+    @include rounded-lg;
+    @include p-5;
+  }
+
+  &__card_title {
+    @include text-xl;
+    @include font-semibold;
+    @include text-gray-700;
+    @include pb-2;
+  }
+
+  &__confirmation_details_metadata {
+    @include text-sm;
+    @include text-gray-500;
+  }
+
+  &__confirmation_details_row {
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+    @include justify-between;
+    @include py-4;
+  }
+
+  &__confirmation_details_row_title {
+    @include w-4-12;
+    @include text-lg;
+    @include font-semibold;
+    @include text-gray-600;
+
+    line-height: 1.35;
+  }
+
+  &__confirmation_details_row_detail {
+    @include w-7-12;
+  }
+
+  &__confirmation_details_row_subtitle {
+    @include text-sm;
+    @include font-medium;
+    @include text-gray-500;
+    @include pb-1;
+  }
+
+  &__confirmation_details_row_text {
+    @include text-base;
+    @include font-normal;
+    @include text-gray-600;
+  }
+
+  &__confirmation_details_plan_name {
+    @include text-base;
+    @include font-normal;
+    @include text-gray-900;
+  }
+
+  &__confirmation_details_plan_period {
+    @include text-sm;
+    @include font-normal;
+    @include text-gray-700;
+  }
+
+  &__confirmation_details_benefit_row {
+    @include flex;
+    @include flex-row;
+    @include gap-x-2;
+    @include items-center;
+    @include py-1;
+  }
+
+  &__confirmation_details_benefit_icon {
+    @include w-4;
+    @include h-4;
+    @include text-gray-500;
+  }
+
+  &__confirmation_details_benefit_name {
+    @include text-sm;
+    @include font-normal;
+    @include text-gray-600;
+  }
+
+  &__price_details_plan_row {
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+    @include justify-between;
+    @include py-1;
+  }
+
+  &__price_details_plan_name {
+    @include text-base;
+    @include font-normal;
+    @include text-gray-700;
+  }
+
+  &__price_details_plan_price {
+    @include text-base;
+    @include font-normal;
+    @include text-gray-700;
+  }
+
+  &__price_details_plan_period {
+    @include text-sm;
+    @include font-normal;
+    @include text-gray-700;
+  }
+
+  &__price_details_plan_total {
+    @include text-base;
+    @include font-semibold;
+    @include text-gray-800;
+  }
+
+  &__price_details_plan_total_price {
+    @include text-base;
+    @include font-semibold;
+    @include text-gray-800;
+  }
+
+  &__welcome_container {
+    @include text-center;
+  }
+
+  &__welcome_title {
+    @include text-2xl;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+
+  &__welcome_subtitle {
+    @include text-base;
+    @include text-gray-500;
+  }
+}
+
+.membership_successful_mobile {
+  &__container {
+    padding-top: 40px;
+    @include px-5;
+    @include max-w-5xl;
+    width: calc(100% - 40px);
+  }
+
+  &__logo {
+    @include text-center;
+    @include mb-2;
+
+    & img {
+      @include w-20;
+    }
+  }
+
+  &__close {
+    color: $gray-neutral;
+    width: 32px;
+    height: 32px;
+    margin-bottom: 16px;
+  }
+
+  &__title {
+    @include text-3xl;
+    @include pb-2;
+    font-weight: 700;
+    color: $gray-dark;
+  }
+
+  &__subtitle {
+    @include text-base;
+    @include text-gray-600;
+  }
+
+  &__column {
+    @include flex;
+    @include flex-col;
+    @include gap-y-5;
+    @include justify-between;
+    @include py-5;
+  }
+
+  &__left_column {
+    @include w-full;
+  }
+
+  &__right_column {
+    @include w-full;
+    @include flex;
+    @include flex-col;
+    @include gap-y-5;
+  }
+
+  &__card {
+    @include bg-gray-100;
+    @include rounded-lg;
+    @include p-5;
+  }
+
+  &__card_title {
+    @include text-xl;
+    @include pb-2;
+    color: $gray-dark;
+    font-weight: 700;
+  }
+
+  &__card_membershipPolicy {
+    margin-bottom: 20px;
+    padding-bottom: 0;
+  }
+
+  &__confirmation_details_metadata {
+    color: $gray-neutral;
+    font-size: 13px;
+    margin-bottom: 4px;
+    font-family: Inter;
+    font-size: 13px;
+    line-height: 140%;
+    letter-spacing: 0.5px;
+  }
+
+  &__confirmation_details_row {
+    @include flex;
+    @include flex-col;
+    @include gap-x-4;
+    @include justify-between;
+    padding-top: 28px;
+  }
+
+  &__confirmation_details_row_title {
+    @include w-full;
+    @include text-lg;
+    @include font-semibold;
+    @include text-gray-600;
+    margin-bottom: 20px;
+
+    line-height: 1.35;
+  }
+
+  &__confirmation_details_row_detail {
+    @include w-full;
+  }
+
+  &__confirmation_details_row_subtitle {
+    @include text-sm;
+    @include font-medium;
+    @include text-gray-500;
+    @include pb-1;
+  }
+
+  &__confirmation_details_row_text {
+    @include text-base;
+    @include font-normal;
+    @include text-gray-600;
+  }
+
+  &__confirmation_details_plan_name {
+    color: $gray-dark;
+    margin-top: 8px;
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  &__confirmation_details_plan_period {
+    @include text-sm;
+    @include font-normal;
+    @include text-gray-700;
+  }
+
+  &__confirmation_details_benefit_row {
+    @include flex;
+    @include flex-row;
+    @include gap-x-2;
+    @include items-center;
+    @include py-1;
+  }
+
+  &__confirmation_details_benefit_icon {
+    @include w-4;
+    @include h-4;
+    @include text-gray-500;
+  }
+
+  &__confirmation_details_benefit_name {
+    @include text-sm;
+    @include font-normal;
+    @include text-gray-600;
+  }
+
+  &__price_details_plan_row {
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+    @include justify-between;
+    @include py-1;
+    color: $gray-dark;
+  }
+
+  &__price_details_plan_name {
+    @include text-base;
+    @include font-normal;
+    @include text-gray-700;
+  }
+
+  &__price_details_plan_price {
+    @include text-base;
+    @include font-normal;
+    @include text-gray-700;
+  }
+
+  &__price_details_plan_period {
+    @include text-sm;
+    @include font-normal;
+    @include text-gray-700;
+  }
+
+  &__price_details_plan_total {
+    @include text-base;
+    @include font-semibold;
+  }
+
+  &__price_details_plan_total_price {
+    @include text-base;
+    @include font-semibold;
+  }
+
+  &__welcome_container {
+    @include pt-20;
+    @include text-center;
+  }
+
+  &__welcome_title {
+    @include text-2xl;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+
+  &__welcome_subtitle {
+    @include text-base;
+    @include text-gray-500;
+  }
+}

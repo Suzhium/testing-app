@@ -1,0 +1,37 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/index";
+
+.products {
+
+    &__title {
+        display: block;
+        margin-top: 25px;
+        color: $gray-dark;
+        font-size: 16px;
+        font-weight: 600;
+    }
+}
+
+.freeShipping {
+    margin-top: 20px;
+
+    &__description {
+        display: flex;
+        margin-bottom: 16px;
+        color: $gray-dark;
+        font-size: 15px;
+        align-items: center;
+        gap: 4px;
+    }
+
+
+    &__price {
+        color: $gray-dark;
+        margin-top: 4px;
+        display: flex;
+        font-size: 13px;
+        font-weight: 400;
+        justify-content: space-between;
+    }
+}

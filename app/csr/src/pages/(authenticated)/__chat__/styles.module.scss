@@ -1,0 +1,989 @@
+@import "@styles/index";
+
+.desktop {
+  &__chat_container {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  &__chat_column {
+    @include grid;
+    @include overflow-hidden;
+
+    height: calc(100vh - 90px);
+    grid-template-columns: 1fr 380px;
+  }
+
+  &__chat_triple_column {
+    @include grid;
+    @include overflow-hidden;
+
+    height: calc(100vh - 90px);
+    grid-template-columns: 380px 1fr 380px;
+  }
+
+  &__chat_search {
+    @include pt-2;
+  }
+
+  &__chat_search_header {
+    @include p-4;
+    @include pb-6;
+
+    border-bottom: 1px solid #D5D9E4;
+  }
+
+  &__chat_search_title {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include justify-between;
+  }
+
+  &__chat_search_title_text {
+    @include text-lg;
+    @include font-medium;
+    @include text-gray-800;
+  }
+
+  &__chat_search_title_close {
+    all: unset;
+
+    @include cursor-pointer;
+    @include text-gray-500;
+  }
+
+  &__chat_search_title_icon {
+    @include w-6;
+    @include h-6;
+    @include text-gray-500;
+  }
+
+  &__chat_search_input_container {
+    @include mt-5;
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include justify-between;
+    @include rounded-full;
+    @include border-gray-500;
+    @include border-solid;
+    @include border;
+    @include px-3;
+    @include py-1;
+  }
+
+  &__chat_search_input_icon {
+    @include w-6;
+    @include h-6;
+    @include text-gray-500;
+  }
+
+  &__chat_search_input {
+    all: unset;
+
+    @include w-full;
+    @include bg-transparent;
+    @include text-gray-800;
+    @include font-light;
+    @include text-sm;
+    @include pl-2;
+  }
+
+  &__chat_search_input_clear {
+    all: unset;
+
+    @include mt-1;
+    @include cursor-pointer;
+  }
+
+  &__chat_search_input_clear_icon {
+    @include w-4;
+    @include h-4;
+    @include text-white;
+    @include bg-gray-400;
+    @include rounded-full;
+    @include px-1;
+    @include py-1;
+  }
+
+  &__chat_search_results {
+  }
+
+  &__chat_search_results_no_result {
+    @include text-center;
+    @include text-gray-500;
+    @include mt-16;
+  }
+
+  &__chat_search_results_count {
+    @include text-gray-500;
+    @include p-4;
+    @include text-sm;
+  }
+
+  &__chat_search_results_messages {
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+  }
+
+  &__chat_search_results_messages_item {
+    @include flex;
+    @include flex-col;
+    @include px-4;
+    @include pt-3;
+    @include gap-y-3;
+    @include cursor-pointer;
+    border-bottom: 1px solid #e5e7eb;
+    
+    &:hover {
+      background-color: #f9fafb;
+    }
+  }
+
+  &__chat_search_results_messages_item_header {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include justify-between;
+  }
+
+  &__chat_search_results_messages_item_header_name {
+    @include text-base;
+    @include font-medium;
+    @include text-gray-800;
+  }
+
+  &__chat_search_results_messages_item_header_time {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-1;
+  }
+
+  &__chat_search_results_messages_icon {
+    @include w-5;
+    @include h-5;
+    @include text-primary-400;
+  }
+
+  &__chat_search_results_messages_time {
+    @include text-gray-500;
+    @include text-sm;
+  }
+
+  &__chat_search_results_messages_item_text {
+    @include text-gray-500;
+    @include text-sm;
+    @include pb-3;
+  }
+
+  &__chat_left {
+    @include flex;
+    @include flex-col;
+  }
+
+  &__chat_header {
+    @include bg-white;
+    @include px-6;
+    @include items-center;
+    @include justify-between;
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+    @include py-2;
+  }
+
+  &__chat_profile_picture {
+    @include w-10;
+    @include h-10;
+    @include rounded-full;
+
+    background: #e0dfff;
+    object-fit: cover;
+  }
+
+  &__chat_name_status {
+    @include grow;
+    @include flex;
+    @include flex-col;
+    @include font-semibold;
+    @include text-gray-800;
+    @include items-start;
+    @include justify-around;
+  }
+
+  &__chat_name {
+    @include text-base;
+  }
+
+  &__chat_status {
+    @include text-sm;
+    @include font-light;
+    @include text-gray-500;
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-2;
+  }
+
+  &__chat_status_circle {
+    @include w-2;
+    @include h-2;
+    @include rounded-full;
+    @include bg-green-500;
+  }
+
+  &__chat_search_action {
+    all: unset;
+
+    @include cursor-pointer;
+    @include bg-transparent;
+  }
+
+  &__chat_search_action_icon {
+    @include w-6;
+    @include h-6;
+    @include text-gray-500;
+
+    &:hover {
+      @include text-gray-700;
+    }
+  }
+
+  &__chat_content {
+    @include bg-orange-500;
+    @include grow;
+  }
+
+  &__chat_messages {
+    @include px-6;
+    @include py-0;
+    @include bg-gray-100;
+
+    overflow: hidden;
+    overflow-y: auto;
+    height: calc(100vh - 215px);
+  }
+
+  &__message_container {
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+  }
+
+  &__message {
+    @include ml-auto;
+    @include bg-primary-100;
+    @include p-3;
+    @include rounded-br-none;
+    @include rounded-bl-2xl;
+    @include rounded-tl-2xl;
+    @include rounded-tr-2xl;
+
+    max-width: 80%;
+  }
+
+  &__message_left {
+    @include mr-auto;
+    @include bg-gray-200;
+    @include p-3;
+    @include rounded-br-2xl;
+    @include rounded-bl-none;
+    @include rounded-tl-2xl;
+    @include rounded-tr-2xl;
+
+    max-width: 80%;
+  }
+
+  &__message_content {
+    @include font-light;
+    @include text-gray-700;
+    @include text-sm;
+  }
+
+  &__message_check_icon {
+    @include w-4;
+    @include h-4;
+
+    margin-bottom: -4px;
+  }
+
+  &__message_time {
+    @include mt-1;
+    @include text-gray-500;
+    @include tracking-widest;
+    @include text-right;
+
+    font-size: 10px;
+  }
+
+  &__message_time_period {
+    @include text-gray-500;
+    @include tracking-widest;
+    @include text-center;
+    @include py-2;
+
+    font-size: 10px;
+  }
+
+
+  &__message_load_more{
+    all: unset;
+
+    @include text-center;
+    @include w-full;
+    @include py-2;
+    @include cursor-pointer;
+    @include text-sm;
+    &:hover {
+      @include text-primary-500;
+    }
+  }
+
+  &__scroll_down_button_container {
+    @include fixed;
+    @include bottom-20;
+    @include left-4;
+    @include w-full;
+    @include grid;
+
+    grid-template-columns: 400px 1fr 400px;
+  }
+
+  &__scroll_down_button {
+    @include bg-white;
+    @include text-gray-500;
+    @include rounded-full;
+    @include w-10;
+    @include h-10;
+    @include border;
+    @include border-solid;
+    @include border-gray-300;
+    @include mr-2;
+    @include ml-auto;
+    @include text-gray-400;
+
+    &:hover {
+      @include bg-gray-50;
+    }
+  }
+
+  &__chat_action {
+    @include bg-teal-500;
+  }
+
+  &__message_input_container {
+    @include border-t;
+    @include p-4;
+    @include bg-slate-200;
+  }
+
+  &__message_input_controls {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-2;
+  }
+
+  &__message_input {
+    all: unset;
+
+    @include w-full;
+    @include px-4;
+    @include py-2;
+    @include bg-white;
+    @include rounded-xl;
+    @include border;
+    @include border-solid;
+    @include border-gray-300;
+
+    font-size: 14px;
+  }
+
+  &__send_message_button {
+    @include bg-gray-300;
+    @include text-white;
+    @include w-12;
+    @include h-8;
+    @include pt-1;
+    @include rounded-full;
+    @include border-0;
+    @include shadow-none;
+
+    &:hover {
+      @include bg-primary-500;
+    }
+    &:hover svg {
+      filter: brightness(2);
+    }
+  }
+
+  &__send_message_button_icon {
+    @include w-5;
+    @include h-5;
+  }
+
+  &__chat_right {
+    @include grid;
+    @include border-0;
+    @include border-l;
+    @include border-solid;
+    @include border-gray-200;
+
+    grid-template-rows: 200px 1fr;
+  }
+
+  &__profile {
+    @include bg-white;
+    @include flex;
+    @include flex-col;
+    @include items-center;
+    @include justify-center;
+    @include px-5;
+    @include py-6;
+    @include gap-y-4;
+  }
+
+  &__profile_picture {
+    @include w-24;
+    @include h-24;
+    @include rounded-full;
+
+    background: #e0dfff;
+    object-fit: cover;
+  }
+
+  &__profile_name {
+    @include text-base;
+    @include text-gray-800;
+  }
+
+  &__media {
+    @include bg-white;
+    @include px-6;
+    @include py-6;
+    @include border-0;
+    @include border-t;
+    @include border-solid;
+    @include border-gray-200;
+  }
+
+  &__media_title {
+    @include text-lg;
+    @include text-gray-700;
+    @include font-semibold;
+  }
+
+  &__media_empty {
+    @include text-center;
+    @include text-sm;
+    @include text-gray-500;
+    @include mt-16;
+  }
+}
+
+.mobile {
+  &__chat_container {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  &__chat_search {
+    @include pt-2;
+    @include fixed;
+    @include inset-0;
+    @include z-50;
+    @include bg-white;
+    @include flex;
+    @include flex-col;
+    
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+  }
+
+  &__chat_search_header {
+    @include p-4;
+    @include pb-6;
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-4;
+    @include sticky;
+    @include top-0;
+    @include bg-white;
+    @include z-10;
+
+    border-bottom: 1px solid #D5D9E4;
+  }
+
+  &__chat_search_close {
+    all: unset;
+
+    @include text-primary-500;
+    @include font-medium;
+    @include cursor-pointer;
+  }
+
+  
+  &__chat_search_input_container {
+    @include flex;
+    @include flex-row;
+    @include grow;
+    @include items-center;
+    @include justify-between;
+    @include rounded-full;
+    @include border-gray-500;
+    @include border-solid;
+    @include border;
+    @include px-3;
+    @include py-1;
+  }
+
+  &__chat_search_input_icon {
+    @include w-6;
+    @include h-6;
+    @include text-gray-500;
+  }
+
+  &__chat_search_input {
+    all: unset;
+
+    @include w-full;
+    @include bg-transparent;
+    @include text-gray-800;
+    @include font-light;
+    @include text-sm;
+    @include pl-2;
+  }
+
+  &__chat_search_input_clear {
+    all: unset;
+
+    @include mt-1;
+    @include cursor-pointer;
+  }
+
+  &__chat_search_input_clear_icon {
+    @include w-4;
+    @include h-4;
+    @include text-white;
+    @include bg-gray-400;
+    @include rounded-full;
+    @include px-1;
+    @include py-1;
+  }
+
+  &__chat_search_results {
+  }
+
+  &__chat_search_results_no_result {
+    @include text-center;
+    @include text-gray-500;
+    @include mt-16;
+  }
+
+  &__chat_search_results_count {
+    @include text-gray-500;
+    @include p-4;
+    @include text-sm;
+  }
+
+  &__chat_search_results_messages {
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+  }
+
+  &__chat_search_results_messages_item {
+    @include flex;
+    @include flex-col;
+    @include px-4;
+    @include gap-y-3;
+    @include cursor-pointer;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  &__chat_search_results_messages_item_header {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include justify-between;
+  }
+
+  &__chat_search_results_messages_item_header_name {
+    @include text-base;
+    @include font-medium;
+    @include text-gray-800;
+  }
+
+  &__chat_search_results_messages_item_header_time {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-1;
+  }
+
+  &__chat_search_results_messages_icon {
+    @include w-5;
+    @include h-5;
+    @include text-primary-400;
+  }
+
+  &__chat_search_results_messages_time {
+    @include text-gray-500;
+    @include text-sm;
+  }
+
+  &__chat_search_results_messages_item_text {
+    @include text-gray-500;
+    @include text-sm;
+    @include pb-3;
+  }
+
+  &__back_button {
+    all: unset;
+  }
+
+  &__back_button_icon {
+    @include w-6;
+    @include h-6;
+    @include text-gray-500;
+
+    &:hover {
+      @include text-gray-700;
+    }
+  }
+
+  &__room_detail_button {
+    all: unset;
+
+    @include ml-2;
+    @include mt-1;
+    @include text-gray-700;
+  }
+
+  &__room_detail_button_icon {
+    @include w-4;
+    @include h-4;
+  }
+
+  &__chat_column {
+    @include overflow-hidden;
+  }
+
+  &__chat_left {
+    @include flex;
+    @include flex-col;
+  }
+
+  &__chat_header {
+    @include bg-white;
+    @include px-6;
+    @include items-center;
+    @include justify-between;
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+    @include py-2;
+  }
+
+  &__chat_profile_picture {
+    @include w-10;
+    @include h-10;
+    @include rounded-full;
+
+    background: #e0dfff;
+    object-fit: cover;
+  }
+
+  &__chat_name_status {
+    @include grow;
+    @include flex;
+    @include flex-col;
+    @include font-semibold;
+    @include text-gray-800;
+    @include items-start;
+    @include justify-around;
+  }
+
+  &__chat_name {
+    @include text-base;
+    @include items-center;
+    @include flex;
+    @include flex-row;
+  }
+
+  &__chat_status {
+    @include text-sm;
+    @include font-light;
+    @include text-gray-500;
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-2;
+  }
+
+  &__chat_status_circle {
+    @include w-2;
+    @include h-2;
+    @include rounded-full;
+    @include bg-green-500;
+  }
+
+  &__chat_search_action {
+    all: unset;
+
+    @include cursor-pointer;
+    @include bg-transparent;
+  }
+
+  &__chat_search_action_icon {
+    @include w-6;
+    @include h-6;
+    @include text-gray-500;
+
+    &:hover {
+      @include text-gray-700;
+    }
+  }
+
+  &__chat_content {
+    @include bg-orange-500;
+    @include grow;
+  }
+
+  &__chat_messages {
+    @include px-6;
+    @include py-0;
+    @include bg-gray-100;
+
+    overflow: hidden;
+    overflow-y: auto;
+    height: calc(100vh - 127px);
+  }
+
+  &__message_container {
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+  }
+
+  &__message {
+    @include ml-auto;
+    @include bg-primary-100;
+    @include p-3;
+    @include rounded-br-none;
+    @include rounded-bl-2xl;
+    @include rounded-tl-2xl;
+    @include rounded-tr-2xl;
+
+    max-width: 80%;
+  }
+
+  &__message_left {
+    @include mr-auto;
+    @include bg-gray-200;
+    @include p-3;
+    @include rounded-br-2xl;
+    @include rounded-bl-none;
+    @include rounded-tl-2xl;
+    @include rounded-tr-2xl;
+
+    max-width: 80%;
+  }
+
+  &__message_content {
+    @include font-light;
+    @include text-gray-700;
+    @include text-sm;
+  }
+
+  &__message_check_icon {
+    @include w-4;
+    @include h-4;
+
+    margin-bottom: -4px;
+  }
+
+  &__message_time {
+    @include mt-1;
+    @include text-gray-500;
+    @include tracking-widest;
+    @include text-right;
+
+    font-size: 10px;
+  }
+
+  &__message_time_period {
+    @include text-gray-500;
+    @include tracking-widest;
+    @include text-center;
+    @include py-2;
+
+    font-size: 10px;
+  }
+
+
+  &__message_load_more{
+    all: unset;
+
+    @include text-center;
+    @include w-full;
+    @include py-2;
+    @include cursor-pointer;
+    @include text-sm;
+    &:hover {
+      @include text-primary-500;
+    }
+  }
+
+  &__scroll_down_button_container {
+    @include absolute;
+    @include bottom-20;
+    @include right-2;
+  }
+
+  &__scroll_down_button {
+    @include bg-white;
+    @include text-gray-500;
+    @include rounded-full;
+    @include w-10;
+    @include h-10;
+    @include border;
+    @include border-solid;
+    @include border-gray-300;
+    @include mr-2;
+    @include ml-auto;
+    @include text-gray-400;
+
+    &:hover {
+      @include bg-gray-50;
+    }
+  }
+
+  &__chat_action {
+  }
+
+  &__message_input_container {
+    @include border-t;
+    @include p-4;
+    @include bg-slate-200;
+  }
+
+  &__message_input_controls {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-2;
+  }
+
+  &__message_input {
+    all: unset;
+
+    @include w-full;
+    @include px-4;
+    @include py-2;
+    @include bg-white;
+    @include rounded-xl;
+    @include border;
+    @include border-solid;
+    @include border-gray-300;
+
+    font-size: 14px;
+  }
+
+  &__send_message_button {
+    @include bg-gray-300;
+    @include text-white;
+    @include w-12;
+    @include h-8;
+    @include pt-1;
+    @include rounded-full;
+    @include border-0;
+    @include shadow-none;
+
+    &:hover {
+      @include bg-primary-500;
+    }
+    &:hover svg {
+      filter: brightness(2);
+    }
+  }
+
+  &__send_message_button_icon {
+    @include w-5;
+    @include h-5;
+  }
+
+  &__chat_right {
+    @include grid;
+    @include border-0;
+    @include border-l;
+    @include border-solid;
+    @include border-gray-200;
+
+    grid-template-rows: 200px 1fr;
+  }
+
+  &__profile {
+    @include bg-white;
+    @include flex;
+    @include flex-col;
+    @include items-center;
+    @include justify-center;
+    @include px-5;
+    @include py-6;
+    @include gap-y-4;
+  }
+
+  &__profile_picture {
+    @include w-24;
+    @include h-24;
+    @include rounded-full;
+
+    background: #e0dfff;
+    object-fit: cover;
+  }
+
+  &__profile_name {
+    @include text-base;
+    @include text-gray-800;
+  }
+
+  &__media {
+    @include bg-white;
+    @include px-6;
+    @include py-6;
+    @include border-0;
+    @include border-t;
+    @include border-solid;
+    @include border-gray-200;
+  }
+
+  &__media_title {
+    @include text-lg;
+    @include text-gray-700;
+    @include font-semibold;
+  }
+
+  &__media_empty {
+    @include text-center;
+    @include text-sm;
+    @include text-gray-500;
+    @include mt-16;
+  }
+}
+
+.highlighted-message {
+  animation: highlight-fade 2s ease-in-out;
+}
+
+@keyframes highlight-fade {
+  0% {
+    background-color: rgba(59, 130, 246, 0.2);
+  }
+  100% {
+    background-color: transparent;
+  }
+}

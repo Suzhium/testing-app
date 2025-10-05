@@ -1,0 +1,36 @@
+@import '@styles/utils/mixins';
+@import '@styles/utils/colors';
+
+.reschedule {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 60px;
+    padding-bottom: 100px;
+    position: relative;
+
+    &__close {
+        position: absolute;
+        right: 84px;
+        color: $gray-neutral;
+        cursor: pointer;
+    }
+
+    &__footer {
+        background: $white;
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        padding: 28px 0;
+        border-top: 1px solid var(--neutral-n400, #E4E8F2);
+    }
+
+    &__button {
+        @include primary-button;
+        width: 504px;
+        padding: 12px 0;
+        font-size: 16px;
+    }
+}

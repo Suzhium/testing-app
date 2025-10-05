@@ -1,0 +1,78 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/utils/breakpoints";
+@import "@styles/index";
+
+.cart {
+  @include px-10;
+  @include py-14;
+  @include max-w-7xl;
+  @include mx-auto;
+
+  &__section {
+    @include w-full;
+    @include flex;
+    @include flex-row;
+
+    margin-top: 24px;
+
+    gap: 0px;
+    @media (min-width: 872px) {
+      gap: 24px;
+    }
+  }
+
+  &__title {
+    color: $gray-dark;
+    font-size: 28px;
+    font-weight: 700;
+  }
+
+  &__item_container {
+    @include w-full;
+    @include flex;
+    @include flex-col;
+  }
+
+  &__empty_container {
+    @include px-10;
+    @include py-32;
+    @include mx-auto;
+    @include flex;
+    @include items-center;
+    @include flex-col;
+    @include gap-y-6;
+    @include h-full;
+  }
+
+  &__empty_image {
+    width: 240px;
+    height: 240px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      user-select: none;
+      pointer-events: none;
+    }
+  }
+
+  &__empty_title {
+    @include text-2xl;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+
+  &__empty_subtitle {
+    @include text-gray-700;
+    @include text-center;
+  }
+
+  &__empty_button {
+    @include primary-button;
+    @include text-base;
+    @include font-semibold;
+    @include py-2_5;
+    @include px-10;
+  }
+}

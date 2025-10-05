@@ -1,0 +1,148 @@
+@import '@styles/utils/colors';
+@import '@styles/utils/mixins';
+@import '@styles/utils/breakpoints';
+
+body {
+    @media (min-width: $desktop) {
+        height: 100vh;
+    }
+}
+
+.register {
+    display: flex;
+    justify-content: space-between;
+
+    @media (min-width: $desktop) {
+        height: 100vh;
+    }
+
+    &__logo {
+        width: 69.348px;
+        height: 18px;
+        align-self: center;
+    }
+
+    &__left {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        padding: 55px 0;
+        min-width: 0;
+
+        @media (max-width: $tablet) {
+            padding: 55px 16px;
+        }
+    }
+
+    &__right {
+        background-image: url('../../../assets/login/register-image.webp');
+        background-size: cover;
+        flex: 1;
+
+        @media (max-width: $tablet) {
+            flex: 0;
+        }
+    }
+
+     a {
+        text-decoration: none;
+        color: $zora-star;
+        font-weight: 600;
+    }
+
+    &__header {
+        position: relative;
+        display: flex;
+        justify-content: center;
+
+        svg {
+            color: $gray-neutral;
+            cursor: pointer;
+            position: absolute;
+            left: 2vw;
+        }
+    }
+}
+
+.stepper {
+    display: flex;
+    gap: 120px;
+    margin-top: 45px;
+    align-self: center;
+
+    @media (max-width: $tablet) {
+        gap: 30px;
+    }
+
+    &__step {
+        position: relative;
+    }
+
+    &__group {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+
+    &__circle {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: $gray-background;
+        border-radius: 100%;
+        width: 30px;
+        height: 30px;
+        color: $gray-neutral;
+        font-family: Inter;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 130%;
+        z-index: 1;
+    }
+
+    &__line {
+        top: 15px;
+        left: 40px;
+        height: 2px;
+        background: $gray-background;
+        z-index: -1;
+        width: 200px;
+        position: absolute;
+
+        @media (max-width: $tablet) {
+            width: 88px;
+        }
+    }
+
+    &__text {
+        color: $gray-dark;
+        font-family: Inter;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 130%;
+        letter-spacing: 1px;
+
+        @media (max-width: $tablet) {
+            font-size: 13px;
+        }
+    }
+
+    &__active {
+        .stepper__text {
+            color: $gray-dark;
+        }
+
+        &.stepper__line {
+            z-index:- 1;
+            background: $zora-star;
+
+        }
+
+        &.stepper__circle {
+            background: $zora-star;
+            color: $white;
+        }
+    }
+}

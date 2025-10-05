@@ -1,0 +1,126 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/index";
+
+.addressModal {
+  position: relative;
+  padding: 32px;
+  height: 90%;
+  &__header {
+    display: flex;
+    justify-content: flex-end;
+
+    & > span {
+      color: $gray-dark;
+      font-size: 18px;
+      font-weight: 600;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    & > svg {
+      color: $gray-neutral;
+    }
+  }
+
+  &__footer {
+    border-top: 1px solid $gray-lightest;
+    padding: 32px 0 10px;
+    background: $white;
+    margin-top: auto;
+    width: 100%;
+
+    & > button {
+      @include primary-button;
+      width: 100%;
+      font-size: 16px;
+      padding: 12px 0;
+    }
+  }
+
+  &__list {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__x {
+    cursor: pointer;
+  }
+}
+
+.addressList {
+  margin-top: 20px;
+  margin-bottom: 60px;
+
+  &__addButton {
+    margin-top: 28px;
+    border: none;
+    background: none;
+    color: $zora-star;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+}
+
+.option {
+  margin-top: 20px;
+  padding-bottom: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  border-bottom: 1px solid $gray-lightest;
+
+  &__radio {
+    align-self: flex-start;
+    margin-top: 8px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 1px solid $gray-neutral-3;
+    flex-shrink: 0;
+  }
+
+  &__active {
+    border: 5px solid $zora-star;
+    width: 12px;
+    height: 12px;
+    flex-shrink: 0;
+  }
+
+  &__detail {
+    display: flex;
+    gap: 8px;
+  }
+
+  &__name {
+    color: $gray-dark;
+    font-weight: 600;
+    font-size: 16px;
+  }
+
+  &__postalCode {
+    color: $gray-neutral;
+  }
+
+  &__address {
+    line-height: 150%;
+    display: block;
+    margin-top: 5px;
+    color: $gray-dark;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+  }
+
+  &__edit {
+    margin-left: auto;
+    border: none;
+    background: none;
+    color: $zora-star;
+    font-weight: 600;
+    cursor: pointer;
+  }
+}

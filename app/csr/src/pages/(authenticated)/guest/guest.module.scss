@@ -1,0 +1,141 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/utils/breakpoints";
+
+.guest {
+  position: relative;
+
+    &__header {
+      display: flex;
+      align-items: center;
+      @media (max-width: $tablet) {
+        justify-content: center;
+      }
+      & > svg {
+        position: absolute;
+        cursor: pointer;
+        left: 70px;
+        color: $gray-neutral;
+
+        @media (max-width: $tablet) {
+          left: 16px;
+        }
+      }
+
+      & > span {
+        color: $gray-dark;
+        font-size: 22px;
+        font-weight: 700;
+        line-height: 130%; 
+        letter-spacing: 0.5px;
+      }
+    }
+
+    &__checkout {
+      @include primary-button;
+      margin-top: 36px;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 150%; 
+      letter-spacing: 1px;
+      padding: 12px;
+      width: 100%;
+    }
+
+    &__createAccount {
+      @include secondary-button;
+      margin-top: 36px;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 150%; 
+      letter-spacing: 1px;
+      padding: 12px;
+      width: 100%;
+    }
+
+    &__container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 54px;
+    }
+
+    &__content {
+      width: 100%;
+      max-width: 360px;
+    }
+
+    &__sso {
+      margin-top: 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+  
+      &Image {
+          width: 24px;
+          height: 24px;
+      }
+  
+      &Button {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 12px;
+          cursor: pointer;
+          border-radius: 32px;
+          border: 1px solid $gray-neutral-5;
+          background: $white;
+          color: $gray-neutral;
+          font-size: 16px;
+          font-weight: 600;
+          line-height: 150%; 
+          letter-spacing: 1px;
+          padding: 12px;
+      }
+  }
+
+  &__divider {
+    margin-top: 36px;
+    position: relative;
+
+    & > hr {
+        display: block;
+        height: 1px;
+        border: 0;
+        padding: 0;
+        border-top: 1px solid $gray-lightest;
+    }
+
+    & > span {
+        position: absolute;
+        top: -10px;
+        background: $white;
+        left: 47%;
+        width: 31px;
+        text-align: center;
+        color: $gray-dark;
+        font-size: 15px;
+        line-height: 150%; 
+        letter-spacing: 0.5px;
+    }
+  }
+  &__account {
+    display: block;
+    margin-top: 20px;
+    color: var(--neutral-n800, #46484D);
+    text-align: center;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%; 
+    letter-spacing: 0.5px;
+  }
+
+  &__login {
+      color: $zora-star;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 150%; 
+      letter-spacing: 1px;
+      text-decoration: none;
+  }
+}

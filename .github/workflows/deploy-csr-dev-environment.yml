@@ -1,0 +1,60 @@
+name: Deploy CSR to dev environment
+run-name: ${{ github.actor }} is deploying new version of CSR app to dev environment 🚀
+on:
+  workflow_dispatch:
+    inputs:
+      replicas:
+        description: "Number of replicas"
+        required: true
+        default: 1
+      limits_cpus:
+        description: "Number of CPUs"
+        required: false
+        default: 1.0
+      limits_memory:
+        description: "Memory limit"
+        required: false
+        default: "500m"
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Determine branch and version
+        id: branch_version
+        run: |
+          # Get branch name
+          BRANCH_NAME="${GITHUB_HEAD_REF:-${GITHUB_REF_NAME}}"
+          echo "branch_name=$BRANCH_NAME" >> $GITHUB_OUTPUT
+          
+          # Extract version from branch name if it matches pattern
+          if [[ $BRANCH_NAME =~ .*-([0-9]+\.[0-9]+\.[0-9]+) ]]; then
+            VERSION="${BASH_REMATCH[1]}"
+          else
+            VERSION="0.0.0"
+          fi
+          
+          echo "version=$VERSION" >> $GITHUB_OUTPUT
+      
+      - name: Deployment configuration
+        run: |
+          echo "branch: ${{ steps.branch_version.outputs.branch_name }}"
+          echo "version: ${{ steps.branch_version.outputs.version }}"
+          echo "replicas: ${{ github.event.inputs.replicas }}"
+          echo "limits_cpus: ${{ github.event.inputs.limits_cpus }}"
+          echo "limits_memory: ${{ github.event.inputs.limits_memory }}"
+          echo "actor: ${{ github.actor }}"
+          
+      - name: 1st Triggering deployment 🚀
+        run: |
+          curl -X POST "https://application.dev.zorahealth.dev/api/deploy" \
+          -H "X-API-KEY: ${{ secrets.DEV_TINY_SERVICE_API_KEY }}" \
+          -H "Content-Type: application/json" \
+          -d "{\"branch\":\"${{ steps.branch_version.outputs.branch_name }}\",\"version\":\"${{ steps.branch_version.outputs.version }}\",\"replicas\":${{ github.event.inputs.replicas }},\"limits_cpus\": ${{ github.event.inputs.limits_cpus }},\"limits_memory\": \"${{ github.event.inputs.limits_memory }}\"}"
+
+      - name: 2nd Triggering deployment 🚀
+        run: |
+          curl -X POST "https://application.dev.zorahealth.dev/api/deploy" \
+          -H "X-API-KEY: ${{ secrets.DEV_TINY_SERVICE_API_KEY }}" \
+          -H "Content-Type: application/json" \
+          -d "{\"branch\":\"${{ steps.branch_version.outputs.branch_name }}\",\"version\":\"${{ steps.branch_version.outputs.version }}\",\"replicas\":${{ github.event.inputs.replicas }},\"limits_cpus\": ${{ github.event.inputs.limits_cpus }},\"limits_memory\": \"${{ github.event.inputs.limits_memory }}\"}"

@@ -1,0 +1,89 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+
+.cancel {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    position: relative;
+
+    &__content {
+        width: 504px;
+    }
+
+    &__close {
+        color: $gray-neutral;
+        cursor: pointer;
+        position: absolute;
+        right: 84px;
+    }
+
+    &__header {
+        color: $gray-dark;
+        font-size: 24px;
+        font-weight: 700;
+    }
+
+    &__text {
+        display: block;
+        margin-top: 24px;
+        color: $gray-dark;
+        font-size: 16px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+
+    &__button {
+        @include primary-button;
+        width: 100%;
+        margin-top: 32px;
+        padding: 12px 0;
+        font-size: 16px;
+    }
+}
+
+.detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 16px;
+    margin-top: 24px;
+    border-radius: 8px;
+    background: $gray-neutral-2;
+
+    &__videoCall {
+        color: $gray-dark;
+        display: block;
+        margin-bottom: 8px;
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 0.1px;
+    }
+
+    &__items {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    &__item {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        color: $gray-dark;
+        font-size: 14px;
+        line-height: 140%;
+        letter-spacing: 0.5px;
+
+        & > svg {
+            color: $gray-neutral;
+            width: 18px;
+            height: 18px;
+        }
+
+        & > img {
+            width: 18px;
+            height: 18px;
+        }
+    }
+}

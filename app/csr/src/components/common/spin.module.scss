@@ -1,0 +1,25 @@
+@import "@styles/index";
+
+.spin_container {
+    @include flex;
+    @include flex-col;
+    @include items-center;
+    @include w-full;
+    @include h-screen;
+    padding-top: 45vh;
+}
+
+.spin {
+  @include w-6;
+  @include h-6;
+  @include text-primary-500;
+  @include animate-spin;
+}
+
+.spin_circle {
+  @include opacity-25;
+}
+
+.spin_path {
+  @include opacity-75;
+}

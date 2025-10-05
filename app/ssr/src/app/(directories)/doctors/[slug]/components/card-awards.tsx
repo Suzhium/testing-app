@@ -1,0 +1,109 @@
+"use client";
+
+import { Icon } from "@/components/icon";
+import Image from "@/components/image";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Separator } from "@/components/ui/separator";
+import { Text } from "@/components/ui/text";
+import { cn } from "@/lib/utils";
+import { TDoctor } from "@/types/directories-doctors";
+import { type FC, Fragment, useState } from "react";
+
+type CardAwardsProps = {
+  data: TDoctor;
+  className?: string;
+};
+
+const VISIBLE_ITEM_COUNT = process.env.NODE_ENV === "development" ? 1 : 3;
+
+const CardAwards: FC<CardAwardsProps> = ({ data, className }) => {
+  const [showAll, setShowAll] = useState(false);
+  const totalCount = data.awards?.length || 0;
+
+  // Determine the items to display based on `showAll`
+  const visibleItems = showAll ? data.awards : data.awards?.slice(0, VISIBLE_ITEM_COUNT);
+
+  if (totalCount === 0) return null;
+
+  return (
+    <Card className={cn("@container/content p-0 rounded-xl border-none shadow-none", className)}>
+      <CardContent className="p-0 space-y-6">
+        <Text as="h2" variant="h6" className="px-5 pt-5">
+          Awards
+        </Text>
+
+        <div className="flex flex-col items-stretch gap-5 px-5">
+          {visibleItems?.map((item, itemIndex) => {
+            const detailLine1 = item.name;
+            const detailLine2 = item.issuing_organisation;
+            const detailLine3 = item.year_issued;
+
+            return (
+              <Fragment key={`${item.name}-${itemIndex}`}>
+                {itemIndex > 0 && <Separator />}
+
+                <div className="flex flex-row items-start gap-3">
+                  <div className="flex-none whitespace-nowrap">
+                    <Image
+                      showNoImageIfEmpty
+                      src={item.image_url || "/images/ic-blank-org.webp"}
+                      alt={item.name}
+                      className="rounded-none aspect-square size-18"
+                    />
+                  </div>
+
+                  <div className="flex-1 space-y-1">
+                    {detailLine1 && (
+                      <Text variant="body" className="font-medium">
+                        {detailLine1}
+                      </Text>
+                    )}
+
+                    {detailLine2 && <Text variant="body2">Issued by {detailLine2}</Text>}
+
+                    {detailLine3 && (
+                      <Text variant="body2" className="text-neutral-n700">
+                        {detailLine3}
+                      </Text>
+                    )}
+                  </div>
+                </div>
+              </Fragment>
+            );
+          })}
+        </div>
+        <div className={cn("", VISIBLE_ITEM_COUNT >= totalCount && "hidden")}>
+          <Separator />
+          <div className="px-5 !py-2 flex flex-col items-center">
+            <Button
+              className="font-semibold"
+              size="sm"
+              variant="tertiary"
+              onClick={() => {
+                setShowAll((prev) => !prev);
+              }}
+            >
+              {showAll ? "See Less Awards" : `See All ${totalCount} Awards`}
+
+              <Icon
+                variant="outlined"
+                size="md"
+                className={cn(
+                  "text-primary-p500 ml-auto",
+                  "transition-all duration-300 ease-in-out",
+                  !showAll && "rotate-90",
+                  showAll && "-rotate-90",
+                )}
+              >
+                chevron_right
+              </Icon>
+            </Button>
+          </div>
+        </div>
+      </CardContent>
+    </Card>
+  );
+};
+
+export default CardAwards;

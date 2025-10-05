@@ -1,0 +1,1336 @@
+@import "@styles/index";
+@import "@styles/utils/colors";
+@import "@styles/utils/breakpoints";
+
+.membership_desktop {
+  &__content {
+    padding-top: 40px;
+    @include max-w-5xl;
+    @include mx-auto;
+    @include px-5;
+    @include lg {
+      @include px-16;
+    }
+
+    &__column {
+      @include flex;
+      @include flex-col;
+      @include gap-y-10;
+      @include lg {
+        @include gap-x-10;
+        @include flex-row;
+      }
+    }
+
+    &__left_column {
+      @include w-inherit;
+      @include lg {
+        @include w-1_2;
+      }
+    }
+  }
+
+  &__resume_banner_container {
+    @include p-5;
+    @include bg-gray-100;
+    @include rounded-md;
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+    @include items-center;
+  }
+
+  &__resume_banner_left_column {
+  }
+
+  &__resume_banner_title {
+    @include text-base;
+    @include font-semibold;
+    @include text-gray-800;
+  }
+
+  &__resume_banner_subtitle {
+    @include text-sm;
+    @include text-gray-600;
+  }
+
+  &__resume_banner_caption {
+    @include text-sm;
+    @include text-gray-600;
+  }
+
+  &__resume_banner_right_column {
+  }
+
+  &__resume_banner_button {
+  }
+
+  &__success_message_container {
+    @include mt-5;
+    @include flex;
+    @include flex-row;
+    @include gap-x-3;
+    @include items-center;
+    @include bg-green-100;
+    @include border;
+    @include border-solid;
+    @include border-green-300;
+    @include rounded-md;
+    @include p-3;
+  }
+
+  &__success_message_icon_container {
+    @include bg-green-500;
+    @include w-4;
+    @include h-4;
+    @include p-1;
+    @include text-white;
+    @include rounded-full;
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include justify-center;
+  }
+
+  &__success_message_icon {
+    @include w-4;
+    @include h-4;
+    @include text-xs;
+  }
+
+  &__success_message_text {
+    @include text-gray-700;
+  }
+
+  &__plan {
+    @include border;
+    @include border-solid;
+    @include border-gray-300;
+    @include rounded-md;
+    @include p-5;
+
+    &__header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    &__freeTrial {
+      @include px-2;
+      @include py-1;
+      border-radius: 4px;
+      background: $zora-star-background;
+      color: $zora-star;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 140%;
+      letter-spacing: 0.5px;
+
+      @media (max-width: $tablet) {
+        width: fit-content;
+      }
+    }
+
+    &__reactivation {
+      @include mt-4;
+      @include w-full;
+      @include font-medium;
+    }
+
+    &__add_payment_method {
+      @include mt-4;
+      @include w-full;
+      @include font-medium;
+      @include flex;
+      @include flex-row;
+      @include items-center;
+    }
+
+    &__add_payment_method_label {
+      @include flex-grow;
+    }
+
+    &__add_payment_method_icon {
+    }
+
+    &__add_payment_method_caption {
+      @include text-xs;
+      @include text-gray-400;
+      @include text-center;
+      @include mt-2;
+      @include font-light;
+    }
+
+    &__header {
+      @include text-2xl;
+      @include font-semibold;
+      @include text-gray-800;
+    }
+
+    &__title {
+      @include text-lg;
+      @include font-medium;
+      @include text-gray-800;
+      @include tracking-wider;
+    }
+
+    &__benefits {
+    }
+
+    &__benefit {
+      @include flex;
+      @include flex-row;
+      @include items-center;
+      @include gap-x-2;
+      @include text-sm;
+      @include text-gray-600;
+      @include my-2;
+
+      &__icon {
+        @include w-5;
+        @include h-5;
+        @include text-gray-400;
+      }
+
+      &__item {
+        @include tracking-wider;
+        @include font-light;
+      }
+    }
+
+    &__detailed_benefit {
+      &__name {
+        @include text-sm;
+        @include text-gray-600;
+        @include tracking-wider;
+        @include mb-3;
+      }
+
+      &__detail {
+        @include font-light;
+        @include text-gray-600;
+      }
+    }
+
+    &__payment {
+      &__collection {
+        @include text-sm;
+        @include text-gray-600;
+        @include tracking-wide;
+        @include mb-3;
+
+        &__detail {
+          @include font-light;
+          @include text-gray-600;
+        }
+      }
+
+      &__detail {
+        @include border;
+        @include border-solid;
+        @include border-gray-300;
+        @include p-3;
+        @include rounded-md;
+        @include flex;
+        @include flex-row;
+        @include items-center;
+        @include gap-x-4;
+
+        &__brand {
+          width: 40px;
+          height: 22px;
+        }
+
+        &__digits {
+          @include text-gray-500;
+          @include font-light;
+          @include tracking-wider;
+          @include grow;
+        }
+
+        &__arrow {
+          @include w-5;
+          @include h-5;
+          @include text-gray-400;
+        }
+      }
+    }
+  }
+
+  &__action_corporate {
+    @include w-inherit;
+    @include lg {
+      @include w-1_2;
+    }
+    @include border;
+    @include border-solid;
+    @include border-gray-300;
+    @include rounded-md;
+    @include p-4;
+  }
+
+  &__action_corporate_text {
+    @include text-sm;
+    @include text-gray-700;
+  }
+
+  &__action_corporate_paused_membership_caption {
+    @include text-xs;
+    @include text-gray-400;
+  }
+
+  &__action_corporate_paused_membership {
+    @include text-base;
+    @include text-gray-900;
+    @include font-medium;
+  }
+
+  &__action_corporate_paused_date {
+    @include text-sm;
+    @include text-gray-600;
+  }
+
+  &__action_corporate_switch_container {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+    @include gap-x-4;
+  }
+
+  &__action_corporate_switch_text {
+    @include text-sm;
+    @include text-gray-600;
+  }
+
+  &__action_corporate_switch_root {
+    all: unset;
+    @include bg-gray-400;
+    width: 48px;
+    min-width: 48px;
+    height: 27px;
+
+    border-radius: 9999px;
+    position: relative;
+
+    &[data-state="checked"] {
+      @include bg-primary-500;
+    }
+  }
+
+  &__action_corporate_switch_thumb {
+    display: block;
+    width: 21px;
+    height: 21px;
+    background-color: white;
+    border-radius: 9999px;
+    transition: transform 100ms;
+    transform: translateX(3px);
+    will-change: transform;
+    &[data-state="checked"] {
+      transform: translateX(22px);
+    }
+  }
+
+  &__action {
+    @include w-inherit;
+    @include lg {
+      @include w-1_2;
+    }
+
+    &__change {
+      @include w-full;
+      @include text-left;
+      @include text-gray-600;
+      @include my-1_5;
+      @include flex;
+      @include flex-row;
+      @include items-center;
+    }
+
+    &__cancel {
+      @include w-full;
+      @include text-left;
+      @include text-gray-600;
+      @include my-1_5;
+      @include items-center;
+      @include flex;
+      @include flex-row;
+      @include border-0;
+      @include cursor-pointer;
+      background: transparent;
+    }
+
+    &__cancel_disabled {
+      @include w-full;
+      @include text-left;
+      @include text-gray-600;
+      @include my-1_5;
+      @include items-center;
+      @include flex;
+      @include flex-row;
+      @include border-0;
+      @include cursor-not-allowed;
+      background: transparent;
+    }
+
+    &__label {
+      @include grow;
+      @include font-light;
+      @include tracking-wider;
+      @include text-sm;
+    }
+
+    &__label_disabled {
+      @include grow;
+      @include font-light;
+      @include tracking-wider;
+      @include text-sm;
+      @include cursor-not-allowed;
+    }
+
+    &__icon {
+    }
+  }
+
+  &__modal {
+    @include w-screen;
+    @include h-screen;
+    @include z-10;
+    @include fixed;
+    @include top-0;
+    background: #00000066;
+  }
+
+  &__modal_content {
+    @include opacity-100;
+    @include bg-white;
+    @include fixed;
+    @include max-w-full;
+    @include rounded-lg;
+    width: 600px;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 45%;
+  }
+
+  &__modal_header {
+    @include p-5;
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+    margin-bottom: -18px;
+  }
+
+  &__modal_header_title {
+    @include text-lg;
+    @include font-semibold;
+    @include text-gray-600;
+  }
+
+  &__modal_header_close {
+    @include bg-white;
+    @include border-0;
+    @include text-gray-400;
+    @include cursor-pointer;
+  }
+
+  &__modal_body {
+    @include p-5;
+    margin-top: -18px;
+  }
+
+  &__modal_progress {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-4;
+  }
+
+  &__modal_progress_step {
+    @include text-sm;
+    @include text-gray-600;
+  }
+
+  &__modal_progress_root {
+    @include bg-primary-100;
+    @include flex-grow;
+    position: relative;
+    overflow: hidden;
+    border-radius: 99999px;
+    height: 5px;
+    transform: translateZ(0);
+  }
+
+  &__modal_progress_indicator {
+    @include bg-primary-500;
+    width: 100%;
+    height: 100%;
+    transition: transform 660ms cubic-bezier(0.65, 0, 0.35, 1);
+  }
+
+  &__modal_caption {
+    @include text-xs;
+    @include text-gray-600;
+    @include tracking-wider;
+    @include font-medium;
+    text-transform: uppercase;
+  }
+
+  &__modal_plan_name {
+    @include text-lg;
+    @include font-medium;
+    @include text-gray-800;
+    @include py-1;
+  }
+
+  &__modal_plan_price {
+    @include text-base;
+    @include text-gray-700;
+  }
+
+  &__modal_notice_1 {
+    @include py-2;
+    @include text-gray-500;
+    @include font-normal;
+  }
+
+  &__modal_notice_2 {
+    @include py-2;
+    @include text-gray-500;
+    @include font-normal;
+  }
+
+  &__modal_action {
+    @include flex;
+    @include flex-row;
+    @include justify-end;
+    @include gap-x-4;
+    @include pt-4;
+  }
+
+  &__modal_keep_action {
+    @include border-primary-500;
+
+    &:hover {
+      @include border-primary-700;
+    }
+  }
+
+  &__modal_cancel_action {
+  }
+
+  &__modal_title {
+    @include text-lg;
+    @include font-medium;
+    @include text-gray-700;
+    @include py-2;
+  }
+
+  &__modal_text_input {
+    @include border;
+    @include border-solid;
+    @include border-gray-400;
+    @include rounded-md;
+    @include p-3;
+    @include mb-3;
+    @include min-h-28;
+    @include text-base;
+    @include text-gray-600;
+    resize: none;
+
+    width: calc(100% - 30px);
+  }
+
+  &__modal_subtitle {
+    @include pt-2;
+    @include pb-2;
+    @include text-gray-500;
+    @include text-base;
+  }
+
+  &__checkbox_container {
+    @include flex;
+    @include flex-row;
+    @include gap-x-3;
+    @include border;
+    @include border-solid;
+    @include p-3;
+    @include border-gray-400;
+    @include rounded-md;
+    @include mb-4;
+    @include items-center;
+
+    &:hover {
+      @include cursor-pointer;
+      @include border-primary-500;
+    }
+  }
+
+  &__checkbox_container_selected {
+    @include flex;
+    @include flex-row;
+    @include gap-x-3;
+    @include border;
+    @include border-solid;
+    @include p-3;
+    @include border-primary-500;
+    @include bg-primary-100;
+    @include rounded-md;
+    @include mb-4;
+    @include items-center;
+
+    &:hover {
+      @include cursor-pointer;
+      @include border-gray-500;
+    }
+  }
+
+  &__checkbox_root {
+    @include w-5;
+    @include h-5;
+    @include pt-1;
+    @include bg-white;
+    @include rounded-md;
+    @include border-gray-400;
+    @include border-solid;
+    @include border-2;
+    @include flex;
+    @include items-center;
+    @include justify-center;
+    @include select-none;
+
+    &:hover {
+      @include cursor-pointer;
+      @include border-primary-500;
+    }
+  }
+
+  &__checkbox_root_selected {
+    @include w-5;
+    @include h-5;
+    @include pt-1;
+    @include bg-primary-500;
+    @include rounded-md;
+    @include border-primary-500;
+    @include border-solid;
+    @include border-2;
+    @include flex;
+    @include items-center;
+    @include justify-center;
+    @include select-none;
+
+    &:hover {
+      @include cursor-pointer;
+      @include border-gray-400;
+    }
+  }
+
+  &__checkbox_indicator {
+    @include w-5;
+    @include h-5;
+    @include pb-0_5;
+    @include text-white;
+    @include text-xs;
+  }
+
+  &__checkbox_indicator_icon {
+    @include text-white;
+    @include w-5;
+    @include h-5;
+  }
+
+  &__checkbox_label {
+    @include text-base;
+    @include text-gray-500;
+    @include select-none;
+  }
+
+  &__modal_plan_benefit_container {
+    @include flex;
+    @include flex-row;
+    @include gap-x-2;
+    @include items-center;
+    @include text-gray-500;
+    @include my-2;
+  }
+
+  &__modal_plan_benefit_icon {
+    @include w-5;
+    @include h-5;
+  }
+
+  &__modal_plan_benefit_name {
+    @include text-sm;
+  }
+}
+
+.membership_mobile {
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    & > a {
+      color: $gray-neutral;
+    }
+  }
+  &__content {
+    padding-top: 40px;
+    @include max-w-5xl;
+    @include mx-auto;
+    @include px-5;
+    @include lg {
+      @include px-16;
+    }
+
+    &__column {
+      @include flex;
+      @include flex-col;
+      @include gap-y-10;
+      @include lg {
+        @include gap-x-10;
+        @include flex-row;
+      }
+    }
+
+    &__left_column {
+      @include w-inherit;
+      @include lg {
+        @include w-2_3;
+      }
+    }
+  }
+
+  &__resume_banner_container {
+    @include p-5;
+    @include bg-gray-100;
+    @include rounded-md;
+    @include flex;
+    @include flex-col;
+    @include justify-between;
+    @include gap-y-5;
+    @include items-start;
+
+    width: calc(100% - 40px);
+  }
+
+  &__resume_banner_left_column {
+  }
+
+  &__resume_banner_title {
+    @include text-base;
+    @include font-semibold;
+    @include text-gray-800;
+  }
+
+  &__resume_banner_subtitle {
+    @include text-sm;
+    @include text-gray-600;
+  }
+
+  &__resume_banner_caption {
+    @include text-sm;
+    @include text-gray-600;
+  }
+
+  &__resume_banner_right_column {
+    width: 100%;
+  }
+
+  &__resume_banner_button {
+  }
+
+  &__success_message_container {
+    @include mt-5;
+    @include flex;
+    @include flex-row;
+    @include gap-x-3;
+    @include items-center;
+    @include bg-green-100;
+    @include border;
+    @include border-solid;
+    @include border-green-300;
+    @include rounded-md;
+    @include p-3;
+  }
+
+  &__success_message_icon_container {
+    @include bg-green-500;
+    @include w-4;
+    @include h-4;
+    @include p-1;
+    @include text-white;
+    @include rounded-full;
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include justify-center;
+  }
+
+  &__success_message_icon {
+    @include w-4;
+    @include h-4;
+    @include text-xs;
+  }
+
+  &__success_message_text {
+    @include text-gray-700;
+  }
+
+  &__plan {
+    @include border;
+    @include border-solid;
+    @include border-gray-300;
+    @include rounded-md;
+    @include p-5;
+
+    &__reactivation {
+      @include mt-4;
+      @include w-full;
+      @include font-medium;
+    }
+
+    &__freeTrial {
+      @include px-2;
+      @include py-1;
+      border-radius: 4px;
+      background: $zora-star-background;
+      color: $zora-star;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 140%;
+      letter-spacing: 0.5px;
+
+      @media (max-width: $tablet) {
+        width: fit-content;
+      }
+    }
+
+    &__add_payment_method {
+      @include mt-4;
+      @include w-full;
+      @include font-medium;
+      @include flex;
+      @include flex-row;
+      @include items-center;
+    }
+
+    &__add_payment_method_label {
+      @include flex-grow;
+    }
+
+    &__add_payment_method_icon {
+    }
+
+    &__add_payment_method_caption {
+      @include text-xs;
+      @include text-gray-400;
+      @include text-center;
+      @include mt-2;
+      @include font-light;
+    }
+
+    &__header {
+      @include text-2xl;
+      @include font-semibold;
+      @include text-gray-800;
+    }
+
+    &__title {
+      @include text-lg;
+      @include font-medium;
+      @include text-gray-800;
+      @include tracking-wider;
+    }
+
+    &__benefits {
+    }
+
+    &__benefit {
+      @include flex;
+      @include flex-row;
+      @include items-center;
+      @include gap-x-2;
+      @include text-sm;
+      @include text-gray-600;
+      @include my-2;
+
+      &__icon {
+        @include w-5;
+        @include h-5;
+        @include text-gray-400;
+      }
+
+      &__item {
+        @include tracking-wider;
+        @include font-light;
+      }
+    }
+
+    &__detailed_benefit {
+      &__name {
+        @include text-sm;
+        @include text-gray-600;
+        @include tracking-wider;
+        @include mb-3;
+      }
+
+      &__detail {
+        @include font-light;
+        @include text-gray-600;
+      }
+    }
+
+    &__payment {
+      &__collection {
+        @include text-sm;
+        @include text-gray-600;
+        @include tracking-wide;
+        @include mb-3;
+
+        &__detail {
+          @include font-light;
+          @include text-gray-600;
+        }
+      }
+
+      &__detail {
+        @include border;
+        @include border-solid;
+        @include border-gray-300;
+        @include p-3;
+        @include rounded-md;
+        @include flex;
+        @include flex-row;
+        @include items-center;
+        @include gap-x-4;
+
+        &__brand {
+          width: 40px;
+          height: 22px;
+        }
+
+        &__digits {
+          @include text-gray-500;
+          @include font-light;
+          @include tracking-wider;
+          @include grow;
+        }
+
+        &__arrow {
+          @include w-5;
+          @include h-5;
+          @include text-gray-400;
+        }
+      }
+    }
+  }
+
+  &__action_corporate {
+    @include w-inherit;
+    @include lg {
+      @include w-1_2;
+    }
+    @include border;
+    @include border-solid;
+    @include border-gray-300;
+    @include rounded-md;
+    @include p-4;
+  }
+
+  &__action_corporate_text {
+    @include text-sm;
+    @include text-gray-700;
+  }
+
+  &__action_corporate_paused_membership_caption {
+    @include text-xs;
+    @include text-gray-400;
+  }
+
+  &__action_corporate_paused_membership {
+    @include text-base;
+    @include text-gray-900;
+    @include font-medium;
+  }
+
+  &__action_corporate_paused_date {
+    @include text-sm;
+    @include text-gray-600;
+  }
+
+  &__action_corporate_switch_container {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+    @include gap-x-8;
+  }
+
+  &__action_corporate_switch_text {
+    @include text-sm;
+    @include text-gray-600;
+  }
+
+  &__action_corporate_switch_root {
+    all: unset;
+    @include bg-gray-400;
+    width: 48px;
+    min-width: 48px;
+    height: 27px;
+
+    border-radius: 9999px;
+    position: relative;
+
+    &[data-state="checked"] {
+      @include bg-primary-500;
+    }
+  }
+
+  &__action_corporate_switch_thumb {
+    display: block;
+    width: 21px;
+    height: 21px;
+    background-color: white;
+    border-radius: 9999px;
+    transition: transform 100ms;
+    transform: translateX(3px);
+    will-change: transform;
+    &[data-state="checked"] {
+      transform: translateX(22px);
+    }
+  }
+
+  &__action {
+    @include w-inherit;
+    @include lg {
+      @include w-1_3;
+    }
+
+    &__change {
+      @include w-full;
+      @include text-left;
+      @include text-gray-600;
+      @include my-1_5;
+      @include flex;
+      @include flex-row;
+      @include items-center;
+    }
+
+    &__cancel {
+      @include w-full;
+      @include text-left;
+      @include text-gray-600;
+      @include my-1_5;
+      @include items-center;
+      @include flex;
+      @include flex-row;
+      @include border-0;
+      @include cursor-pointer;
+      background: transparent;
+    }
+
+    &__cancel_disabled {
+      @include w-full;
+      @include text-left;
+      @include text-gray-600;
+      @include my-1_5;
+      @include items-center;
+      @include flex;
+      @include flex-row;
+      @include border-0;
+      @include cursor-not-allowed;
+      background: transparent;
+    }
+
+    &__label {
+      @include grow;
+      @include font-light;
+      @include tracking-wider;
+      @include text-sm;
+    }
+
+    &__label_disabled {
+      @include grow;
+      @include font-light;
+      @include tracking-wider;
+      @include text-sm;
+      @include cursor-not-allowed;
+    }
+
+    &__icon {
+    }
+  }
+
+  &__modal {
+    @include w-screen;
+    @include h-full;
+    @include z-10;
+    @include fixed;
+    @include top-0;
+    background: #00000066;
+  }
+
+  &__modal_content {
+    @include opacity-100;
+    @include bg-white;
+    @include fixed;
+    @include max-w-full;
+    @include w-full;
+    @include h-full;
+  }
+
+  &__modal_header {
+    @include p-5;
+    @include flex;
+    @include flex-row;
+    @include justify-end;
+    margin-bottom: -18px;
+  }
+
+  &__modal_header_title {
+    @include text-2xl;
+    @include font-semibold;
+    @include text-gray-800;
+    padding-left: 1.25rem;
+  }
+
+  &__modal_header_close {
+    @include bg-white;
+    @include border-0;
+    @include text-gray-400;
+    @include cursor-pointer;
+  }
+
+  &__modal_body {
+    @include p-5;
+    margin-top: -18px;
+  }
+
+  &__modal_progress {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-4;
+  }
+
+  &__modal_progress_step {
+    @include text-sm;
+    @include text-gray-600;
+  }
+
+  &__modal_progress_root {
+    @include bg-primary-100;
+    @include flex-grow;
+    position: relative;
+    overflow: hidden;
+    border-radius: 99999px;
+    height: 5px;
+    transform: translateZ(0);
+  }
+
+  &__modal_progress_indicator {
+    @include bg-primary-500;
+    width: 100%;
+    height: 100%;
+    transition: transform 660ms cubic-bezier(0.65, 0, 0.35, 1);
+  }
+
+  &__modal_caption {
+    @include text-xs;
+    @include text-gray-600;
+    @include tracking-wider;
+    @include font-medium;
+    text-transform: uppercase;
+  }
+
+  &__modal_plan_name {
+    @include text-lg;
+    @include font-medium;
+    @include text-gray-800;
+    @include py-1;
+  }
+
+  &__modal_plan_price {
+    @include text-base;
+    @include text-gray-700;
+  }
+
+  &__modal_notice_1 {
+    @include py-2;
+    @include text-gray-500;
+    @include font-normal;
+  }
+
+  &__modal_notice_2 {
+    @include py-2;
+    @include text-gray-500;
+    @include font-normal;
+  }
+
+  &__modal_action {
+    @include flex;
+    @include flex-col-reverse;
+    @include justify-end;
+    @include gap-y-4;
+    @include py-4;
+    @include fixed;
+    @include bottom-0;
+    @include bg-white;
+
+    width: calc(100% - 20px);
+  }
+
+  &__modal_keep_action {
+    @include border-primary-500;
+
+    &:hover {
+      @include border-primary-700;
+    }
+  }
+
+  &__modal_cancel_action {
+  }
+
+  &__modal_title {
+    @include text-lg;
+    @include font-medium;
+    @include text-gray-700;
+    @include py-2;
+  }
+
+  &__modal_text_input {
+    @include border;
+    @include border-solid;
+    @include border-gray-400;
+    @include rounded-md;
+    @include p-3;
+    @include mb-3;
+    @include min-h-28;
+    @include text-base;
+    @include text-gray-600;
+    resize: none;
+
+    width: calc(100% - 30px);
+  }
+
+  &__modal_subtitle {
+    @include pt-2;
+    @include pb-2;
+    @include text-gray-500;
+    @include text-base;
+  }
+
+  &__checkbox_container {
+    @include flex;
+    @include flex-row;
+    @include gap-x-3;
+    @include border;
+    @include border-solid;
+    @include p-3;
+    @include border-gray-400;
+    @include rounded-md;
+    @include mb-4;
+    @include items-center;
+
+    &:hover {
+      @include cursor-pointer;
+      @include border-primary-500;
+    }
+  }
+
+  &__checkbox_container_selected {
+    @include flex;
+    @include flex-row;
+    @include gap-x-3;
+    @include border;
+    @include border-solid;
+    @include p-3;
+    @include border-primary-500;
+    @include bg-primary-100;
+    @include rounded-md;
+    @include mb-4;
+    @include items-center;
+
+    &:hover {
+      @include cursor-pointer;
+      @include border-gray-500;
+    }
+  }
+
+  &__checkbox_root {
+    width: 20px;
+    height: 20px;
+    @include bg-white;
+    @include rounded-md;
+    @include border-gray-400;
+    @include border-solid;
+    @include border-2;
+    @include flex;
+    @include items-center;
+    @include justify-center;
+    @include select-none;
+
+    &:hover {
+      @include cursor-pointer;
+      @include border-primary-500;
+    }
+  }
+
+  &__checkbox_root_selected {
+    width: 20px;
+    height: 20px;
+    padding-top: 3px;
+    @include bg-primary-500;
+    @include rounded-md;
+    @include border-primary-500;
+    @include border-solid;
+    @include border-2;
+    @include flex;
+    @include items-center;
+    @include justify-center;
+    @include select-none;
+
+    &:hover {
+      @include cursor-pointer;
+      @include border-gray-400;
+    }
+  }
+
+  &__checkbox_indicator {
+    @include w-5;
+    @include h-5;
+    @include pb-0_5;
+    @include text-white;
+    @include text-xs;
+  }
+
+  &__checkbox_indicator_icon {
+    @include text-white;
+    @include w-5;
+    @include h-5;
+  }
+
+  &__checkbox_label {
+    @include text-base;
+    @include text-gray-500;
+    @include select-none;
+  }
+
+  &__modal_plan_benefit_container {
+    @include flex;
+    @include flex-row;
+    @include gap-x-2;
+    @include items-center;
+    @include text-gray-500;
+    @include my-2;
+  }
+
+  &__modal_plan_benefit_icon {
+    @include w-5;
+    @include h-5;
+  }
+
+  &__modal_plan_benefit_name {
+    @include text-sm;
+  }
+}

@@ -1,0 +1,95 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+
+.cancel {
+    &__header {
+        padding: 16px;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    &__close {
+        color: $gray-neutral;
+        cursor: pointer;
+    }
+
+    &__content {
+        padding: 16px;
+    }
+
+    &__title {
+        color: $gray-dark;
+        font-size: 22px;
+        font-weight: 700;
+    }
+
+    &__text {
+        display: block;
+        margin-top: 20px;
+        color: $gray-dark;
+        font-size: 15px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+
+    &__footer {
+        position: fixed;
+        bottom: 20px;
+        padding: 0 16px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    &__button {
+        @include primary-button;
+        width: 100%;
+        padding: 12px 0;
+        font-size: 15px;
+    }
+}
+
+.detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 20px;
+    border-radius: 8px;
+    background: $gray-neutral-2;
+    padding: 16px;
+
+    &__videoCall {
+        color: var(--neutral-n800, #46484D);
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 150%; 
+        letter-spacing: 0.1px;
+    }
+
+    &__item {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        color: $gray-dark;
+        font-size: 13px;
+        line-height: 140%;
+        letter-spacing: 0.5px;
+
+        & > svg {
+            color: $gray-neutral;
+            width: 18px;
+            height: 18px;
+        }
+
+        & > img {
+            width: 18px;
+            height: 18px;
+        }
+    }
+
+    &__items {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 8px;
+    }
+}

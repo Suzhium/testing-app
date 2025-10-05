@@ -1,0 +1,38 @@
+{
+  "name": "zora-frontend-monorepo",
+  "version": "0.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail --success first \"pnpm run csr:dev\" \"pnpm run ssr:dev\"",
+    "csr:dev": "cd app/csr && pnpm run dev",
+    "ssr:dev": "cd app/ssr && pnpm run dev",
+    "format": "pnpm run format:csr && pnpm run format:ssr",
+    "format:csr": "biome check --unsafe --write ./app/csr/src",
+    "format:ssr": "biome check --unsafe --write ./app/ssr/src",
+    "prepare": "husky install",
+    "generate-build-version": "node app/csr/scripts/generate-meta.cjs",
+    "preinstall": "node -e \"if (!process.env.npm_execpath || !process.env.npm_execpath.includes('pnpm')) { console.error('Error: This project requires pnpm. Please use pnpm instead of npm, yarn, or bun.'); process.exit(1); }\""
+  },
+  "engines": {
+    "pnpm": ">=7.0.0",
+    "npm": "please-use-pnpm",
+    "yarn": "please-use-pnpm",
+    "bun": "please-use-pnpm"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@biomejs/biome": "1.9.2",
+    "husky": "^8.0.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@biomejs/biome"
+    ]
+  },
+  "dependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

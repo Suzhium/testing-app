@@ -1,0 +1,120 @@
+@import "@styles/index";
+
+.container {
+  @include mx-auto;
+  @include max-w-xl;
+  @include p-5;
+  @include flex;
+  @include flex-col;
+  @include justify-center;
+  
+  min-height: 50vh;
+}
+
+.header {
+  @include flex-col;
+  @include flex;
+  animation: frantic-move 0.2s infinite;
+
+  &__text {
+    @include mb-1; 
+    @include text-4xl;
+    @include inline-flex;
+    @include items-center;
+    @include gap-x-4;
+    @include text-primary-500;
+  }
+
+  &__icon {
+    @include w-12;
+    @include h-12;
+    @include text-primary-500;
+    @include transition-all;
+  }
+
+  @keyframes frantic-move {
+    0% {
+      transform: translate(0, 0);
+    }
+    25% {
+      transform: translate(2px, -2px);
+    }
+    50% {
+      transform: translate(-2px, 2px);
+    }
+    75% {
+      transform: translate(2px, 2px);
+    }
+    100% {
+      transform: translate(-2px, -2px);
+    }
+  }
+
+  &__subtext {
+    @include text-xl;
+    @include text-gray-700;
+  }
+}
+
+.attach_editor {
+  @include mt-4;
+  @include cursor-text;
+  @include overflow-auto;
+  @include rounded-md;@include border-2;@include border-dashed;@include border-red-300;
+  @include bg-red-50;
+  @include p-4;
+  @include text-left;
+  @include text-sm;
+  @include text-red-600;
+  @include mt-8;
+  max-height: 40vh;
+}
+
+.message {
+  @include my-4;
+  @include text-gray-700;
+}
+
+.action_container {
+  @include text-left;
+  @include inline-flex;
+  @include gap-x-4;
+}
+
+.button {
+  @include px-10;
+  @include border-primary-500;
+}
+
+.footer {
+  @include text-gray-700;
+  @include mt-2;
+}
+
+.email_container {
+  @include inline-flex;
+  @include mt-4;
+  @include items-center;
+  @include gap-x-2;
+}
+
+.email {
+  @include items-center;
+  @include text-primary-500;
+  @include cursor-pointer;
+  @include border-0;
+  @include border-b;
+  @include border-primary-500;
+  @include border-dashed;
+  &:hover {
+    @include text-primary-700;
+    @include border-primary-700;
+  }
+
+  &__icon {
+    @include w-4;
+    @include h-4;
+    @include text-primary-500;
+    @include cursor-pointer;
+  }
+}

@@ -1,0 +1,84 @@
+@import "@styles/utils/colors";
+
+.focus {
+    &__title {
+        color: $gray-dark;
+        font-size: 22px;
+        font-weight: 700;
+    }
+}
+
+.form {
+    &__group {
+        margin-top: 20px;
+        margin-bottom: 8px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__label {
+        color: $gray-dark;
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 150%;
+        letter-spacing: 0.1px;
+    }
+
+    &__select {
+        border-color: $gray-neutral-3 !important;
+        height: 52px;
+        cursor: pointer !important;
+        margin-top: 12px;
+    }
+
+    &__description {
+        display: block;
+        margin-top: 4px;
+        color: $gray-neutral;
+        font-size: 13px;
+        line-height: 140%;
+        letter-spacing: 0.5px;
+    }
+
+    &__textarea {
+        margin-top: 16px;
+        border-radius: 4px;
+        border: 1px solid $gray-lightest;
+        background: $white;
+        padding: 12px;
+        font-size: 15px;
+    }
+}
+
+.suggestions {
+    margin-top: 20px;
+
+    &__title {
+        color: $gray-neutral;
+        font-size: 13px;
+        font-weight: 500;
+        line-height: 140%;
+        letter-spacing: 0.5px;
+        display: block;
+    }
+
+    &__items {
+        margin-top: 12px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    &__suggestion {
+        color: $gray-neutral;
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 136%;
+        letter-spacing: 0.3px;
+        border-radius: 8px;
+        border: 1px solid $gray-lightest;
+        background: $white;
+        padding: 6px 12px;
+        cursor: pointer;
+    }
+}

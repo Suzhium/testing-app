@@ -1,0 +1,106 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+
+.deleteAccountModal {
+    padding: 32px;
+    &__header {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        & > span {
+            color: $gray-dark;
+            text-align: center;
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 130%; 
+            letter-spacing: 0.5px;
+        }
+
+        & > svg {
+            color: $gray-neutral;
+            position: absolute;
+            right: 0;
+            cursor: pointer;
+        }
+    }
+
+    &__content {
+        margin-top: 20px;
+    }
+
+    &__description {
+        color: $gray-dark;
+        margin-bottom: 28px;
+        display: block;
+        width: 356px;
+        font-size: 16px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+
+    &__input {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        border-radius: 4px;
+        margin-top: 20px;
+          
+          &:focus-within label {
+            transform: translate(0, 12px) scale(0.8);
+          }
+          
+          &__filled  {
+            & > label {
+              transform: translate(0, 12px) scale(0.8) !important;
+            }
+          }
+          
+          & label {
+            position: absolute;
+            top: -5px;
+            pointer-events: none;
+            transform: translate(0, 23px) scale(1);
+            transform-origin: top left;
+            transition: 200ms cubic-bezier(0, 0, 0.2, 1) 0ms;
+            color: $gray-neutral;
+            font-size: 16px;
+            line-height: 1;
+            left: 16px;
+          }
+          
+          & input {
+            border-radius: 4px;
+            border: none;
+            padding: 24px 16px 4px 16px;
+            font-size: 16px;
+            line-height: 1;
+            outline: none;
+            box-shadow: none;
+            transition: 200ms cubic-bezier(0, 0, 0.2, 1) 0ms;
+            border: 1px solid $gray-lightest;
+            color: $gray-dark;
+          }
+      }
+
+      &__button {
+        @include primary-button;
+        margin-top: 28px;
+        padding: 12px 0;
+        width: 100%;
+        font-size: 16px;
+        background: $danger-dark;
+      }
+
+      &__eye {
+        cursor: pointer;
+        position: absolute;
+        right: 13px;
+        top: 13px;
+
+        & > svg {
+          color: $gray-neutral;
+        }
+      }
+}

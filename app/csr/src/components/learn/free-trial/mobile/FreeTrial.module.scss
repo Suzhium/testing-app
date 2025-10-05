@@ -1,0 +1,127 @@
+@import '@styles/utils/colors';
+@import '@styles/utils/mixins';
+
+.freeTrial {
+    position: fixed;
+    background: $white;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px 20px 0px 0px;
+
+    &__button {
+        @include primary-button;
+        margin-top: 32px;
+        padding: 12px 0;
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 150%;
+        letter-spacing: 1px;
+    }
+
+    &__close {
+        cursor: pointer;
+        color: $gray-neutral;
+        margin-left: auto;
+    }
+    &__header {
+        display: flex;
+    }
+
+    &__title {
+        color: $gray-dark;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 140%;
+    }
+
+    &__benefits {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    &__skip {
+        color: $zora-star;
+        background: none;
+        border: none;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 150%;
+        letter-spacing: 1px;
+        margin-top: 20px;
+        cursor: pointer;
+    }
+}
+
+.benefit {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    &__details {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    &__title {
+        color: $gray-dark;
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 136%; 
+        letter-spacing: 0.3px;
+    }
+
+    &__description {
+        color: $gray-dark;
+        font-size: 13px;
+        font-weight: 400;
+        line-height: 140%;
+        letter-spacing: 0.5px;
+    }
+}
+
+.allAccess {
+    border-radius: 8px;
+    border: 1px solid $gray-lightest;
+    padding: 16px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 32px;
+
+    &__title {
+        color: $gray-dark;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 140%;
+        letter-spacing: 0.75px;
+    }
+
+    &__price {
+        color: $gray-dark;
+        font-size: 13px;
+        font-weight: 600;
+        line-height: 125%; 
+        letter-spacing: 0.5px;
+    }
+
+    &__benefit {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        color: $gray-dark;
+        font-size: 13px;
+        line-height: 140%;
+        letter-spacing: 0.5px;
+
+        & > svg {
+            color: $gray-neutral;
+        }
+    }
+}

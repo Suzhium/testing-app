@@ -1,0 +1,9 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+pnpm format
+pnpm generate-build-version
+
+files=$(git diff --cached --name-only --diff-filter=d)
+git add $files
+git add app/csr/package.json app/csr/public/meta.json

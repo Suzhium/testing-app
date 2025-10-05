@@ -1,0 +1,80 @@
+@import "@styles/utils/mixins";
+@import "@styles/utils/colors";
+@import "@styles/index";
+
+.confirm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+
+  &__content {
+    width: 504px;
+    margin-top: 60px;
+  }
+
+  &__title {
+    color: $gray-dark;
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    & > svg {
+      color: $gray-neutral;
+      cursor: pointer;
+    }
+  }
+
+  &__back {
+    position: absolute;
+    left: 84px;
+  }
+
+  &__close {
+    position: absolute;
+    right: 84px;
+  }
+
+  &__button {
+    @include primary-button;
+    padding: 12px 0;
+    font-size: 16px;
+    width: 504px;
+    box-sizing: border-box;
+  }
+}
+
+.focus {
+  @include bg-gray-100;
+  @include p-4;
+  @include rounded-md;
+
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  &__biggerTitle {
+    color: $gray-dark;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.1px;
+  }
+
+  &__title {
+    color: $gray-dark;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.1px;
+  }
+
+  &__value {
+    color: $gray-dark;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0.5px;
+  }
+}

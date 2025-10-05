@@ -1,0 +1,48 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/utils/breakpoints";
+@import "@styles/index";
+
+.promo {
+  @include w-full;
+  &__title {
+    @include w-full;
+    color: $gray-dark;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  &__form {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+  }
+
+  &__input {
+    border-radius: 4px;
+    border: 1px solid $gray-neutral-3;
+    padding: 12px 16px;
+    font-size: 16px;
+    color: $gray-dark;
+    flex-grow: 1;
+  }
+
+  &__button {
+    @include secondary-button;
+    @include px-3;
+    @include py-1;
+    font-size: 16px;
+  }
+
+  &__message {
+    color: $success-dark;
+    display: block;
+    margin-top: 8px;
+  }
+
+  &__error {
+    color: red;
+    display: block;
+    margin-top: 8px;
+  }
+}

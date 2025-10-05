@@ -1,0 +1,40 @@
+@import "@styles/index";
+
+.container {
+  @include mx-auto;
+  @include max-w-xl;
+  @include p-5;
+
+  transform: translateY(40%);
+}
+
+.header {
+  @include text-center;
+  @include cursor-pointer;
+  font-size: 144px;
+  line-height: 0;
+}
+
+.subheader {
+  @include text-5xl;
+  @include text-gray-400;
+  @include text-center;
+}
+
+.text {
+  @include text-gray-500;
+  @include text-center;
+  @include text-lg;
+  line-height: 1.1;
+}
+
+.button_container {
+  @include mt-10;
+  @include text-center;
+}
+
+.button {
+  @include w-full;
+  @include max-w-md;
+  @include text-xl;
+}

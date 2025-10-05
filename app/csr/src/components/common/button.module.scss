@@ -1,0 +1,196 @@
+@import "@styles/index";
+
+.button {
+  &__variant {
+    &__filled {
+      @include border-0;
+      @include rounded-full;
+      @include bg-primary-500;
+      @include text-white;
+      @include cursor-pointer;
+      @include tracking-wider;
+      font-weight: 500;
+      transition: 0.3s;
+
+      &:hover {
+        opacity: 80%;
+      }
+
+      &:disabled {
+        @include rounded-full;
+        @include bg-primary-400;
+        @include cursor-not-allowed;
+
+        &:hover {
+          @include bg-primary-300;
+        }
+      }
+
+      &__b2b {
+        @include border-0;
+        @include rounded-full;
+        @include bg-secondary-800;
+        @include text-white;
+        @include cursor-pointer;
+        @include tracking-wider;
+        font-weight: 500;
+        transition: 0.3s;
+
+        &:hover {
+          @include bg-secondary-900;
+        }
+
+        &:active {
+          @include bg-secondary-950;
+        }
+
+        &:disabled {
+          @include rounded-full;
+          @include bg-secondary-600;
+          @include cursor-not-allowed;
+
+          &:hover {
+            @include bg-secondary-600;
+          }
+        }
+      }
+    }
+
+    &__ghost {
+      @include border-0;
+      @include bg-transparent;
+      @include text-gray-700;
+      @include cursor-pointer;
+      @include tracking-wider;
+      @include w-full;
+
+      &:hover {
+        @include bg-transparent;
+        @include text-gray-950;
+      }
+
+      &:disabled {
+        @include border;
+        @include border-solid;
+        @include border-gray-500;
+        @include rounded-full;
+        @include text-primary-500;
+        @include bg-white;
+        @include cursor-not-allowed;
+
+        &:hover {
+          @include bg-white;
+        }
+      }
+    }
+
+    &__outlined {
+      @include border;
+      @include border-solid;
+      @include border-primary-500;
+      @include rounded-full;
+      @include text-primary-500;
+      @include bg-white;
+      @include w-full;
+      @include tracking-wider;
+      @include cursor-pointer;
+      font-weight: 500;
+
+      &:hover {
+        @include bg-primary-50;
+        @include border-primary-500;
+        @include text-primary-500;
+      }
+
+      &:disabled {
+        @include border;
+        @include border-solid;
+        @include border-neutral-100;
+        @include rounded-full;
+        @include text-primary-500;
+        @include bg-white;
+        @include cursor-not-allowed;
+
+        &:hover {
+          @include bg-white;
+        }
+      }
+
+      &__b2b {
+        @include border;
+        @include border-solid;
+        @include border-secondary-800;
+        @include rounded-full;
+        @include text-secondary-800;
+        @include bg-white;
+        @include w-full;
+        @include tracking-wider;
+        @include cursor-pointer;
+        font-weight: 500;
+
+        &:hover {
+          @include text-secondary-800;
+          @include border-secondary-800;
+          background-color: #edf3ff;
+        }
+
+        &:active {
+          @include text-secondary-900;
+          @include border-secondary-900;
+          background-color: #d3e2ff;
+        }
+
+        &:disabled {
+          @include border;
+          @include border-solid;
+          @include border-secondary-600;
+          @include rounded-full;
+          @include text-secondary-600;
+          @include bg-white;
+          @include cursor-not-allowed;
+
+          &:hover {
+            @include border-secondary-600;
+            @include bg-white;
+            @include text-secondary-600;
+          }
+        }
+      }
+    }
+  }
+
+  &__size {
+    &__default {
+      @include w-inherit;
+      @include px-4;
+      @include py-2;
+    }
+
+    &__lg {
+      @include w-inherit;
+      @include text-base;
+      @include px-6;
+      @include py-2_5;
+    }
+
+    &__icon {
+      @include h-9;
+      @include w-9;
+    }
+  }
+}
+
+.spin {
+  @include w-5;
+  @include text-white;
+  @include animate-spin;
+  height: 13px;
+}
+
+.spin_circle {
+  @include opacity-25;
+}
+
+.spin_path {
+  @include opacity-75;
+}

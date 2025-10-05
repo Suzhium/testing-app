@@ -1,0 +1,118 @@
+@import '@styles/utils/mixins';
+@import '@styles/utils/colors';
+@import '@styles/index';
+
+.welcome {
+    padding: 20px 16px;
+
+    &__title {
+        color: $gray-dark;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 140%;
+    }
+
+    &__overlay {
+        position: fixed;
+        height: 100vh;
+        width: 100vw;
+        background: rgba(#46484d40, 0.25);
+        z-index: 2;
+        top: 0;
+        left: 0;
+      }
+
+    &__actions {
+        margin-top: 28px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 64px;
+    }
+
+    &__header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__buttons {
+        display: flex;
+        gap: 24px;
+        align-items: center;
+    }
+
+    &__signupButton {
+        border: none;
+        background: transparent;
+        color: $zora-star;
+        font-size: 13px;
+        font-weight: 600;
+        line-height: 150%; 
+        letter-spacing: 1px;
+        text-decoration: none;
+      }
+    
+      &__loginButton {
+        @include primary-button;
+        @include px-6;
+        @include py-2;
+        font-size: 13px;
+        font-weight: 600;
+        line-height: 150%; 
+        letter-spacing: 1px;
+        text-decoration: none;
+      }
+}
+
+.action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+
+    &__text {
+        color: $gray-dark;
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+    &__icon {
+        width: 64px;
+        height: 64px;
+    }
+}
+
+.careAdvocate {
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    background: $zora-star-background;
+    margin-top: 28px;
+    gap: 14px;
+
+    &__avatar {
+        width: 52px;
+        height: 52px;
+    }
+
+    &__text {
+        color: $gray-dark;
+        font-size: 15px;
+        line-height: 150%;
+    }
+
+    &__buttons {
+        display: flex;
+        gap: 16px;
+        color: $zora-star;
+        font-size: 13px;
+        font-weight: 600;
+        margin-top: 14px;
+        & > span {
+            cursor: pointer;
+        }
+
+    }
+}

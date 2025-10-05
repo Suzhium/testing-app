@@ -1,0 +1,56 @@
+@import "@styles/utils/colors";
+
+.accountSelection {
+  padding: 16px;
+  background: $gray-light;
+  height: 100%;
+  min-height: 90vh;
+
+  &__title {
+    color: $gray-dark;
+    font-size: 26px;
+    font-weight: 700;
+  }
+
+  &__sections {
+    margin-top: 24px;
+    background: $white;
+    padding: 10px 8px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+.section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  text-decoration: none;
+
+  &__title {
+    color: $gray-dark;
+    font-size: 15px;
+    line-height: 150%;
+    letter-spacing: 0.5px;
+  }
+
+  &__title_red {
+    color: #cc2929;
+    font-size: 15px;
+    line-height: 150%;
+    letter-spacing: 0.5px;
+  }
+
+  &__chevron {
+    margin-left: auto;
+    color: $gray-neutral;
+  }
+
+  &:not(:last-child) {
+    border-bottom: 1px solid $gray-neutral-4;
+    padding-bottom: 10px;
+  }
+}

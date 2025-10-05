@@ -1,0 +1,33 @@
+@import '@styles/utils/mixins';
+@import '@styles/utils/colors';
+@import '@styles/utils/breakpoints';
+@import '@styles/index';
+
+
+.form {
+    padding: 60px 76px;
+    @include mx-auto;
+    @include max-w-3xl;
+
+    @media (max-width: $tablet) {
+        padding: 20px;
+    }
+
+    &__header {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        margin-bottom: 40px;
+
+        & > a {
+            color: $gray-neutral;
+        }
+    }
+
+    &__title {
+        color: $gray-dark;
+        font-size: 22px;
+        font-weight: 700;
+        display: block;
+    }
+}

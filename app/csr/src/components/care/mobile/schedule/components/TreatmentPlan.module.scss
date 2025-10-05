@@ -1,0 +1,138 @@
+@import "@styles/utils/colors";
+
+.treatmentPlan {
+  &__title {
+    color: $gray-dark;
+    font-size: 22px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  &__description {
+    color: $gray-neutral;
+    font-size: 13px;
+    line-height: 140%;
+    letter-spacing: 0.5px;
+  }
+
+  &__error {
+    color: red;
+    font-size: 13px;
+    line-height: 140%;
+    letter-spacing: 0.5px;
+  }
+
+  &__other {
+    &__input {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      border-radius: 4px;
+      width: 100%;
+
+      & input {
+        border-radius: 4px;
+        border: none;
+        padding: 16px 10px;
+        font-size: 16px;
+        line-height: 1;
+        outline: none;
+        box-shadow: none;
+        transition: 200ms cubic-bezier(0, 0, 0.2, 1) 0ms;
+        border: 1px solid $gray-lightest;
+        color: $gray-dark;
+
+        &::-webkit-outer-spin-button {
+          -webkit-appearance: none;
+          margin: 0;
+        }
+
+        &::-webkit-inner-spin-button {
+          -webkit-appearance: none;
+          margin: 0;
+        }
+
+        &[type="number"] {
+          -moz-appearance: textfield;
+        }
+      }
+    }
+
+    &__error{
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      border-radius: 4px;
+      border: 1px solid red;
+      width: 100%;
+
+      & input {
+        border-radius: 4px;
+        border: none;
+        padding: 16px 10px;
+        font-size: 16px;
+        line-height: 1;
+        outline: none;
+        box-shadow: none;
+        transition: 200ms cubic-bezier(0, 0, 0.2, 1) 0ms;
+        border: 1px solid $gray-lightest;
+        color: $gray-dark;
+
+        &::-webkit-outer-spin-button {
+          -webkit-appearance: none;
+          margin: 0;
+        }
+
+        &::-webkit-inner-spin-button {
+          -webkit-appearance: none;
+          margin: 0;
+        }
+
+        &[type="number"] {
+          -moz-appearance: textfield;
+        }
+      }
+    }
+  }
+}
+
+.form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+
+  &__group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__select {
+    border-color: $gray-lightest !important;
+    height: 52px;
+    cursor: pointer !important;
+    margin-top: 12px;
+  }
+
+  &__input {
+    border-radius: 4px;
+    border: 1px solid $gray-lightest;
+    background: $white;
+    color: $gray-neutral;
+    font-size: 15px;
+    line-height: 150%;
+    letter-spacing: 0.5px;
+    padding: 0 16px;
+    height: 52px;
+  }
+
+  &__label {
+    color: $gray-dark;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 150%;
+    letter-spacing: 0.1px;
+  }
+}

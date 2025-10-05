@@ -1,0 +1,93 @@
+@import "@styles/utils/mixins";
+@import "@styles/utils/colors";
+@import "@styles/index";
+
+.shop {
+  padding: 16px;
+  min-height: calc(100vh - 32px);
+  background: $gray-neutral-2;
+  &__header {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+  }
+
+  &__navbar {
+    position: fixed;
+    width: 100%;
+    background: $gray-neutral-2;
+    box-sizing: border-box;
+    margin: -16px;
+    padding: 16px;
+    box-shadow: 0px 4px 8px 2px rgba(0, 20, 46, 0.05);
+  }
+
+  &__title {
+    color: $gray-dark;
+    margin-left: 12px;
+    font-size: 24px;
+    font-weight: 700;
+    flex: 1;
+    text-align: center;
+  }
+
+  &__back {
+    color: $gray-neutral;
+    width: 20px;
+    height: 20px;
+  }
+
+  &__cart {
+    position: relative;
+    margin-left: auto;
+    & > svg {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  &__bubble {
+    position: absolute;
+    background: $zora-star;
+    color: $white;
+    font-size: 9px;
+    padding: 3px 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    right: 3px;
+    top: 5px;
+  }
+
+  &__empty_container {
+    @include flex;
+    @include flex-col;
+    @include my-20;
+    @include mx-auto;
+    @include items-center;
+    @include max-w-sm;
+    @include mt-56;
+  }
+
+  &__empty_image {
+    width: 140px;
+    height: auto;
+    background-size: cover;
+  }
+
+  &__empty_title {
+    @include mt-5;
+    @include text-primary-500;
+    @include font-bold;
+    @include text-center;
+    font-size: 32px;
+  }
+
+  &__empty_subtitle {
+    @include mt-2;
+    @include text-center;
+    @include text-base;
+    @include text-gray-500;
+  }
+}

@@ -1,0 +1,117 @@
+@mixin min-w-0 {
+  min-width: 0px;
+}
+@mixin min-w-1 {
+  min-width: 0.25rem; /* 4px */
+}
+@mixin min-w-2 {
+  min-width: 0.5rem; /* 8px */
+}
+@mixin min-w-3 {
+  min-width: 0.75rem; /* 12px */
+}
+@mixin min-w-4 {
+  min-width: 1rem; /* 16px */
+}
+@mixin min-w-5 {
+  min-width: 1.25rem; /* 20px */
+}
+@mixin min-w-6 {
+  min-width: 1.5rem; /* 24px */
+}
+@mixin min-w-7 {
+  min-width: 1.75rem; /* 28px */
+}
+@mixin min-w-8 {
+  min-width: 2rem; /* 32px */
+}
+@mixin min-w-9 {
+  min-width: 2.25rem; /* 36px */
+}
+@mixin min-w-10 {
+  min-width: 2.5rem; /* 40px */
+}
+@mixin min-w-11 {
+  min-width: 2.75rem; /* 44px */
+}
+@mixin min-w-12 {
+  min-width: 3rem; /* 48px */
+}
+@mixin min-w-14 {
+  min-width: 3.5rem; /* 56px */
+}
+@mixin min-w-16 {
+  min-width: 4rem; /* 64px */
+}
+@mixin min-w-20 {
+  min-width: 5rem; /* 80px */
+}
+@mixin min-w-24 {
+  min-width: 6rem; /* 96px */
+}
+@mixin min-w-28 {
+  min-width: 7rem; /* 112px */
+}
+@mixin min-w-32 {
+  min-width: 8rem; /* 128px */
+}
+@mixin min-w-36 {
+  min-width: 9rem; /* 144px */
+}
+@mixin min-w-40 {
+  min-width: 10rem; /* 160px */
+}
+@mixin min-w-44 {
+  min-width: 11rem; /* 176px */
+}
+@mixin min-w-48 {
+  min-width: 12rem; /* 192px */
+}
+@mixin min-w-52 {
+  min-width: 13rem; /* 208px */
+}
+@mixin min-w-56 {
+  min-width: 14rem; /* 224px */
+}
+@mixin min-w-60 {
+  min-width: 15rem; /* 240px */
+}
+@mixin min-w-64 {
+  min-width: 16rem; /* 256px */
+}
+@mixin min-w-72 {
+  min-width: 18rem; /* 288px */
+}
+@mixin min-w-80 {
+  min-width: 20rem; /* 320px */
+}
+@mixin min-w-96 {
+  min-width: 24rem; /* 384px */
+}
+@mixin min-w-px {
+  min-width: 1px;
+}
+@mixin min-w-0_5 {
+  min-width: 0.125rem; /* 2px */
+}
+@mixin min-w-1_5 {
+  min-width: 0.375rem; /* 6px */
+}
+@mixin min-w-2_5 {
+  min-width: 0.625rem; /* 10px */
+}
+@mixin min-w-3_5 {
+  min-width: 0.875rem; /* 14px */
+}
+@mixin min-w-full {
+  min-width: 100%;
+}
+@mixin min-w-min {
+  min-width: min-content;
+}
+@mixin min-w-max {
+  min-width: max-content;
+}
+@mixin min-w-fit {
+  min-width: fit-content;
+}

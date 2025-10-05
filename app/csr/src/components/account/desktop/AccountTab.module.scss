@@ -1,0 +1,34 @@
+@import "@styles/utils/colors";
+
+.accountTab {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    &__header {
+        color: $gray-dark;
+        font-size: 24px;
+        font-weight: 700;
+        display: block;
+        margin-bottom: 12px;
+    }
+
+    &__tab {
+        color: var(--neutral-n800, #46484D);
+        font-size: 16px;
+        line-height: 150%; 
+        letter-spacing: 0.5px;
+    }
+
+    &__active {
+        color: $zora-star;
+        font-weight: 500;
+    }
+
+    &__tab {
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+}

@@ -1,0 +1,91 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/index";
+
+.shop {
+  padding: 80px 76px;
+
+  span {
+    display: block;
+  }
+
+  &__slide {
+    height: 420px;
+
+    & > div {
+      height: 420px;
+    }
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__buttons {
+    display: flex;
+    gap: 12px;
+    img {
+      cursor: pointer;
+      width: 44px;
+      height: 44px;
+    }
+  }
+
+  &__title {
+    color: $zora-star;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 150%;
+  }
+
+  &__description {
+    margin-top: 8px;
+    font-weight: 700;
+    font-size: 32px;
+    color: $gray-dark;
+  }
+
+  &__viewButton {
+    @include secondary-button;
+    margin-top: 36px;
+    padding: 12px 36px;
+    font-size: 16px;
+  }
+}
+
+.slide {
+  margin: 24px;
+  padding: 20px;
+  box-shadow: 0px 4px 12px 0px rgba(164, 168, 178, 0.12);
+  background: $white;
+  border-radius: 8px;
+  width: 258px !important;
+  @include cursor-pointer;
+  @include border;
+  @include border-solid;
+  @include border-gray-100;
+
+  &__title {
+    color: $gray-dark;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 150%;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
+  &__price {
+    color: $gray-dark;
+    font-size: 16px;
+    line-height: 150%;
+  }
+
+  &__image {
+    margin-top: 40px;
+    object-fit: cover;
+    object-position: center;
+    width: 100%;
+  }
+}

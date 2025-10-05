@@ -1,0 +1,25 @@
+@mixin break-normal {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+@mixin break-words {
+  overflow-wrap: break-word;
+}
+@mixin break-all {
+  word-break: break-all;
+}
+@mixin break-keep {
+  word-break: keep-all;
+}
+@mixin select-none {
+  user-select: none;
+}
+@mixin select-text {
+  user-select: text;
+}
+@mixin select-all {
+  user-select: all;
+}
+@mixin select-auto {
+  user-select: auto;
+}

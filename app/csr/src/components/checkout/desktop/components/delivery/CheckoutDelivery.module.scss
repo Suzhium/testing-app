@@ -1,0 +1,21 @@
+@import "@styles/index";
+
+.checkoutDelivery {
+  @include max-w-5xl;
+  @include mx-auto;
+  @include flex;
+  @include flex-row;
+  @include gap-x-10;
+  @include mt-20;
+  @include px-5;
+  justify-content: space-between;
+  background: transparent;
+}
+
+.left {
+  @include w-1_2;
+}
+
+.right {
+  @include w-1_2;
+}

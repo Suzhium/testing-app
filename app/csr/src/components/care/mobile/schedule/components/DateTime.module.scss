@@ -1,0 +1,115 @@
+@import "@styles/utils/colors";
+
+.dateTime {
+    &__header {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+    }
+
+    &__title {
+        color: $gray-dark;
+        font-size: 22px;
+        font-weight: 700;
+    }
+
+    &__description {
+        color: $gray-dark;
+        font-size: 15px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+
+    &__date {
+        margin-top: 20px;
+    }
+
+    &__month {
+        color: $gray-dark;
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 150%;
+        letter-spacing: 0.1px;
+    }
+
+    &__dates {
+        margin: 0 -16px;
+        padding: 0 16px;
+        display: flex;
+        overflow: auto;
+        gap: 12px;
+        -ms-overflow-style: none; 
+        scrollbar-width: none;
+    
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+
+    &__times {
+        margin-top: 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    &__time {
+        width: 100%;
+        color: $gray-dark;
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 136%;
+        letter-spacing: 0.3px;
+        padding: 12px 16px;
+        border-radius: 8px;
+        border: 1px solid $gray-lightest;
+        background: $white;
+        box-sizing: border-box;
+        cursor: pointer;
+        transition: 0.3s;
+
+        &Selected {
+            border: 1px solid $zora-star-disabled;
+            background: $zora-star-lightest;
+            transition: 0.3s; 
+        }
+    }
+}
+
+.date {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    border-radius: 8px;
+    border: 1px solid $gray-lightest;
+    background: $white;
+    padding: 12px 0;
+    width: 57px;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &__selected {
+        border: 1px solid $zora-star-disabled;
+        background: $zora-star-lightest;
+        transition: 0.3s;
+    }
+
+    &__day {
+        color: $gray-dark;
+        font-size: 15px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+
+    &__date {
+        color: $gray-dark;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 140%;
+        letter-spacing: 0.75px;
+    }
+}

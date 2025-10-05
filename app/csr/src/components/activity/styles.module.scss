@@ -1,0 +1,562 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/utils/breakpoints";
+@import "@styles/index";
+
+.desktop {
+  &__activity_card {
+    @include bg-white;
+    @include px-4;
+    @include py-4;
+    @include rounded-md;
+    cursor: pointer;
+  }
+
+  &__activity_card_header {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+    @include items-center;
+  }
+
+  &__activity_card_date {
+    @include text-base;
+    @include text-gray-500;
+    @include font-medium;
+  }
+
+  &__activity_card_header_action {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-2;
+  }
+
+  &__activity_card_status {
+    @include text-sm;
+    @include text-primary-500;
+    @include bg-primary-100;
+    @include px-2;
+    @include py-1;
+    @include rounded-md;
+  }
+
+  &__activity_card_test_title {
+    @include text-base;
+    @include text-gray-700;
+  }
+
+  &__activity_card_test_validity {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-2;
+    @include text-sm;
+    @include text-gray-500;
+    @include mt-2;
+  }
+
+  &__activity_card_see_detail_button {
+    all: unset;
+    @include cursor-pointer;
+  }
+
+  &__activity_card_arrow {
+    @include text-gray-400;
+    @include cursor-pointer;
+  }
+
+  &__activity_card_content_container {
+    @include flex;
+    @include flex-col;
+    @include gap-y-4;
+  }
+
+  &__activity_card_estimation_container {
+    @include mt-5;
+    @include flex;
+    @include flex-row;
+    @include gap-x-2;
+    @include items-center;
+    @include py-2;
+    @include px-4;
+    @include bg-gray-100;
+    @include rounded-md;
+  }
+
+  &__activity_card_estimation_icon {
+    @include w-7;
+    @include h-7;
+  }
+
+  &__activity_card_estimation_text {
+    @include text-sm;
+    @include text-gray-500;
+  }
+
+  &__activity_card_content {
+    @include mt-4;
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+  }
+
+  &__activity_card_content_image {
+    & img {
+      @include w-28;
+      @include h-28;
+      @include rounded-md;
+    }
+  }
+
+  &__activity_card_content_test_image {
+    & img {
+      @include w-24;
+      @include h-24;
+      @include rounded-md;
+      object-fit: cover;
+    }
+  }
+
+  &__activity_card_content_image_circle {
+    & img {
+      @include w-16;
+      @include h-16;
+      @include rounded-full;
+      @include bg-gray-100;
+      object-fit: cover;
+    }
+  }
+
+  &__activity_card_content_details {
+    @include flex;
+    @include flex-col;
+    @include grow;
+  }
+
+  &__activity_card_content_details_name {
+    @include text-base;
+    @include text-gray-700;
+  }
+
+  &__activity_card_content_details_info {
+    @include flex-row;
+    @include flex;
+    @include justify-between;
+  }
+
+  &__activity_card_content_details_info_row {
+    @include mt-2;
+    @include flex-row;
+    @include flex;
+    @include gap-x-2;
+    @include items-center;
+  }
+
+  &__activity_card_content_details_button {
+    @include py-1;
+    min-width: 170px;
+    max-height: 38px;
+  }
+
+  &__activity_card_content_details_variant_icon {
+    @include text-sm;
+    @include text-gray-400;
+    @include h-4;
+    @include w-4;
+  }
+
+  &__activity_card_content_details_variant {
+    @include text-sm;
+    @include text-gray-500;
+  }
+
+  &__activity_card_content_details_quantity {
+    @include text-sm;
+    @include text-gray-500;
+  }
+
+  &__activity_card_content_details_pricing {
+    @include pt-3;
+    @include flex;
+    @include flex-col;
+    @include items-end;
+  }
+
+  &__activity_card_content_details_original_price {
+    @include text-sm;
+    @include text-gray-400;
+    @include line-through;
+    @include font-normal;
+  }
+
+  &__activity_card_content_details_final_price {
+    @include text-base;
+    @include text-gray-700;
+    @include font-normal;
+  }
+
+  &__activity_card_view_more_container {
+    @include flex;
+    @include flex-row;
+    @include justify-center;
+    @include items-center;
+    @include gap-x-2;
+    @include py-2;
+  }
+
+  &__activity_card_view_more {
+    all: unset;
+    @include flex;
+    @include flex-row;
+    @include justify-center;
+    @include items-center;
+    @include gap-x-2;
+    @include py-2;
+    @include cursor-pointer;
+  }
+
+  &__activity_card_view_more_text {
+    @include text-xs;
+    @include font-medium;
+    @include text-gray-500;
+  }
+
+  &__activity_card_view_more_icon {
+    @include text-xs;
+    @include w-4;
+    @include h-4;
+    @include font-medium;
+    @include text-gray-400;
+  }
+
+  &__activity_card_divider {
+    @include border-0;
+    @include border-b;
+    @include border-solid;
+    @include border-gray-200;
+    @include my-1;
+  }
+
+  &__activity_card_footer {
+    @include flex;
+    @include flex-col;
+    @include pt-4;
+    @include gap-y-3;
+  }
+
+  &__activity_card_footer_totals {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+  }
+
+  &__activity_card_footer_total_item {
+    @include text-base;
+    @include text-gray-500;
+    @include font-normal;
+  }
+
+  &__activity_card_footer_total_price {
+    @include text-base;
+    @include text-gray-700;
+    @include font-medium;
+  }
+
+  &__activity_card_footer_action {
+    @include flex;
+    @include flex-row;
+    @include justify-end;
+  }
+
+  &__activity_card_footer_buy_again {
+    @include border-orange-500;
+  }
+}
+
+.mobile {
+  &__activity_card {
+    @include bg-white;
+    @include px-4;
+    @include py-4;
+    @include rounded-md;
+  }
+
+  &__activity_card_header {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+    @include items-center;
+  }
+
+  &__activity_card_date {
+    @include text-base;
+    @include text-gray-500;
+    @include font-medium;
+  }
+
+  &__activity_card_header_action {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-2;
+  }
+
+  &__activity_card_status {
+    @include text-sm;
+    @include text-primary-500;
+    @include bg-primary-100;
+    @include px-2;
+    @include py-1;
+    @include rounded-md;
+  }
+
+  &__activity_card_see_detail_button {
+    all: unset;
+    @include cursor-pointer;
+  }
+
+  &__activity_card_arrow {
+    @include text-gray-400;
+    @include cursor-pointer;
+  }
+
+  &__activity_card_content_container {
+    @include flex;
+    @include flex-col;
+    @include gap-y-4;
+  }
+
+  &__activity_card_content {
+    @include mt-4;
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+  }
+
+  &__activity_card_estimation_container {
+    @include mt-5;
+    @include flex;
+    @include flex-row;
+    @include gap-x-2;
+    @include items-center;
+    @include py-2;
+    @include px-4;
+    @include bg-gray-100;
+    @include rounded-md;
+  }
+
+  &__activity_card_estimation_icon {
+    @include w-7;
+    @include h-7;
+  }
+
+  &__activity_card_estimation_text {
+    @include text-sm;
+    @include text-gray-500;
+  }
+
+  &__activity_card_content_image {
+    & img {
+      @include w-28;
+      @include h-28;
+      @include rounded-md;
+    }
+  }
+
+    &__activity_card_test_title {
+    @include text-base;
+    @include text-gray-700;
+  }
+
+  &__activity_card_test_validity {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-2;
+    @include text-sm;
+    @include text-gray-500;
+    @include mt-2;
+  }
+
+   &__activity_card_content_test_image {
+    & img {
+      @include w-24;
+      @include h-24;
+      @include rounded-md;
+      object-fit: cover;
+    }
+  }
+
+  &__activity_card_content_image_circle {
+    & img {
+      @include w-16;
+      @include h-16;
+      @include rounded-full;
+      @include bg-gray-100;
+      object-fit: cover;
+    }
+  }
+
+  &__activity_card_content_details {
+    @include flex;
+    @include flex-col;
+    @include grow;
+  }
+
+  &__activity_card_content_details_name {
+    @include text-base;
+    @include text-gray-700;
+  }
+
+  &__activity_card_content_details_info {
+    @include flex-row;
+    @include flex;
+    @include justify-between;
+  }
+
+  &__activity_card_content_details_info_row {
+    @include mt-1;
+    @include flex-row;
+    @include flex;
+    @include gap-x-2;
+    @include items-center;
+  }
+
+  &__activity_card_content_details_button {
+    @include py-1;
+    width: 200px;
+    height: 38px;
+  }
+
+  &__activity_card_content_details_variant_icon {
+    @include text-sm;
+    @include text-gray-400;
+    @include h-4;
+    @include w-4;
+  }
+
+  &__activity_card_content_details_variant {
+    @include text-sm;
+    @include text-gray-400;
+  }
+
+  &__activity_card_content_details_quantity {
+    @include text-sm;
+    @include text-gray-400;
+  }
+
+  &__activity_card_content_details_pricing {
+    @include pt-3;
+    @include flex;
+    @include flex-col;
+    @include items-end;
+  }
+
+  &__activity_card_content_details_original_price {
+    @include text-sm;
+    @include text-gray-400;
+    @include line-through;
+    @include font-normal;
+  }
+
+  &__activity_card_content_details_final_price {
+    @include text-base;
+    @include text-gray-700;
+    @include font-normal;
+  }
+
+  &__activity_card_view_more_container {
+    @include flex;
+    @include flex-row;
+    @include justify-center;
+    @include items-center;
+    @include gap-x-2;
+    @include py-2;
+  }
+
+  &__activity_card_view_more {
+    all: unset;
+    @include flex;
+    @include flex-row;
+    @include justify-center;
+    @include items-center;
+    @include gap-x-2;
+    @include py-2;
+    @include cursor-pointer;
+  }
+
+  &__activity_card_view_more_text {
+    @include text-xs;
+    @include font-medium;
+    @include text-gray-500;
+  }
+
+  &__activity_card_view_more_icon {
+    @include text-xs;
+    @include w-4;
+    @include h-4;
+    @include font-medium;
+    @include text-gray-400;
+  }
+
+  &__activity_card_divider {
+    @include border-0;
+    @include border-b;
+    @include border-solid;
+    @include border-gray-200;
+    @include my-1;
+  }
+
+  &__activity_card_footer {
+    @include flex;
+    @include flex-col;
+    @include pt-4;
+    @include gap-y-3;
+  }
+
+  &__activity_card_footer_totals {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+  }
+
+  &__activity_card_footer_total_item {
+    @include text-base;
+    @include text-gray-500;
+    @include font-normal;
+  }
+
+  &__activity_card_footer_total_price {
+    @include text-base;
+    @include text-gray-700;
+    @include font-medium;
+  }
+
+  &__activity_card_footer_action {
+    @include flex;
+    @include flex-row;
+    @include justify-end;
+  }
+
+  &__activity_card_footer_buy_again {
+    @include border-orange-500;
+  }
+}
+
+.expandEnter {
+  max-height: 0;
+  overflow: hidden;
+}
+.expandEnterActive {
+  max-height: 500px; /* Adjust as needed */
+  transition: max-height 300ms ease-in;
+}
+.expandExit {
+  max-height: 500px;
+  overflow: hidden;
+}
+.expandExitActive {
+  max-height: 0;
+  transition: max-height 300ms ease-out;
+}

@@ -1,0 +1,576 @@
+@import "@styles/index";
+@import "@styles/utils/colors";
+
+.desktop {
+  &__container {
+    position: relative;
+    @include w-full;
+    @include max-w-2xl;
+    @include p-5;
+    padding-top: 40px;
+    @include mx-auto;
+    @include flex;
+    @include flex-col;
+    @include items-center;
+  }
+
+  &__close {
+    position: absolute;
+    left: 0;
+    cursor: pointer;
+    color: $gray-neutral;
+  }
+
+  &__loading_container {
+    @include w-full;
+    @include max-w-2xl;
+    @include p-5;
+    @include mx-auto;
+    @include flex;
+    @include flex-col;
+    @include items-center;
+    @include justify-center;
+    transform: translateY(30vh);
+  }
+
+  &__animation_container {
+    @include flex;
+    @include flex-row;
+    @include gap-x-2;
+    @include mb-5;
+  }
+
+  &__circle {
+    @include w-4;
+    @include h-4;
+    @include bg-primary-500;
+    @include rounded-full;
+  }
+
+  &__title {
+    @include text-3xl;
+    @include font-semibold;
+    @include text-gray-700;
+    @include text-center;
+  }
+
+  &__subtitle {
+    @include text-lg;
+    @include font-medium;
+    @include text-gray-700;
+  }
+
+  &__left_subtitle {
+    @include text-lg;
+    @include font-medium;
+    @include text-gray-700;
+    @include text-left;
+    @include w-full;
+  }
+
+  &__body {
+    @include text-base;
+    @include text-gray-700;
+    @include text-center;
+  }
+
+  &__email_form {
+    @include w-full;
+    @include max-w-xs;
+    @include flex;
+    @include flex-col;
+    @include items-center;
+  }
+
+  &__email_input_container {
+    @include my-6;
+    margin-bottom: 6px;
+    @include border;
+    @include border-solid;
+    @include py-2;
+    @include px-3;
+    @include max-w-sm;
+    @include w-full;
+    @include border-gray-600;
+    @include rounded-md;
+  }
+
+  &__email_error {
+    color: $red;
+    font-size: 12px;
+    letter-spacing: 0.4px;
+  }
+
+  &__email_input_caption {
+    @include text-xs;
+    @include pl-0_5;
+    @include text-gray-500;
+    @include font-medium;
+    @include mb-1;
+  }
+
+  &__email_input {
+    @include w-full;
+    @include border-0;
+    @include text-sm;
+    background: transparent;
+  }
+
+  &__button {
+    margin-top: 28px;
+    @include py-3;
+    @include max-w-sm;
+  }
+
+  &__button_container {
+    @include flex;
+    @include flex-col;
+    @include items-center;
+    @include w-full;
+    @include max-w-3xl;
+  }
+
+  &__button_outlined {
+    @include py-3;
+    // @include border-primary-500;
+    @include max-w-sm;
+
+    // &:hover {
+    //   @include bg-primary-50;
+    //   @include border-primary-400;
+    // }
+  }
+
+  &__grid {
+    display: flex;
+    flex-direction: column;
+    @include gap-4;
+    @include max-w-sm;
+
+    @include w-full;
+  }
+
+  &__otp_container {
+    @include flex;
+    @include flex-row;
+    @include gap-x-2;
+    @include max-w-sm;
+    @include mx-auto;
+    @include items-center;
+    @include justify-center;
+  }
+
+  &__otp_input {
+    @include min-w-10;
+    @include h-10;
+    @include rounded-md;
+    @include border;
+    @include border-solid;
+    @include border-gray-300;
+
+    &:focus {
+      @include border;
+      @include border-solid;
+      @include border-2;
+      @include border-gray-500;
+    }
+  }
+
+  &__card {
+    @include p-4;
+    @include rounded-md;
+    background-color: #edf3ff;
+  }
+
+  &__card_title {
+    @include text-sm;
+    @include text-gray-700;
+    @include font-semibold;
+  }
+
+  &__card_row {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include justify-around;
+    @include px-10;
+    @include pt-4;
+  }
+
+  &__card_before {
+    @include line-through;
+    @include text-gray-600;
+  }
+
+  &__icon {
+    @include w-5;
+    @include h-5;
+    @include text-gray-400;
+  }
+
+  &__card_after {
+    @include text-gray-600;
+  }
+
+  &__grey_card {
+    @include w-full;
+    // @include bg-gray-100;
+    @include p-7;
+    @include rounded-md;
+
+    background-color: $gray-lighter;
+  }
+
+  &__grey_card_title {
+    @include text-lg;
+    @include text-gray-700;
+    @include font-bold;
+  }
+
+  &__grey_card_row {
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+  }
+
+  &__grey_card_row_title {
+    @include flex-grow;
+    @include text-lg;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+
+  &__grey_card_col {
+    @include flex-grow;
+  }
+
+  &__grey_card_col_title {
+    @include text-sm;
+    @include font-semibold;
+    @include text-gray-500;
+  }
+
+  &__grey_card_col_value {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-3;
+    @include text-gray-700;
+    @include font-normal;
+    @include text-base;
+  }
+}
+
+.mobile {
+  &__back {
+    color: $gray-neutral;
+    cursor: pointer;
+    margin-bottom: 4px;
+    display: block;
+  }
+
+  &__container {
+    @include max-w-2xl;
+    @include p-5;
+    padding-top: 40px;
+    @include mx-auto;
+    width: calc(100% - 40px);
+    // padding-bottom: 126px;
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    & > a {
+      color: $gray-neutral;
+    }
+  }
+
+  &__loading_container {
+    @include max-w-2xl;
+    @include p-5;
+    @include mx-auto;
+    @include flex;
+    @include flex-col;
+    @include items-center;
+    @include justify-center;
+
+    width: calc(100% - 40px);
+    transform: translateY(30vh);
+  }
+
+  &__animation_container {
+    @include flex;
+    @include flex-row;
+    @include gap-x-2;
+    @include mb-5;
+  }
+
+  &__circle {
+    @include w-4;
+    @include h-4;
+    @include bg-primary-500;
+    @include rounded-full;
+  }
+
+  &__title {
+    @include text-2xl;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+
+  &__checking {
+    @include text-2xl;
+    @include font-semibold;
+    @include text-gray-700;
+    text-align: center;
+  }
+
+  &__notFound {
+    &__title {
+      font-size: 24px;
+      color: $gray-dark;
+      font-weight: 700;
+      text-align: center;
+      overflow-wrap: break-word;
+    }
+
+    &__body {
+      color: $gray-dark;
+      margin-top: 16px;
+      font-size: 15px;
+      font-weight: 400;
+      line-height: 150%;
+      letter-spacing: 0.5px;
+      text-align: center;
+    }
+
+    &__back {
+      color: $gray-neutral;
+      display: block;
+      margin-bottom: 20px;
+    }
+  }
+
+  &__subtitle {
+    @include text-lg;
+    @include font-medium;
+    @include text-gray-700;
+  }
+
+  &__left_subtitle {
+    @include text-lg;
+    @include font-medium;
+    @include text-gray-700;
+    @include text-left;
+    @include w-full;
+  }
+
+  &__body {
+    @include text-base;
+    @include text-gray-700;
+  }
+
+  &__email_form {
+    @include flex;
+    @include flex-col;
+    @include items-center;
+  }
+
+  &__email_input_container {
+    @include mt-6;
+    margin-bottom: 6px;
+    @include border;
+    @include border-solid;
+    @include py-2;
+    @include px-3;
+    @include border-gray-600;
+    @include rounded-md;
+
+    width: calc(100vw - 60px);
+  }
+
+  &__email_error {
+    color: $red;
+    font-size: 11px;
+    line-height: 135%;
+    letter-spacing: 0.4px;
+    align-self: flex-start;
+  }
+
+  &__email_input_caption {
+    @include text-xs;
+    @include pl-0_5;
+    @include text-gray-500;
+    @include font-medium;
+    @include mb-1;
+  }
+
+  &__email_input {
+    @include border-0;
+    @include text-lg;
+    @include w-full;
+    background: transparent;
+  }
+
+  &__button {
+    @include py-4;
+    width: calc(100vw - 40px);
+    font-weight: 600;
+    font-size: 15px;
+  }
+
+  &__button_container {
+    // @include fixed;
+    // @include bottom-0;
+    // @include left-0;
+    // @include p-5;
+  }
+
+  &__button_outlined {
+    @include py-4;
+    // @include border-primary-500;
+    width: calc(100vw - 40px);
+    font-weight: 600;
+    font-size: 15px;
+
+    // &:hover {
+    //   @include bg-primary-50;
+    //   @include border-primary-400;
+    // }
+  }
+
+  &__grid {
+    // @include pt-4;
+    // @include pb-14;
+    @include grid-cols-1;
+    @include grid;
+    @include gap-4;
+    @include w-full;
+  }
+
+  &__otp_container {
+    @include flex;
+    @include flex-row;
+    @include gap-x-2;
+    @include max-w-sm;
+    @include mx-auto;
+    @include items-center;
+    @include justify-center;
+  }
+
+  &__otp_input {
+    @include rounded-md;
+    @include border;
+    @include border-solid;
+    @include border-gray-300;
+    font-size: 18px;
+    width: 38px !important;
+    height: 38px;
+
+    &::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    &::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    &[type="number"] {
+      -moz-appearance: textfield;
+    }
+
+    &:focus {
+      @include border;
+      @include border-solid;
+      @include border-2;
+      @include border-gray-500;
+    }
+  }
+
+  &__card {
+    @include p-4;
+    @include rounded-md;
+    background-color: #edf3ff;
+  }
+
+  &__card_title {
+    @include text-sm;
+    @include text-gray-700;
+    @include font-semibold;
+  }
+
+  &__card_row {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include justify-around;
+    @include px-10;
+    @include pt-4;
+  }
+
+  &__card_before {
+    @include line-through;
+    @include text-gray-600;
+  }
+
+  &__icon {
+    @include w-5;
+    @include h-5;
+    @include text-gray-400;
+  }
+
+  &__card_after {
+    @include text-gray-600;
+  }
+
+  &__grey_card {
+    // @include bg-gray-100;
+    @include p-7;
+    @include rounded-md;
+    background-color: $gray-lighter;
+  }
+
+  &__grey_card_title {
+    @include text-lg;
+    @include text-gray-700;
+    @include font-bold;
+  }
+
+  &__grey_card_row {
+    @include flex;
+    @include flex-col;
+    @include gap-x-4;
+  }
+
+  &__grey_card_row_title {
+    @include flex-grow;
+    @include text-lg;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+
+  &__grey_card_col {
+    @include flex-grow;
+  }
+
+  &__grey_card_col_title {
+    @include text-sm;
+    @include font-semibold;
+    @include text-gray-500;
+  }
+
+  &__grey_card_col_value {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-3;
+    @include text-gray-700;
+    @include font-normal;
+    @include text-base;
+  }
+}

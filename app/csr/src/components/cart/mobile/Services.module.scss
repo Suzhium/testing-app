@@ -1,0 +1,12 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/index";
+
+.services {
+    &__title {
+        @include mt-5;
+        color: $gray-dark;
+        font-size: 16px;
+        font-weight: 600;
+    }
+}

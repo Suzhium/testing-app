@@ -1,0 +1,88 @@
+@import '@styles/utils/colors';
+@import '@styles/utils/mixins';
+
+.learn {
+    background: $zora-star-lightest;
+    padding: 80px 60px;
+
+    span {
+        display: block;
+    }
+
+    &__title {
+        font-weight: 600;
+        font-size: 16px;
+        color: $zora-star;
+    }
+
+    &__description {
+        color: $gray-dark;
+        font-size: 32px;
+        font-weight: 700;
+        margin-top: 12px;
+    }
+
+    &__header {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 40px;
+    }
+
+    &__buttons {
+        display: flex;
+        gap: 12px;
+        img {
+            cursor: pointer;
+            width: 44px;
+            height: 44px;
+        }
+    }
+}
+
+.slide {
+    border-radius: 12px;
+    background: $white;
+    box-shadow: 0px 4px 20px 0px rgba(102, 30, 10, 0.08);
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    width: 296px !important;
+    height: fit-content;
+    gap: 16px;
+    cursor: pointer;
+    box-sizing: border-box;
+    margin-right: 24px;
+
+    &__title {
+        display: inline-block;
+        color: $gray-dark;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 130%;
+        width: fit-content;
+        height: 42px;
+        display: flex !important;
+        align-items: center;
+    }
+
+    &__image {
+        height: 200px;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    &__header {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        color: $zora-star;
+        align-items: center;
+
+        svg {
+            width: 26px;
+            height: 26px;
+        }
+    }
+}

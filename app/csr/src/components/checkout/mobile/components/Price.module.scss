@@ -1,0 +1,66 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/index";
+
+.price {
+  border-top: 8px solid $gray-background;
+  padding: 32px 16px;
+
+  &__header {
+    color: $gray-dark;
+    font-size: 17px;
+    font-weight: 600;
+  }
+
+  &__calculation {
+    margin-top: 16px;
+    display: flex;
+    justify-content: space-between;
+    color: $gray-dark;
+    font-size: 15px;
+  }
+
+  &__total {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid $gray-lightest;
+    color: $gray-dark;
+    font-size: 15px;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__total_discount {
+    @include font-normal;
+    color: $zora-star;
+    font-size: 14px;
+  }
+
+  &__total_container {
+    @include flex;
+    @include flex-col;
+    @include items-end;
+  }
+}
+
+.calculation {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  &__section {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+  }
+
+  &__cost {
+    color: $gray-dark;
+  }
+
+  &__discount {
+    color: $zora-star;
+  }
+}

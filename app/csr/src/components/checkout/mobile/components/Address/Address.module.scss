@@ -1,0 +1,65 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+
+.address {
+    padding: 24px 16px;
+    display: flex;
+    gap: 8px;
+
+    &__add {
+        display: flex;
+        align-items: center;
+        background: $gray-neutral-2;
+        color: $zora-star;
+        cursor: pointer;
+        padding: 16px;
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 150%; 
+        letter-spacing: 1px;
+        width: 100%;
+        border-radius: 8px;
+    }
+
+    &__icon {
+        align-self: flex-start;
+    }
+
+    &__name {
+        color: $gray-dark;
+        font-size: 17px;
+        font-weight: 600;
+    }
+
+    &__postCode {
+        color: $gray-neutral;
+        font-size: 13px;
+    }
+
+    &__address {
+        color: $gray-dark;
+        font-size: 13px;
+    }
+
+    &__detail {
+        display: flex;
+        gap: 8px;
+    }
+
+    &__content {
+        width: 70vw;
+    }
+
+    &__chevron {
+        align-self: center;
+        color: $gray-neutral;
+        margin-left: auto;
+    }
+
+    &__section {
+        display: flex;
+        flex-direction: column;
+        margin-top: 6px;
+        gap: 4px;
+    }
+}

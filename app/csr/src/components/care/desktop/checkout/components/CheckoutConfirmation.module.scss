@@ -1,0 +1,270 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+
+.checkoutConfirmation {
+    margin-top: 60px;
+    margin-bottom: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    &__header {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        position: relative;
+        width: 1128px;
+    }
+
+    &__close {
+        position: absolute;
+        right: 0;
+        cursor: pointer;
+        color: $gray-neutral;
+    }
+
+    &__title {
+        color: $gray-dark;
+        text-align: center;
+        font-size: 28px;
+        font-weight: 700;
+    }
+
+    &__description {
+        color: $gray-dark;
+        text-align: center;
+        font-size: 16px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+
+    &__content {
+        display: flex;
+        margin-top: 28px;
+        gap: 24px;
+    }
+}
+
+.details {
+    padding: 28px;
+    border-radius: 8px;
+    background: $gray-lighter;
+    width: 648px;
+}
+
+.confirmation {
+    display: flex;
+    flex-direction: column;
+
+    &__title {
+        display: block;
+        margin-bottom: 12px;
+        color: $gray-dark;
+        font-size: 24px;
+        font-weight: 700;
+    }
+
+    &__detail {
+        color: $gray-neutral;
+        font-size: 14px;
+        line-height: 140%;
+        letter-spacing: 0.5px;
+        margin-bottom: 4px;
+    }
+}
+
+.appointment {
+    margin-top: 28px;
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+
+    &__title {
+        color: $gray-dark;
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 130%;
+        letter-spacing: 0.5px;
+    }
+}
+
+.appointmentContent {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    
+    &__group {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    &__title {
+        color: $gray-neutral;
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 0.1px;
+    }
+
+    &__description {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        color: $gray-dark;
+        font-size: 16px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+
+        & > svg {
+            width: 18px;
+            height: 18px;
+            color: $gray-neutral;
+        }
+    }
+
+    &__text {
+        color: $gray-dark;
+        font-size: 16px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+}
+
+.right {
+    width: 456px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.priceDetails {
+    padding: 28px;
+    border-radius: 8px;
+    background: $gray-lighter;
+
+    &__title {
+        color: $gray-dark;
+        font-size: 24px;
+        font-weight: 700;
+    }
+
+    &__calculation {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid $gray-lightest;
+    }
+
+    &__cost {
+        display: flex;
+        justify-content: space-between;
+        color: $gray-dark;
+        font-size: 16px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+
+    &__discount {
+        display: flex;
+        justify-content: space-between;
+        color: $zora-star;
+        font-size: 16px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+
+    &__final {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+    }
+
+    &__price {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__total {
+        color: $gray-dark;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 130%;
+        letter-spacing: 1px;
+        text-align: right;
+    }
+}
+
+.booking {
+    padding: 28px;
+    border-radius: 8px;
+    background: $gray-lighter;
+
+    &__title {
+        color: $gray-dark;
+        display: block;
+        margin-bottom: 20px;
+        font-size: 24px;
+        font-weight: 700;
+    }
+
+    &__group {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        &:last-child {
+            margin-top: 24px;
+        }
+    }
+
+    &__header {
+        color: $gray-neutral;
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 0.1px;
+    }
+
+    &__description {
+        color: $gray-dark;
+        font-size: 16px;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+}
+
+.guest {
+    margin: 0 -76px;
+    position: relative;
+    text-align: center;
+    padding-bottom: 40px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid $gray-lightest;
+    width: 100%;
+
+    &__title {
+        display: block;
+        margin-bottom: 20px;
+        color: $gray-dark;
+        font-size: 32px;
+        font-weight: 700;
+    }
+
+    &__button {
+        @include primary-button;
+        padding: 12px 0;
+        width: 360px;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 150%; 
+        letter-spacing: 1px;
+    }
+
+    &__close {
+        color: $gray-neutral;
+        position: absolute;
+        top: 0;
+        right: 84px;
+    }
+}

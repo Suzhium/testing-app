@@ -1,0 +1,96 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/index";
+
+.item {
+  @include flex;
+  @include flex-row;
+  @include gap-x-5;
+  margin-top: 20px;
+  padding-bottom: 20px;
+
+  &__item_bottom_border {
+    border-bottom: 1px solid $gray-lightest;
+  }
+
+  &__image {
+    background: $white;
+    flex-shrink: 1;
+    border-radius: 8px;
+    border: 1px solid $gray-neutral-4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+    width: 35%;
+    object-fit: cover;
+  }
+
+  &__detail {
+    flex-grow: 1;
+    width: 100%;
+  }
+
+  &__title {
+    color: $gray-dark;
+    font-size: 15px;
+    font-weight: 500;
+  }
+
+  &__actions {
+    margin-top: 22px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  &__quantity {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 8px;
+    border: 1px solid $gray-lightest;
+    padding: 6px 10px;
+    width: 100%;
+    max-width: 127px;
+
+    & > svg {
+      color: $gray-neutral;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    & > span {
+      color: $gray-dark;
+      font-size: 15px;
+      font-weight: 600;
+    }
+  }
+
+  &__delete {
+    border: 1px solid $gray-lightest;
+    border-radius: 50%;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    & > svg {
+      color: $gray-neutral;
+    }
+  }
+
+  &__discountedPrice {
+    display: block;
+    margin-top: 12px;
+    color: $gray-dark;
+    font-size: 15px;
+    font-weight: 500;
+  }
+
+  &__originalPrice {
+    color: $gray-neutral-3;
+    text-decoration: line-through;
+    font-size: 13px;
+  }
+}

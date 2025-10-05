@@ -1,0 +1,51 @@
+@mixin justify-normal {
+  justify-content: normal;
+}
+@mixin justify-start {
+  justify-content: flex-start;
+}
+@mixin justify-end {
+  justify-content: flex-end;
+}
+@mixin justify-center {
+  justify-content: center;
+}
+@mixin justify-between {
+  justify-content: space-between;
+}
+@mixin justify-around {
+  justify-content: space-around;
+}
+@mixin justify-evenly {
+  justify-content: space-evenly;
+}
+@mixin justify-stretch {
+  justify-content: stretch;
+}
+@mixin justify-items-start {
+  justify-items: start;
+}
+@mixin justify-items-end {
+  justify-items: end;
+}
+@mixin justify-items-center {
+  justify-items: center;
+}
+@mixin justify-items-stretch {
+  justify-items: stretch;
+}
+@mixin justify-self-auto {
+  justify-self: auto;
+}
+@mixin justify-self-start {
+  justify-self: start;
+}
+@mixin justify-self-end {
+  justify-self: end;
+}
+@mixin justify-self-center {
+  justify-self: center;
+}
+@mixin justify-self-stretch {
+  justify-self: stretch;
+}

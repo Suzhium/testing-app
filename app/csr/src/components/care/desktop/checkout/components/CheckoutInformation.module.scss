@@ -1,0 +1,131 @@
+@import "@styles/utils/colors";
+
+.checkoutInformation {
+    width: 524px;
+
+    &__header {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+
+        & > svg {
+            color: $gray-neutral;
+        }
+
+        & > span {
+            color: $gray-dark;
+            font-size: 22px;
+            font-weight: 700;
+            line-height: 130%;
+            letter-spacing: 0.5px;
+        }
+    }
+}
+
+.order {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    border-radius: 8px;
+    background: $gray-neutral-2;
+    padding: 16px;
+    margin-top: 20px;
+
+    &__detail {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    &__title {
+        color: $gray-dark;
+        display: block;
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 0.1px;
+        margin-bottom: 2px;
+    }
+
+    &__item {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        
+        & > span {
+            color: $gray-dark;
+            font-size: 14px;
+            line-height: 140%; 
+            letter-spacing: 0.5px;
+        }
+
+        & > svg {
+            width: 18px;
+            height: 18px;
+            color: $gray-neutral;
+        }
+    }
+
+    &__price {
+        margin-left: auto;
+        color: $gray-dark;
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 150%; 
+        letter-spacing: 0.1px;
+    }
+}
+
+.information {
+    margin-top: 32px;
+
+    &__title {
+        color: $gray-dark;
+        font-size: 22px;
+        font-weight: 700;
+        line-height: 130%;
+        letter-spacing: 0.5px;
+    }
+
+    &__focus {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+
+        &Area {
+            color: $gray-dark;
+            font-size: 16px;
+            font-weight: 600;
+            letter-spacing: 0.1px;
+        }
+
+        &Choice {
+            color: $gray-dark;
+            font-size: 16px;
+            line-height: 150%;
+            letter-spacing: 0.5px;
+        }
+    }
+}
+
+.query {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    &__title {
+        color: $gray-dark;
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 0.1px;
+    }
+
+    &__content {
+        color: $gray-dark;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 150%;
+        letter-spacing: 0.5px;
+    }
+}

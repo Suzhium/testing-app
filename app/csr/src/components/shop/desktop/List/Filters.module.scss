@@ -1,0 +1,47 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/utils/breakpoints";
+@import "@styles/index";
+
+.filters {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 30px;
+  min-width: 254px;
+  display: flex;
+  flex-direction: column;
+  height: 25vh;
+  flex-shrink: 0;
+
+  &__filter {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__header {
+    color: $gray-neutral;
+    font-size: 16px;
+    font-weight: 600;
+  }
+}
+
+.filter {
+  margin-top: 24px;
+  border-top: 1px solid $gray-lightest;
+  padding-top: 24px;
+
+  &__title {
+    color: $gray-dark;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  &__checkbox {
+    margin-top: 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    accent-color: $zora-star;
+    @include cursor-pointer;
+  }
+}

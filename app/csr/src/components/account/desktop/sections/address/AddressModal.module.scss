@@ -1,0 +1,213 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/index";
+
+.addressModal {
+  display: flex;
+  height: 100%;
+
+  &__guest {
+    flex-direction:row-reverse;
+  }
+
+  &__map {
+    width: 50%;
+  }
+
+  &__x {
+    cursor: pointer;
+  }
+}
+
+.form {
+  width: 50%;
+  padding: 32px;
+
+  &__error {
+    font-size: 12px;
+    color: $red;
+    margin-top: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    top: -15px;
+
+    svg {
+        width: 15px;
+        height: 15px;
+    }
+  }
+
+  &__title {
+    color: $gray-dark;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 130%; 
+    letter-spacing: 0.5px;
+    display: block;
+  }
+
+  &__guestHeader {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    justify-content: flex-start !important;
+  }
+
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    & > span {
+      color: $gray-dark;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 130%;
+      letter-spacing: 0.5px;
+    }
+
+    & > svg {
+      cursor: pointer;
+      color: $gray-neutral;
+    }
+  }
+
+  &__input {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border-radius: 4px;
+    width: 100%;
+
+    &:focus-within label {
+      transform: translate(0, 12px) scale(0.8);
+    }
+
+    &__filled {
+      & > label {
+        transform: translate(0, 12px) scale(0.8) !important;
+      }
+    }
+
+    & label {
+      position: absolute;
+      top: -1px;
+      pointer-events: none;
+      transform: translate(0, 23px) scale(1);
+      transform-origin: top left;
+      transition: 200ms cubic-bezier(0, 0, 0.2, 1) 0ms;
+      color: $gray-neutral;
+      font-size: 16px;
+      line-height: 1;
+      left: 16px;
+    }
+
+    & input {
+      border-radius: 4px;
+      border: none;
+      padding: 31px 16px 4px 16px;
+      font-size: 16px;
+      line-height: 1;
+      outline: none;
+      box-shadow: none;
+      transition: 200ms cubic-bezier(0, 0, 0.2, 1) 0ms;
+      border: 1px solid $gray-lightest;
+      color: $gray-dark;
+
+      &::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+      }
+
+      &::-webkit-inner-spin-button {
+          -webkit-appearance: none;
+          margin: 0;
+      }
+
+      &[type=number] {
+          -moz-appearance: textfield;
+      }
+    }
+  }
+
+  &__content {
+    margin-top: 28.5px;
+  }
+
+  &__inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+  }
+
+  &__section {
+    & > div {
+      display: flex;
+      gap: 12px;
+    }
+  }
+
+  &__description {
+    margin-top: 6px;
+    color: $gray-neutral;
+    font-size: 12px;
+    letter-spacing: 0.4px;
+  }
+
+  &__default {
+    margin-top: 20px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+
+    & > input {
+      accent-color: $zora-star;
+    }
+
+    & > label {
+      color: $gray-neutral;
+      font-size: 14px;
+      line-height: 140%;
+      letter-spacing: 0.5px;
+    }
+  }
+
+  &__button {
+    width: 100%;
+  }
+
+  &__select {
+    height: 56px;
+    cursor: pointer;
+  }
+
+  &__selectContainer {
+    border-radius: 4px !important;
+    border: 1px solid $gray-lightest !important;
+  }
+
+  &__selectPlaceholder {
+    margin-bottom: 4px;
+  }
+
+  &__countryCode {
+    flex-basis: 40%;
+  }
+
+  &__footer {
+    display: flex;
+    margin-top: 15px;
+    gap: 12px;
+  }
+
+  &__delete {
+    @include secondary-button;
+    font-size: 16px;
+    padding: 12px;
+    width: 100%;
+  }
+}

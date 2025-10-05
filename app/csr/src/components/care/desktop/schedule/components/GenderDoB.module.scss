@@ -1,0 +1,76 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/index";
+
+.genderDob {
+  width: 504px;
+
+  &__title {
+    color: $gray-dark;
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  &__description {
+    color: $gray-neutral;
+    margin-top: 12px;
+    display: block;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0.5px;
+  }
+}
+
+.form {
+  margin-top: 20px;
+  &__label {
+    color: $gray-dark;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.1px;
+    display: block;
+  }
+
+  &__group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+  }
+
+  &__dob {
+    margin-top: 28px;
+  }
+
+  &__dateInput {
+    border-radius: 4px;
+    padding: 12px 16px;
+    border: 1px solid $gray-lightest;
+    background: $white;
+    color: $gray-neutral;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0.5px;
+
+    &::-webkit-calendar-picker-indicator {
+      display: none;
+    }
+  }
+
+  .select {
+    &__control {
+      height: 52px;
+      cursor: pointer;
+      border-color: $gray-lightest;
+    }
+  }
+}
+
+.error {
+  @include text-sm;
+  @include text-red-500;
+  @include font-light;
+
+  margin-top: -20px;
+  margin-bottom: 10px;
+}

@@ -1,0 +1,54 @@
+@import "./whitespace.scss";
+@import "./min-width.scss";
+@import "./font.scss";
+@import "./breakpoint.scss";
+@import "./opacity.scss";
+@import "./text.scss";
+@import "./font-weight.scss";
+@import "./bg.scss";
+@import "./border.scss";
+@import "./align.scss";
+@import "./display.scss";
+@import "./width.scss";
+@import "./z-index.scss";
+@import "./max-height.scss";
+@import "./spacing.scss";
+@import "./cursor.scss";
+@import "./animate.scss";
+@import "./font-size.scss";
+@import "./overflow.scss";
+@import "./flex.scss";
+@import "./gap.scss";
+@import "./layout.scss";
+@import "./min-height.scss";
+@import "./height.scss";
+@import "./shadow.scss";
+@import "./transition.scss";
+@import "./position.scss";
+@import "./justify.scss";
+@import "./dev.scss";
+@import "./grid.scss";
+@import "./divider.scss";
+@import "./brand.scss";
+@import "./max-width.scss";
+@import "./break.scss";
+
+* {
+  font-family: "Inter", sans-serif;
+  letter-spacing: 0.01em;
+}
+
+body {
+  @include md {
+    height: unset;
+  }
+}
+
+p {
+  margin: 0;
+  padding: 0;
+}
+
+*:focus {
+  outline: none;
+}

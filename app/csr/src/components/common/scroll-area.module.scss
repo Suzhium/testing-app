@@ -1,0 +1,57 @@
+@import "@styles/index";
+
+.scroll_area_primitive_root {
+  @include relative;
+  @include overflow-hidden;
+}
+
+.scroll_area_primitive_viewport {
+  @include h-full;
+  @include w-full;
+
+  border-radius: inherit;
+}
+
+.scroll_bar {
+  display: flex;
+  touch-action: none;
+  user-select: none;
+  transition: color 0.2s ease-in-out;
+}
+
+.scroll_bar_vertical {
+  @include rounded-full;
+
+  width: 4px;
+  border-left: 1px solid transparent;
+  padding: 1px;
+}
+
+.scroll_bar_horizontal {
+  @include rounded-full;
+
+  height: 4px;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid transparent;
+  padding: 1px;
+}
+
+.scroll_bar_thumb {
+  position: relative;
+  flex: 1;
+  border-radius: 9999px;
+  @include bg-gray-300;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    min-width: 44px;
+    min-height: 44px;
+  }
+}

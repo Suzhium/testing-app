@@ -1,0 +1,715 @@
+@import "@styles/index";
+@import '@styles/utils/colors';
+
+.new_membership_desktop {
+  &__content {
+    margin-top: 40px;
+    @include pl-5;
+    @include bg-white;
+    @include max-w-5xl;
+    @include mx-auto;
+    @include lg {
+      @include pl-16;
+    }
+    @include pb-16;
+  }
+
+  &__plan {
+    &__header {
+      @include font-semibold;
+      @include text-2xl;
+      @include text-gray-800;
+      @include tracking-wide;
+    }
+
+    &__description {
+      color: $gray-dark;
+      margin-top: 12px;
+      margin-bottom: 24px;
+      display: block;
+      font-size: 16px;
+      line-height: 150%; 
+      letter-spacing: 0.5px;
+    }
+
+    &__existing {
+      &__card {
+        @include p-3;
+        @include border;
+        @include border-solid;
+        @include border-gray-300;
+        @include rounded-md;
+
+        & {
+          width: calc(100% - 48px);
+        }
+        @include lg {
+          @include w-fit;
+          min-width: 350px;
+        }
+      }
+
+      &__name {
+        @include text-gray-800;
+        @include mb-2;
+        @include text-base;
+        @include font-medium;
+        @include tracking-wide;
+      }
+
+      &__benefit {
+        @include flex;
+        @include flex-row;
+        @include gap-x-2;
+        @include items-center;
+        @include mb-1_5;
+
+        &__icon {
+          @include w-5;
+          @include h-5;
+          @include text-gray-400;
+        }
+
+        &__item {
+          @include text-gray-600;
+          @include text-sm;
+          @include tracking-wider;
+          @include font-light;
+        }
+      }
+    }
+
+    &__container {
+      @include flex;
+      @include flex-row;
+      @include justify-between;
+      @include gap-x-4;
+      @include overflow-x-auto;
+      @include pt-2;
+      scroll-behavior: smooth;
+      scrollbar-width: none; /* Firefox */
+      -ms-overflow-style: none; /* Internet Explorer 10+ */
+      &::-webkit-scrollbar {
+        width: 0;
+        height: 0;
+      }
+    }
+
+    &__mobile_container {
+      @include flex;
+      @include flex-col;
+      @include gap-y-2;
+      @include pr-4;
+
+      &__row {
+        @include flex;
+        @include flex-row;
+        @include justify-between;
+        @include border-0;
+        @include border-b;
+        @include border-solid;
+        @include border-gray-300;
+        @include py-2;
+
+        &__name {
+          @include text-sm;
+          @include border-gray-300;
+          @include font-medium;
+          @include text-gray-400;
+          @include tracking-wider;
+        }
+
+        &__value {
+          @include font-medium;
+          @include text-gray-900;
+          @include text-base;
+        }
+      }
+
+      &__action {
+        &__container {
+          @include z-10;
+          @include fixed;
+          @include bottom-0;
+          @include left-0;
+          @include bg-white;
+          @include w-full;
+          @include h-12;
+          @include px-5;
+          @include py-5;
+        }
+
+        &__button {
+          width: calc(100% - 42px);
+        }
+
+        &__button__disabled {
+          width: calc(100% - 42px);
+        }
+      }
+    }
+  }
+}
+
+.new_membership_mobile {
+  &__referButton {
+    width: calc(100% - 42px);
+    box-sizing: border-box;
+    border: 1px solid $slate-blue-darker;
+    color: $slate-blue-darker;
+    border-radius: 32px;
+    background: $white;
+    cursor: pointer;
+    @include text-base;
+    @include font-medium;
+    @include py-3;
+    @include px-4;
+  }
+
+  &__content {
+    padding-top: 40px;
+    @include bg-white;
+    @include max-w-5xl;
+    @include mx-auto;
+    @include lg {
+      @include pl-16;
+    }
+    @include pb-16;
+  }
+
+  &__heading {
+    @include pl-5;
+    gap: 8px;
+    align-items: center;
+    display: flex;
+
+    & > a {
+      cursor: pointer;
+      color: $gray-neutral;
+    }
+
+    & > span {
+      @include font-semibold;
+      @include text-2xl;
+      @include text-gray-800;
+      @include tracking-wide;
+    }
+  }
+
+  &__plan {
+    &__header {
+      @include pl-5;
+      @include font-semibold;
+      @include text-2xl;
+      @include text-gray-800;
+      @include tracking-wide;
+    }
+
+    &__existing {
+      @include pl-5;
+      
+      &__card {
+        @include p-3;
+        @include border;
+        @include border-solid;
+        @include border-gray-300;
+        @include rounded-md;
+
+        & {
+          width: calc(100% - 48px);
+        }
+        @include lg {
+          @include w-fit;
+          min-width: 350px;
+        }
+      }
+
+      &__name {
+        @include text-gray-800;
+        @include mb-2;
+        @include text-base;
+        @include font-medium;
+        @include tracking-wide;
+      }
+
+      &__benefit {
+        @include flex;
+        @include flex-row;
+        @include gap-x-2;
+        @include items-center;
+        @include mb-1_5;
+
+        &__icon {
+          @include w-5;
+          @include h-5;
+          @include text-gray-400;
+        }
+
+        &__item {
+          @include text-gray-600;
+          @include text-sm;
+          @include tracking-wider;
+          @include font-light;
+        }
+      }
+    }
+
+    &__container {
+      @include flex;
+      @include flex-row;
+      @include justify-between;
+      @include gap-x-4;
+      @include overflow-x-auto;
+      @include pt-2;
+      scroll-behavior: smooth;
+      scrollbar-width: none; /* Firefox */
+      -ms-overflow-style: none; /* Internet Explorer 10+ */
+      &::-webkit-scrollbar {
+        width: 0;
+        height: 0;
+      }
+    }
+
+    &__mobile_container {
+      @include flex;
+      @include flex-col;
+      @include gap-y-2;
+      @include pr-4;
+      @include pl-5;
+
+      &__row {
+        @include flex;
+        @include flex-row;
+        @include justify-between;
+        @include border-0;
+        @include border-b;
+        @include border-solid;
+        @include border-gray-300;
+        @include py-2;
+
+        &__name {
+          @include text-sm;
+          @include border-gray-300;
+          @include font-medium;
+          @include text-gray-400;
+          @include tracking-wider;
+        }
+
+        &__value {
+          @include font-medium;
+          @include text-gray-900;
+          @include text-base;
+        }
+      }
+
+      &__action {
+        &__container {
+          @include z-10;
+          @include fixed;
+          @include bottom-0;
+          @include left-0;
+          @include bg-white;
+          @include w-full;
+          @include px-5;
+          @include py-5;
+          display: flex;
+          flex-direction: column;
+          gap: 16px;
+        }
+
+        &__freeTrial {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          background: $zora-peach-light;
+          border-radius: 12px;
+          padding: 4px 8px;
+          margin-top: 14px;
+          width: calc(100% - 56px);
+      
+          & > span {
+            color: $gray-dark;
+            font-size: 14px;
+            line-height: 140%;
+            letter-spacing: 0.5px;
+          }
+        }
+
+        &__button {
+          @include rounded-full;
+          @include border-0;
+          @include py-3;
+          @include px-4;
+          @include text-white;
+          @include text-base;
+          @include font-medium;
+          @include tracking-wide;
+          @include bg-primary-500;
+          width: calc(100% - 42px);
+
+          &__corporate {
+            background: $slate-blue;
+          }
+        }
+
+        &__button__disabled {
+          @include rounded-full;
+          @include border-0;
+          @include py-3;
+          @include px-4;
+          @include text-primary-500;
+          @include border;
+          @include border-solid;
+          @include border-gray-300;
+          @include text-base;
+          @include font-medium;
+          @include tracking-wide;
+          @include bg-white;
+          width: calc(100% - 42px);
+        }
+      }
+    }
+  }
+}
+
+.membership_card_desktop {
+  @include p-4;
+  @include border;
+  @include border-solid;
+  @include border-gray-300;
+  @include rounded-md;
+
+  @include w-full;
+  @include min-w-36;
+  @include min-h-24;
+  @include lg {
+    @include min-w-56;
+  }
+
+  & {
+    max-width: calc(100% - 35px);
+  }
+  @include lg {
+    max-width: 100%;
+  }
+
+  &__freeTrial {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: $zora-peach-light;
+    border-radius: 12px;
+    padding: 4px 8px;
+    margin-top: 14px;
+
+    & > span {
+      color: $gray-dark;
+      font-size: 14px;
+      line-height: 140%;
+      letter-spacing: 0.5px;
+    }
+  }
+
+  &__referEmployer {
+    @include px-4;
+    @include py-2;
+    border: 1px solid $slate-blue-darker;
+    background: $white;
+    color: $slate-blue-darker;
+    border-radius: 32px;
+    width: 100%;
+    margin-top: 14px;
+    cursor: pointer;
+    font-weight: 500;
+  }
+
+  &__recommended {
+    @include p-4;
+    @include border;
+    @include border-solid;
+    @include border-primary-500;
+    @include rounded-md;
+
+    @include w-full;
+    @include min-w-36;
+    @include min-h-24;
+    @include lg {
+      @include min-w-56;
+    }
+
+    & {
+      max-width: calc(100% - 35px);
+    }
+    @include lg {
+      max-width: 100%;
+    }
+  }
+
+  &__recommended_notch {
+    @include mx-auto;
+    @include w-fit;
+    @include px-2;
+    @include py-0_5;
+    @include tracking-wider;
+    @include text-center;
+    @include text-white;
+    @include text-xs;
+    @include bg-primary-500;
+    @include rounded-md;
+    @include z-10;
+    margin-top: -45px;
+    margin-bottom: 16px;
+  }
+
+  &__header {
+    @include p-3;
+    @include bg-gray-100;
+    @include min-h-20;
+    @include max-h-20;
+    @include rounded-md;
+
+    &__recommended {
+      @include px-3;
+      @include pb-3;
+      @include pt-5;
+      @include bg-primary-100;
+      @include rounded-md;
+
+      min-height: 72px;
+    }
+
+    &__name {
+      border-radius: 8px;
+      background: $zora-peach-background;
+      width: fit-content;
+      padding: 6px 8px;
+      color: $gray-dark;
+      font-weight: 600;
+      line-height: 140%;
+
+      &__corporate {
+        background: $sky-blue;
+      }
+    }
+
+    &__price {
+      color: $gray-dark;
+      margin: 20px 0;
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 130%; 
+      letter-spacing: 0.5px;
+
+      & > span {
+        color: $gray-dark;
+        font-size: 16px;
+        font-weight: 500;
+        letter-spacing: 0.1px;
+      }
+    }
+
+    &__description {
+      color: $gray-dark;
+      line-height: 140%; 
+      letter-spacing: 0.5px;
+      font-size: 14px;
+      height: 60px;
+    }
+
+    &__current {
+      @include text-gray-500;
+      @include mb-2;
+      @include text-xs;
+      @include font-normal;
+      @include tracking-wide;
+    }
+  }
+
+  &__benefit {
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+
+    &__name {
+      @include text-sm;
+      @include text-gray-600;
+    }
+
+    &__detail {
+      @include text-gray-700;
+      @include text-base;
+      @include font-semibold;
+      @include flex;
+      @include flex-row;
+      @include items-center;
+      @include gap-x-2;
+    }
+  }
+}
+
+.membership_card_mobile {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: 0.3s;
+  padding: 16px 12px;
+  min-width: 8rem;
+  text-align: start;
+  height: fit-content;
+  width: 180px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  @include border;
+  @include border-solid;
+  @include border-gray-300;
+  @include bg-white;
+  @include rounded-md;
+
+  &:hover:enabled {
+    @include cursor-pointer;
+  }
+
+  @include lg {
+    max-width: 100%;
+  }
+
+  &__recommended {
+    @include p-4;
+    @include border;
+    @include border-solid;
+    @include border-primary-500;
+    @include rounded-md;
+    @include w-full;
+    @include min-w-48;
+    @include min-h-24;
+    @include lg {
+      @include min-w-56;
+    }
+
+    & {
+      max-width: calc(100% - 35px);
+    }
+    @include lg {
+      max-width: 100%;
+    }
+  }
+
+  &__selected {
+    border: 1px solid $zora-star-disabled;
+    background: $zora-star-lightest;
+    transition: 0.3s;
+    padding: 16px 12px;
+    min-width: 8rem;
+    text-align: start;
+    @include border;
+    @include rounded-md;
+    @include min-h-24;
+    @include lg {
+      @include min-w-56;
+    }
+
+    & {
+      max-width: calc(100% - 35px);
+    }
+    @include lg {
+      max-width: 100%;
+    }
+  }
+
+  &__corporate {
+    border: 1px solid $sky-blue-darker;
+    background: $sky-blue-light;
+  }
+
+  &__recommended_notch {
+    @include mx-auto;
+    @include w-fit;
+    @include px-2;
+    @include py-0_5;
+    @include tracking-wider;
+    @include text-center;
+    @include text-white;
+    @include text-xs;
+    @include bg-primary-500;
+    @include rounded-md;
+    @include z-10;
+    margin-top: -45px;
+    margin-bottom: 16px;
+  }
+
+  &__header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    @include min-h-20;
+    @include max-h-20;
+    @include rounded-md;
+
+    &__recommended {
+      @include px-3;
+      @include pb-3;
+      @include pt-5;
+      @include bg-primary-100;
+      @include rounded-md;
+
+      min-height: 72px;
+    }
+
+    &__name {
+      border-radius: 6px;
+      background: $zora-peach-background;
+      padding: 6px;
+      color: $gray-dark;
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 125%; 
+      letter-spacing: 0.5px;
+      width: fit-content;
+
+      &__corporate {
+        background: $sky-blue;
+      }
+    }
+
+    &__price {
+      color: $gray-dark;
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 130%; 
+      letter-spacing: 0.5px;
+
+      & > span {
+        color: $gray-dark;
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 136%; 
+        letter-spacing: 0.3px;
+      }
+    }
+
+    &__current {
+      margin-top: auto;
+      @include text-gray-500;
+      @include text-xs;
+      @include font-normal;
+      @include tracking-wide;
+    }
+  }
+
+  &__benefit {
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+
+    &__name {
+      @include text-sm;
+      @include text-gray-600;
+    }
+
+    &__detail {
+      @include text-gray-700;
+      @include text-base;
+      @include font-semibold;
+    }
+  }
+}

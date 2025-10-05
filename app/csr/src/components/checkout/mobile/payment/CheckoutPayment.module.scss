@@ -1,0 +1,183 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/index";
+
+.checkoutPayment {
+  display: flex;
+  justify-content: center;
+  padding-top: 44px;
+
+  &__content {
+    @include w-full;
+    @include px-4;
+    padding-bottom: 150px;
+  }
+
+  &__title {
+    color: $gray-neutral;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  &__price {
+    display: block;
+    margin-top: 8px;
+    color: $gray-dark;
+    font-size: 28px;
+    font-weight: 700;
+    border-bottom: 1px solid $gray-lightest;
+    padding-bottom: 24px;
+  }
+
+  &__button_container {
+    @include fixed;
+    @include bottom-0;
+    @include left-0;
+    @include bg-white;
+    @include py-6;
+    @include px-4;
+    @include w-full;
+    box-shadow:
+      10px -4px 8px 0 rgba(0, 0, 0, 0.2),
+      0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  }
+
+  &__button {
+    @include primary-button;
+    width: calc(100% - 32px);
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  &__card_details {
+    @include pt-5;
+  }
+
+  &__card {
+    @include border;
+    @include border-solid;
+    @include border-gray-300;
+    @include p-3;
+    @include rounded-md;
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-4;
+    @include cursor-pointer;
+  }
+
+  &__card_brand {
+    width: 40px;
+    height: 22px;
+  }
+
+  &__card_digits {
+    @include text-gray-500;
+    @include font-light;
+    @include tracking-wider;
+    @include grow;
+  }
+
+  &__card_icon {
+    @include w-5;
+    @include h-5;
+    @include text-gray-400;
+  }
+
+  &__payment_action {
+    @include w-full;
+  }
+
+  &__payment_button {
+  }
+
+  &__pay_with_popover {
+    @include flex;
+    @include flex-col;
+    @include bg-gray-50;
+    @include mt-5;
+    @include rounded-lg;
+    @include border;
+    @include border-solid;
+    @include border-gray-300;
+    @include shadow-md;
+
+    width: calc(100vw - 32px);
+  }
+
+  &__pay_with_popover_cards {
+  }
+
+  &__pay_with_popover_credit_or_debit_card_trigger {
+    @include cursor-pointer;
+    @include p-3;
+    @include text-base;
+    @include font-light;
+    @include text-gray-600;
+    @include rounded-lg;
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+    @include items-center;
+    @include border;
+    @include border-solid;
+    @include border-gray-300;
+  }
+  &__pay_with_popover_credit_or_debit_card_trigger_icon {
+  }
+
+  &__pay_with_popover_credit_or_debit_card_trigger_label {
+    @include flex-grow;
+  }
+
+  &__pay_with_popover_card {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-4;
+    @include cursor-pointer;
+    @include p-3;
+    @include rounded-lg;
+
+    &:hover {
+      @include bg-gray-100;
+    }
+  }
+
+  &__pay_with_popover_card_selected {
+    @include bg-gray-100;
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-4;
+    @include cursor-pointer;
+    @include p-3;
+    @include rounded-lg;
+
+    &:hover {
+      @include bg-gray-100;
+    }
+  }
+
+  &__pay_with_popover_caption {
+    @include p-3;
+    @include text-base;
+    @include font-medium;
+    @include text-gray-600;
+
+    margin-bottom: -10px;
+  }
+
+  &__pay_with_popover_credit_or_debit_card {
+    @include cursor-pointer;
+    @include p-3;
+    @include text-base;
+    @include font-light;
+    @include text-gray-600;
+    @include rounded-lg;
+
+    &:hover {
+      @include bg-gray-100;
+    }
+  }
+}

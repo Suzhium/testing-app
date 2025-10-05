@@ -1,0 +1,14 @@
+@import "@styles/utils/colors";
+
+.timer {
+    padding: 12px 16px;
+    background: $zora-star-background;
+    color: $gray-dark;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0.5px;
+
+    & > span {
+        font-weight: 600;
+    }
+}

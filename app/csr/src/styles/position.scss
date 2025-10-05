@@ -1,0 +1,15 @@
+@mixin static {
+  position: static;
+}
+@mixin fixed {
+  position: fixed;
+}
+@mixin absolute {
+  position: absolute;
+}
+@mixin relative {
+  position: relative;
+}
+@mixin sticky {
+  position: sticky;
+}

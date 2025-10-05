@@ -1,0 +1,498 @@
+@import "@styles/index";
+@import "@styles/utils/colors";
+
+.membership_upgrade_overview_desktop {
+  &__content {
+    @include mx-auto;
+    @include max-w-5xl;
+    @include flex;
+    @include flex-row;
+    @include gap-x-12;
+    @include justify-between;
+    @include px-10;
+    @include mt-32;
+
+    width: calc(100% - 72px);
+  }
+
+  &__navbar {
+    @include fixed;
+    @include z-20;
+    @include top-0;
+    @include left-0;
+    @include w-full;
+    @include h-16;
+    @include bg-gray-100;
+    @include flex;
+    @include px-10;
+    @include flex-row;
+    @include items-center;
+    @include shadow-md;
+    @include gap-x-5;
+  }
+  &__navbar_logo {
+    @include w-16;
+    @include h-16;
+  }
+  &__navbar_divider {
+    @include h-8;
+    border-right: 2px solid #d1d5db;
+  }
+
+  &__navbar_name {
+    @include text-lg;
+    @include font-bold;
+    @include text-gray-700;
+  }
+
+  &__plan {
+    @include flex-grow;
+  }
+  &__plan_header {
+    @include text-2xl;
+    @include font-bold;
+    @include text-gray-700;
+  }
+  &__plan_card {
+    @include bg-gray-100;
+    @include rounded-lg;
+    @include px-4;
+    @include py-4;
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+  }
+  &__plan_first_row {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+  }
+  &__plan_name {
+    @include text-base;
+    @include font-medium;
+    @include text-gray-800;
+  }
+  &__plan_price {
+    @include text-base;
+    @include font-medium;
+    @include text-gray-800;
+  }
+  &__plan_period {
+    @include text-sm;
+    @include font-light;
+    @include text-gray-600;
+    margin-top: -8px;
+  }
+  &__plan_pillars {
+    @include text-xs;
+    @include font-light;
+    @include text-gray-600;
+  }
+
+  &__payment_detail {
+    @include flex-grow;
+  }
+  &__promo {
+  }
+  &__promo_header {
+    @include text-2xl;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+  &__promo_group {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+    @include gap-x-2;
+  }
+  &__promo_input {
+    @include flex-grow;
+    @include px-4;
+    @include py-3;
+    @include text-base;
+    @include rounded-md;
+    @include border;
+    @include border-gray-400;
+    @include border-solid;
+  }
+  &__promo_message {
+    @include py-2;
+    @include text-sm;
+    @include font-light;
+    @include text-green-600;
+  }
+  &__promo_error {
+    @include py-2;
+    @include text-sm;
+    @include font-light;
+    @include text-red-600;
+  }
+  &__promo_button {
+    @include px-5;
+    @include text-base;
+    @include text-primary-500;
+    @include border;
+    @include border-solid;
+    @include border-primary-500;
+    @include rounded-full;
+    @include bg-gray-50;
+    @include cursor-pointer;
+    font-weight: 600;
+    transition: 0.3s;
+
+    &:hover {
+      background: $zora-star-background;
+      transition: 0.3s;
+    }
+  }
+  &__promo_button_disabled {
+    @include px-5;
+    @include font-light;
+    @include text-base;
+    @include text-gray-500;
+    @include border;
+    @include border-solid;
+    @include border-gray-500;
+    @include rounded-full;
+    @include bg-gray-50;
+    @include cursor-not-allowed;
+  }
+  &__price_details {
+    @include flex;
+    @include flex-col;
+    @include gap-y-3;
+  }
+  &__price_details_header {
+    @include text-2xl;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+  &__price_details_first_row {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+  }
+  &__price_details_plan_name {
+    @include text-base;
+    @include font-medium;
+    @include text-gray-900;
+  }
+  &__price_details_plan_price {
+    @include text-base;
+    @include font-normal;
+    @include text-gray-900;
+  }
+  &__price_details_plan_period {
+    @include text-sm;
+    @include font-light;
+    @include text-gray-600;
+    margin-top: -12px;
+  }
+  &__price_details_subtotal {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+  }
+  &__price_details_subtotal_label {
+    @include font-light;
+    @include text-gray-600;
+  }
+  &__price_details_subtotal_value {
+    @include font-light;
+    @include text-gray-600;
+  }
+  &__price_details_promo {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+  }
+  &__price_details_promo_label {
+    @include font-light;
+    @include text-gray-600;
+  }
+  &__price_details_promo_value {
+    @include font-light;
+    @include text-gray-600;
+  }
+  &__price_details_total {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+  }
+  &__price_details_total_label {
+    @include text-base;
+    @include font-medium;
+    @include text-gray-900;
+  }
+  &__price_details_total_value {
+    @include text-base;
+    @include font-medium;
+    @include text-gray-900;
+  }
+  &__payment_button {
+    @include w-full;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 600;
+  }
+  &__payment_button_disabled {
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    @include w-full;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    @include bg-gray-400;
+    @include cursor-not-allowed;
+  }
+}
+
+.membership_upgrade_overview_mobile {
+  &__navbar {
+    position: relative;
+    @include fixed;
+    @include z-20;
+    @include top-0;
+    @include left-0;
+    @include w-full;
+    @include h-16;
+    @include bg-gray-100;
+    @include flex;
+    @include flex-row;
+    @include justify-center;
+    @include items-center;
+    @include shadow-md;
+  }
+
+  &__back {
+    position: absolute;
+    left: 0;
+    left: 16px;
+    color: $gray-neutral;
+  }
+
+  &__navbar_name {
+    @include text-center;
+    @include font-medium;
+    @include text-gray-700;
+  }
+
+  &__content {
+    @include mt-20;
+    @include bg-white;
+    @include mx-auto;
+    @include w-full;
+    @include flex;
+    @include flex-col;
+  }
+
+  &__plan {
+    @include flex-grow;
+    @include p-5;
+  }
+  &__plan_header {
+    @include text-xl;
+    @include font-medium;
+    @include text-gray-700;
+  }
+  &__plan_card {
+    @include bg-gray-100;
+    @include rounded-lg;
+    @include px-4;
+    @include py-4;
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+  }
+  &__plan_first_row {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+  }
+  &__plan_name {
+    @include text-base;
+    @include font-medium;
+    @include text-gray-800;
+  }
+  &__plan_price {
+    @include text-base;
+    @include font-medium;
+    @include text-gray-800;
+  }
+  &__plan_period {
+    @include text-sm;
+    @include text-gray-600;
+    margin-top: -8px;
+  }
+  &__plan_pillars {
+    @include text-xs;
+    @include font-light;
+    @include text-gray-600;
+  }
+
+  &__promo {
+    @include flex-grow;
+    @include p-5;
+  }
+  &__promo_header {
+    @include text-xl;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+  &__promo_group {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+    @include gap-x-2;
+  }
+  &__promo_input {
+    @include flex-grow;
+    @include px-4;
+    @include py-3;
+    @include text-base;
+    @include rounded-md;
+    @include border;
+    @include border-gray-400;
+    @include border-solid;
+  }
+  &__promo_message {
+    @include py-2;
+    @include text-sm;
+    @include font-light;
+    @include text-green-600;
+  }
+  &__promo_error {
+    @include py-2;
+    @include text-sm;
+    @include font-light;
+    @include text-red-600;
+  }
+  &__promo_button {
+    @include px-5;
+    @include text-base;
+    @include text-primary-500;
+    @include border;
+    @include border-solid;
+    @include border-primary-500;
+    @include rounded-full;
+    @include bg-gray-50;
+    @include cursor-pointer;
+    font-weight: 600;
+
+    &:hover {
+      background: $zora-star-background;
+    }
+  }
+  &__promo_button_disabled {
+    @include px-5;
+    @include font-light;
+    @include text-base;
+    @include text-gray-500;
+    @include border;
+    @include border-solid;
+    @include border-gray-500;
+    @include rounded-full;
+    @include bg-gray-50;
+    @include cursor-not-allowed;
+  }
+  &__price_details {
+    @include p-5;
+    @include flex;
+    @include flex-col;
+    @include gap-y-3;
+    padding-bottom: 110px;
+  }
+  &__price_details_header {
+    @include text-xl;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+  &__price_details_first_row {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+  }
+  &__price_details_plan_name {
+    @include text-base;
+    @include font-medium;
+    @include text-gray-900;
+  }
+  &__price_details_plan_price {
+    @include text-base;
+    @include font-normal;
+    @include text-gray-900;
+  }
+  &__price_details_plan_period {
+    @include text-sm;
+    @include font-light;
+    @include text-gray-600;
+    margin-top: -12px;
+  }
+  &__price_details_subtotal {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+  }
+  &__price_details_subtotal_label {
+    @include text-gray-600;
+  }
+  &__price_details_subtotal_value {
+    @include text-gray-600;
+  }
+  &__price_details_promo {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+  }
+  &__price_details_promo_label {
+    @include font-light;
+    @include text-gray-600;
+  }
+  &__price_details_promo_value {
+    @include font-light;
+    @include text-gray-600;
+  }
+  &__price_details_total {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+  }
+  &__price_details_total_label {
+    @include text-base;
+    @include font-medium;
+    @include text-gray-900;
+  }
+  &__price_details_total_value {
+    @include text-base;
+    @include font-medium;
+    @include text-gray-900;
+  }
+  &__payment_action {
+    @include z-10;
+    @include fixed;
+    @include bottom-0;
+    @include left-0;
+    @include bg-white;
+    @include h-12;
+    @include px-5;
+    @include py-5;
+    @include border-gray-100;
+    @include border-solid;
+    border-top-width: 8px;
+    width: calc(100% - 40px);
+  }
+  &__payment_button {
+    @include w-full;
+  }
+  &__payment_button_disabled {
+    @include w-full;
+    @include bg-gray-400;
+    @include cursor-not-allowed;
+  }
+}
+
+.gray_gap {
+  @include bg-gray-100;
+  @include h-2;
+}

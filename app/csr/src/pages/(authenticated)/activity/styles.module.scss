@@ -1,0 +1,592 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/utils/breakpoints";
+@import "@styles/index";
+
+.desktop {
+  @include mx-auto;
+  @include px-4;
+  @include max-w-5xl;
+  @include lg {
+    @include max-w-5xl;
+  }
+  @include mt-14;
+
+  &__title {
+    color: $gray-dark;
+    font-size: 28px;
+    font-weight: 700;
+  }
+
+  &__container {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+    @include gap-x-4;
+    @include py-7;
+  }
+
+  &__sidebar {
+    @include flex-grow;
+    @include gap-y-2;
+    @include flex;
+    @include flex-col;
+    max-width: 170px;
+  }
+
+  &__sidebar_item {
+    @include text-gray-700;
+    @include text-base;
+    @include cursor-pointer;
+    @include font-normal;
+  }
+
+  &__sidebar_item_selected {
+    @include text-primary-500;
+    @include text-base;
+    @include cursor-pointer;
+    @include font-normal;
+  }
+
+  &__content {
+    @include flex-grow;
+    max-width: 1000px;
+  }
+
+  &__tabs {
+    @include flex;
+    @include flex-row;
+    @include border-0;
+    @include border-b;
+    @include border-solid;
+    @include border-gray-200;
+    @include gap-x-4;
+  }
+
+  &__tab_item {
+    @include px-8;
+    @include py-3;
+    @include cursor-pointer;
+    @include font-medium;
+    @include text-gray-400;
+    @include text-lg;
+  }
+
+  &__tab_item_selected {
+    @include px-8;
+    @include py-3;
+    @include cursor-pointer;
+    @include font-medium;
+    @include text-gray-700;
+    @include text-lg;
+    @include border-0;
+    @include border-b-2;
+    @include border-solid;
+    @include border-orange-500;
+  }
+
+  &__no_items {
+    @include text-center;
+    @include py-10;
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+    @include items-center;
+    max-width: 500px;
+    margin: 0 auto;
+
+    &_image {
+      width: 200px;
+      height: 200px;
+
+      img {
+        width: 100%;
+        height: 100%;
+        user-select: none;
+        pointer-events: none;
+      }
+    }
+
+    &_title {
+      @include font-semibold;
+      @include text-lg;
+      color: #46484d;
+    }
+
+    &_subtitle {
+      @include text-base;
+      color: #46484d;
+    }
+  }
+
+  &__items {
+    @include py-4;
+    @include flex;
+    @include flex-col;
+    @include gap-y-4;
+  }
+
+  &__load_more_container {
+    @include py-4;
+    @include w-full;
+    @include flex;
+    @include flex-row;
+    @include justify-center;
+  }
+
+  &__load_more {
+    all: unset;
+    @include cursor-pointer;
+    @include text-base;
+    @include text-gray-500;
+    @include px-10;
+    @include py-2;
+    &:hover {
+      @include text-gray-700;
+    }
+  }
+
+  &__load_more_ended {
+    all: unset;
+    @include text-base;
+    @include text-gray-400;
+  }
+
+  &__activity_card_skeleton {
+    @include bg-white;
+    @include px-4;
+    @include py-4;
+    @include rounded-md;
+  }
+
+  &__activity_card_skeleton_header {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+    @include items-center;
+  }
+
+  &__activity_card_skeleton_date {
+    @include text-base;
+    @include text-gray-500;
+    @include font-medium;
+  }
+
+  &__activity_card_skeleton_header_action {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-2;
+  }
+
+  &__activity_card_skeleton_see_detail_button {
+    all: unset;
+    @include cursor-pointer;
+  }
+
+  &__activity_card_skeleton_content_container {
+    @include flex;
+    @include flex-col;
+    @include gap-y-4;
+  }
+
+  &__activity_card_skeleton_estimation_container {
+    @include mt-5;
+    @include flex;
+    @include flex-row;
+    @include gap-x-2;
+    @include items-center;
+    @include py-2;
+    @include px-4;
+    @include bg-gray-100;
+    @include rounded-md;
+  }
+
+  &__activity_card_skeleton_content {
+    @include mt-4;
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+  }
+
+  &__activity_card_skeleton_content_image {
+    & img {
+      @include w-28;
+      @include h-28;
+      @include rounded-md;
+    }
+  }
+
+  &__activity_card_skeleton_content_details {
+    @include flex;
+    @include flex-col;
+    @include grow;
+  }
+
+  &__activity_card_skeleton_view_more_container {
+    @include flex;
+    @include flex-row;
+    @include justify-center;
+    @include items-center;
+    @include gap-x-2;
+    @include py-2;
+  }
+
+  &__activity_card_skeleton_view_more {
+    all: unset;
+    @include flex;
+    @include flex-row;
+    @include justify-center;
+    @include items-center;
+    @include gap-x-2;
+    @include py-2;
+    @include cursor-pointer;
+  }
+
+  &__activity_card_skeleton_divider {
+    @include border-0;
+    @include border-b;
+    @include border-solid;
+    @include border-gray-200;
+    @include my-1;
+  }
+
+  &__activity_card_skeleton_footer {
+    @include flex;
+    @include flex-col;
+    @include pt-4;
+    @include gap-y-3;
+  }
+
+  &__activity_card_skeleton_footer_totals {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+  }
+
+  &__activity_card_skeleton_footer_total_item {
+    @include text-base;
+    @include text-gray-500;
+    @include font-normal;
+  }
+
+  &__activity_card_skeleton_footer_total_price {
+    @include text-base;
+    @include text-gray-700;
+    @include font-medium;
+  }
+
+  &__activity_card_skeleton_footer_action {
+    @include flex;
+    @include flex-row;
+    @include justify-end;
+  }
+}
+
+.mobile {
+  @include mx-auto;
+  @include w-full;
+  @include mt-10;
+
+  &__title {
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+    @include items-center;
+    color: $gray-dark;
+    font-size: 28px;
+    font-weight: 700;
+    @include px-4;
+  }
+
+  &__container {
+    @include flex;
+    @include flex-col;
+    @include justify-between;
+    @include gap-x-4;
+    @include pt-3;
+    @include pb-7;
+  }
+
+  &__sidebar {
+    @include pt-5;
+    @include flex-grow;
+    @include gap-x-2_5;
+    @include flex;
+    @include flex-row;
+    overflow-x: scroll;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  &__sidebar_item {
+    @include text-gray-700;
+    @include text-base;
+    @include cursor-pointer;
+    @include font-normal;
+    @include py-1;
+    @include px-4;
+    @include bg-white;
+    @include rounded-lg;
+    @include border;
+    @include border-solid;
+    @include border-gray-300;
+  }
+
+  &__sidebar_item_selected {
+    @include text-primary-500;
+    @include text-base;
+    @include cursor-pointer;
+    @include font-normal;
+    @include py-1;
+    @include px-4;
+    @include bg-orange-50;
+    @include rounded-lg;
+    @include border;
+    @include border-solid;
+    @include border-primary-300;
+  }
+
+  &__content {
+    @include flex-grow;
+    max-width: 1000px;
+  }
+
+  &__tabs {
+    @include flex;
+    @include flex-row;
+    @include border-0;
+    @include border-b;
+    @include border-solid;
+    @include border-gray-200;
+  }
+
+  &__tab_item {
+    @include py-3;
+    @include cursor-pointer;
+    @include font-medium;
+    @include text-gray-400;
+    @include text-lg;
+    @include grow;
+    @include text-center;
+  }
+
+  &__tab_item_selected {
+    @include py-3;
+    @include cursor-pointer;
+    @include font-medium;
+    @include text-gray-700;
+    @include text-lg;
+    @include grow;
+    @include text-center;
+    @include border-0;
+    @include border-b-2;
+    @include border-solid;
+    @include border-orange-500;
+  }
+
+  &__no_items {
+    @include text-center;
+    @include px-4;
+    @include py-10;
+    @include flex;
+    @include flex-col;
+    @include gap-y-2;
+    @include items-center;
+    max-width: 375px;
+    margin: 0 auto;
+
+    &_image {
+      width: 200px;
+      height: 200px;
+
+      img {
+        width: 100%;
+        height: 100%;
+        user-select: none;
+        pointer-events: none;
+      }
+    }
+
+    &_title {
+      @include font-semibold;
+      font-size: 17px;
+      line-height: 130%;
+      letter-spacing: 0.5px;
+      color: #46484d;
+    }
+
+    &_subtitle {
+      @include text-base;
+      color: #46484d;
+    }
+  }
+
+  &__items {
+    @include py-4;
+    @include flex;
+    @include flex-col;
+    @include gap-y-4;
+    @include mx-4;
+  }
+
+  &__load_more_container {
+    @include py-4;
+    @include mb-5;
+    @include w-full;
+    @include flex;
+    @include flex-row;
+    @include justify-center;
+  }
+
+  &__load_more {
+    all: unset;
+    @include cursor-pointer;
+    @include text-base;
+    @include text-gray-500;
+    @include px-10;
+    @include py-2;
+    &:hover {
+      @include text-gray-700;
+    }
+  }
+
+  &__load_more_ended {
+    all: unset;
+    @include text-base;
+    @include text-gray-400;
+  }
+
+  &__activity_card_skeleton {
+    @include bg-white;
+    @include px-4;
+    @include py-4;
+    @include rounded-md;
+  }
+
+  &__activity_card_skeleton_header {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+    @include items-center;
+  }
+
+  &__activity_card_skeleton_date {
+    @include text-base;
+    @include text-gray-500;
+    @include font-medium;
+  }
+
+  &__activity_card_skeleton_header_action {
+    @include flex;
+    @include flex-row;
+    @include items-center;
+    @include gap-x-2;
+  }
+
+  &__activity_card_skeleton_see_detail_button {
+    all: unset;
+    @include cursor-pointer;
+  }
+
+  &__activity_card_skeleton_content_container {
+    @include flex;
+    @include flex-col;
+    @include gap-y-4;
+  }
+
+  &__activity_card_skeleton_content {
+    @include mt-4;
+    @include flex;
+    @include flex-row;
+    @include gap-x-4;
+  }
+
+  &__activity_card_skeleton_estimation_container {
+    @include mt-5;
+    @include flex;
+    @include flex-row;
+    @include gap-x-2;
+    @include items-center;
+    @include py-2;
+    @include px-4;
+    @include bg-gray-100;
+    @include rounded-md;
+  }
+
+  &__activity_card_skeleton_content_image {
+    & img {
+      @include w-28;
+      @include h-28;
+      @include rounded-md;
+    }
+  }
+
+  &__activity_card_skeleton_content_details {
+    @include flex;
+    @include flex-col;
+    @include grow;
+  }
+
+  &__activity_card_skeleton_view_more_container {
+    @include flex;
+    @include flex-row;
+    @include justify-center;
+    @include items-center;
+    @include gap-x-2;
+    @include py-2;
+  }
+
+  &__activity_card_skeleton_view_more {
+    all: unset;
+    @include flex;
+    @include flex-row;
+    @include justify-center;
+    @include items-center;
+    @include gap-x-2;
+    @include py-2;
+    @include cursor-pointer;
+  }
+
+  &__activity_card_skeleton_divider {
+    @include border-0;
+    @include border-b;
+    @include border-solid;
+    @include border-gray-200;
+    @include my-1;
+  }
+
+  &__activity_card_skeleton_footer {
+    @include flex;
+    @include flex-col;
+    @include pt-4;
+    @include gap-y-3;
+  }
+
+  &__activity_card_skeleton_footer_totals {
+    @include flex;
+    @include flex-row;
+    @include justify-between;
+  }
+
+  &__activity_card_skeleton_footer_total_item {
+    @include text-base;
+    @include text-gray-500;
+    @include font-normal;
+  }
+
+  &__activity_card_skeleton_footer_total_price {
+    @include text-base;
+    @include text-gray-700;
+    @include font-medium;
+  }
+
+  &__activity_card_skeleton_footer_action {
+    @include flex;
+    @include flex-row;
+    @include justify-end;
+  }
+}

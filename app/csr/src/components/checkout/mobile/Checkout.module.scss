@@ -1,0 +1,266 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/index";
+
+.addressModal {
+  position: relative;
+  padding: 32px;
+  height: 90%;
+  &__header {
+    display: flex;
+    justify-content: flex-end;
+    background: $gray-neutral-2;
+    @include -mx-4;
+    @include -mt-5;
+    @include py-4;
+    @include px-4;
+
+    & > span {
+      margin-top: 4px;
+      margin-left: auto;
+      margin-right: auto;
+      color: $gray-dark;
+      font-size: 17px;
+      font-weight: 600;
+    }
+
+    & > svg {
+      margin-top: -1px;
+      color: $gray-neutral;
+    }
+  }
+
+  &__header1 {
+    display: flex;
+    justify-content: flex-end;
+    background: $gray-neutral-2;
+    @include -mx-4;
+    margin-top: -2.55rem;
+    @include py-4;
+    @include px-4;
+    align-items: center;
+
+    & > span {
+      margin-top: 4px;
+      margin-left: auto;
+      margin-right: auto;
+      color: $gray-dark;
+      font-size: 17px;
+      font-weight: 600;
+    }
+
+    & > svg {
+      margin-top: -1px;
+      color: $gray-neutral;
+    }
+  }
+
+  &__footer {
+    border-top: 1px solid $gray-lightest;
+    padding: 32px 0 10px;
+    background: $white;
+    margin-top: auto;
+    width: 100%;
+
+    & > button {
+      @include primary-button;
+      width: 100%;
+      font-size: 16px;
+      padding: 12px 0;
+    }
+  }
+
+  &__list {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.addressList {
+  margin-top: 20px;
+  margin-bottom: 60px;
+
+  &__footer {
+      background: $white;
+      margin: 0 -16px;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+      padding: 16px;
+      box-sizing: border-box;
+      box-shadow: 0px -4px 8px 2px rgba(0, 20, 46, 0.05);
+
+  }
+  &__addButton {
+    @include flex;
+    @include items-center;
+    @include justify-center;
+    @include flex-row;
+    @include text-center;
+    @include gap-x-2;
+    @include mt-2;
+    @include font-medium;
+    @include text-base;
+    @include border;
+    @include border-primary-500;
+  }
+
+  &__empty {
+    height: calc(100vh - 125px);
+    min-height: 200px;
+    @include flex;
+    @include items-center;
+    @include justify-center;
+    @include flex-col;
+    @include w-full;
+    @include text-center;
+    @include gap-x-2;
+    @include mt-2;
+    @include text-gray-500;
+    @include text-base;
+     
+  }
+}
+
+.option {
+  margin-top: 20px;
+  padding-bottom: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  &:not(:last-child) {
+    border-bottom: 1px solid $gray-lightest;
+  }
+
+  &__radio {
+    align-self: flex-start;
+    margin-top: 8px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 1px solid $gray-neutral-3;
+    flex-shrink: 0;
+  }
+
+  &__active {
+    border: 5px solid $zora-star;
+    width: 12px;
+    height: 12px;
+    flex-shrink: 0;
+  }
+
+  &__detail {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &__name {
+    color: $gray-dark;
+    font-weight: 600;
+    font-size: 16px;
+  }
+
+  &__postalCode {
+    color: $gray-neutral;
+    font-size: 13px;
+  }
+
+  &__address {
+    line-height: 150%;
+    display: block;
+    margin-top: 5px;
+    color: $gray-dark;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+  }
+
+  &__edit {
+    margin-left: auto;
+    border: none;
+    background: none;
+    color: $zora-star;
+    font-weight: 600;
+  }
+
+  &__default {
+    color: $zora-star;
+    background: $zora-star-background;
+    width: fit-content;
+    display: block;
+    margin-top: 10px;
+    padding: 2px 4px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 135%; 
+    letter-spacing: 0.4px;
+  }
+}
+
+.checkout {
+  &__address_modal_container {
+    padding: 21px 16px 0;
+  }
+
+  &__header {
+    background: $gray-neutral-2;
+    padding: 16px;
+    display: flex;
+
+    & > svg {
+      color: $gray-neutral;
+    }
+
+    & > span {
+      @include pt-1;
+      margin: 0 auto;
+      color: $gray-dark;
+      font-size: 17px;
+      font-weight: 600;
+    }
+  }
+
+  &__footer {
+    padding: 20px 16px;
+    position: fixed;
+    bottom: 0;
+    width: calc(100% - 32px);
+    background: $white;
+    box-shadow: 0px -4px 8px 2px rgba(0, 20, 46, 0.05);
+  }
+
+  &__total {
+    display: flex;
+    justify-content: space-between;
+    color: $gray-dark;
+    font-size: 15px;
+  }
+
+  &__price {
+    font-size: 17px;
+    font-weight: 600;
+  }
+
+  &__continueButton {
+    @include primary-button;
+    font-size: 15px;
+    padding: 12px 0;
+    margin-top: 16px;
+    width: 100%;
+  }
+
+  &__total_container {
+    @include flex;
+    @include flex-col;
+    @include items-end;
+  }
+
+  &__total_discount {
+    @include font-normal;
+    color: $zora-star;
+    font-size: 14px;
+  }
+}

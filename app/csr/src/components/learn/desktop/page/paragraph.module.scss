@@ -1,0 +1,28 @@
+@import '@styles/utils/colors';
+@import '@styles/utils/mixins';
+
+.paragraph {
+    margin-top: 26px;
+    width: 43vw;
+    &__title {
+        color: $gray-dark;
+        font-weight: 600;
+        font-size: 20px;
+    }
+
+    &__description {
+        margin-top: 12px;
+        color: $gray-dark;
+        font-size: 16px;
+    }
+
+    &__image {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 24px;
+        width: 359px;
+        height: auto;
+    }
+    
+}

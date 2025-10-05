@@ -1,0 +1,26 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/breakpoints";
+
+.referEmployer {
+    padding: 60px 76px;
+
+    @media (max-width: $tablet) {
+        padding: 16px;
+    }
+    &__header {
+        display: flex;
+        gap: 16px;
+        align-items: center;
+        margin-bottom: 24px;
+
+        & > a {
+            color: $gray-neutral;
+        }
+
+        & > span {
+            color: $gray-dark;
+            font-size: 28px;
+            font-weight: 700;
+        }
+    }
+}

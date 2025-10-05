@@ -1,0 +1,240 @@
+/* This file is currently used as config file by Tailwind CSS. Don't change this .css file into .scss file as it is not yet supported by Tailwind. */
+
+@import "tailwindcss";
+
+@plugin "tailwindcss-animate";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: var(--color-neutral-n0);
+  --foreground: var(--color-neutral-n800);
+  --desktop-header-height: 80px;
+}
+
+@theme {
+  /* Breakpoints, taken from app/csr/src/styles/utils/breakpoints.scss */
+  --breakpoint-\*: initial;
+
+  /* Don't use xs, sm, md, lg, and xl. Instead use tablet, desktop, and desktop-lg */
+  --breakpoint-xs: 0rem;
+  --breakpoint-sm: 36rem; /* 576px / 16 */
+  --breakpoint-md: 48.0625rem; /* 769px */
+  --breakpoint-lg: 64rem; /* 1024px / 16 */
+  --breakpoint-xl: 80rem; /* 1280px / 16 */
+
+  --breakpoint-tablet: 48rem; /* 768px / 16 */
+  --breakpoint-desktop: 64rem; /* 1024px / 16 */
+  --breakpoint-desktop-lg: 80rem; /* 1280px / 16 */
+
+  --color-background: var(--color-neutral-n0);
+  --color-foreground: var(--color-neutral-n800);
+  --color-red: #cc2929;
+
+  /* Exported color tokens from Figma */
+  --color-neutral-n950: #17181a;
+  --color-neutral-n900: #2e3033;
+  --color-neutral-n800: #46484d;
+  --color-neutral-n700: #6a6c73;
+  --color-neutral-n600: #989ca6;
+  --color-neutral-n550: #b7bbc7;
+  --color-neutral-n500: #d5d9e4;
+  --color-neutral-n400: #e4e8f2;
+  --color-neutral-n300: #edf0f7;
+  --color-neutral-n200: #f5f6fa;
+  --color-neutral-n100: #f7f8fa;
+  --color-neutral-n0: #ffffff;
+  --color-primary-p950: #4d1000;
+  --color-primary-p900: #661e0a;
+  --color-primary-p800: #80270f;
+  --color-primary-p700: #a63719;
+  --color-primary-p600: #cc431f;
+  --color-primary-p500: #fe5d33;
+  --color-primary-p400: #fa977d;
+  --color-primary-p300: #fcb7a4;
+  --color-primary-p200: #fcd5ca;
+  --color-primary-p100: #ffebe5;
+  --color-primary-p50: #fff5f2;
+  --color-secondary-s950: #334683;
+  --color-secondary-s900: #3a5097;
+  --color-secondary-s800: #415aa9;
+  --color-secondary-s700: #a4b2dc;
+  --color-secondary-s600: #a4b2dc;
+  --color-secondary-s400: #a0c0ff;
+  --color-secondary-s300: #bad1ff;
+  --color-secondary-s200: #d3e2ff;
+  --color-secondary-s100: #edf3ff;
+  --color-system-success-500: #30b224;
+  --color-system-success-400: #87d680;
+  --color-system-success-100: #def5dc;
+  --color-system-danger-500: #cc2929;
+  --color-system-danger-400: #f77c7c;
+  --color-system-danger-100: #fac3c3;
+  --color-system-danger-50: #fce5e5;
+  --color-system-warning-500: #ffd43c;
+  --color-system-warning-400: #f7dd7c;
+  --color-system-success-800: #0e5c07;
+  --color-system-danger-800: #991212;
+  --color-system-warning-600: #e0bb34;
+  --color-background-bgn100: #eee8ee;
+  --color-background-bgn50: #f9f7f9;
+  --color-background-bgp100: #fff0ed;
+  --color-background-bgp150: #ffe7e1;
+  --color-background-bgs800: var(--color-secondary-s800);
+  --color-background-bgs200: #d3e2ff;
+  --color-background-bgs-100: #edf3ff;
+  --color-ui-color--primary: #6750a3;
+
+  /**
+   * Color tokens, taken from app/csr/src/styles/utils/colors.scss
+   * Whenever possible, this should only act as an alias for the Figma tokens.
+   * The Figma tokens are the source of truth for the design system.
+   */
+  /* --color-zora-star: var(--color-primary-p500);
+  --color-zora-star-disabled: var(--color-primary-p400);
+  --color-zora-star-dark: #fe491a;
+  --color-zora-star-darker: #fd3501;
+  --color-zora-star-darkest: #cc431f;
+  --color-zora-star-light: #feb8a5;
+  --color-zora-star-lighter: #ffe0d9;
+  --color-zora-star-lightest: var(--color-primary-p50);
+  --color-zora-star-background: var(--color-primary-p100);
+  --color-zora-peach: var(--color-background-bgp150);
+  --color-zora-peach-dark: #ffd3c8;
+  --color-zora-peach-darker: #ffbeae;
+  --color-zora-peach-light: var(--color-background-bgp100);
+  --color-zora-peach-background: var(--color-primary-p200);
+  --color-slate-blue: var(--color-secondary-s800);
+  --color-slate-blue-dark: var(--color-secondary-s900);
+  --color-slate-blue-darker: #334683;
+  --color-slate-blue-light: #a4b2dc;
+  --color-slate-blue-lighter: #d6dcef;
+  --color-sky-blue: #d3e2ff;
+  --color-sky-blue-dark: #bad1ff;
+  --color-sky-blue-darker: #a0c0ff;
+  --color-sky-blue-light: #edf3ff;
+  --color-lavender: #d1c4eb;
+  --color-lavender-dark: #c2b1e5;
+  --color-lavender-darker: #b39ede;
+  --color-lavender-light: #e0d7f1;
+  --color-lavender-lighter: #efeaf8;
+  --color-zora-black: #2f2f2f;
+  --color-zora-black-light: #636363;
+  --color-zora-black-lighter: #979797;
+  --color-zora-black-lightest: #cbcbcb;
+  --color-gray: #eee8ee;
+  --color-gray-dark: var(--color-neutral-n800);
+  --color-gray-darker: var(--color-neutral-n900);
+  --color-gray-neutral: var(--color-neutral-n700);
+  --color-gray-neutral-2: var(--color-neutral-n100);
+  --color-gray-neutral-3: var(--color-neutral-n600);
+  --color-gray-neutral-4: var(--color-neutral-n400);
+  --color-gray-neutral-5: var(--color-neutral-n550);
+  --color-gray-light: var(--color-background-bgn50);
+  --color-gray-lighter: var(--color-neutral-n200);
+  --color-gray-lightest: var(--color-neutral-n500);
+  --color-gray-background: var(--color-neutral-n300);
+  --color-red: #cc2929;
+  --color-black: #000;
+  --color-white: #fff;
+  --color-warning-dark: #f7dd7c;
+  --color-warning: #e0bb34;
+  --color-warning-light: #fcf2ca;
+  --color-danger-light: #fce5e5;
+  --color-danger: #f77c7c;
+  --color-danger-dark: #cc2929;
+  --color-success-dark: var(--color-system-success-500);
+  --color-success: #87d680;
+  --color-success-light: #def5dc; */
+
+  /* Effect styles from Figma */
+  --shadow: 0px 4px 10px rgba(164, 168, 178, 0.15);
+  --shadow-neutral: 0px 4px 8px rgba(106, 108, 115, 0.12);
+  --shadow-primary: 0px 4px 20px rgba(102, 30, 10, 0.08);
+  --shadow-top: 0px -4px 8px rgba(70, 72, 77, 0.05);
+
+  /* Color tokens, from ShadcnUI */
+  --color-popover: var(--color-neutral-n0);
+  --color-popover-foreground: var(--color-neutral-n800);
+  --color-primary: var(--color-primary-p500);
+  --color-primary-foreground: var(--color-neutral-n0);
+  --color-secondary: var(--color-neutral-n0);
+  --color-secondary-foreground: var(--color-primary-p500);
+  --color-accent: var(--color-neutral-n300);
+  --color-accent-foreground: var(--color-neutral-n800);
+  --color-border: var(--color-neutral-n500);
+  --color-input: var(--color-neutral-n500);
+  --color-ring: var(--color-neutral-n500);
+  --color-muted-foreground: var(--color-neutral-n600);
+
+  --font-sans: var(--font-inter);
+
+  /* Animation */
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+
+  @keyframes accordion-down {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--radix-accordion-content-height);
+    }
+  }
+
+  @keyframes accordion-up {
+    from {
+      height: var(--radix-accordion-content-height);
+    }
+    to {
+      height: 0;
+    }
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    font-family: "Inter", sans-serif;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 8px; /* Adjust the width of the scrollbar */
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent; /* Make the track transparent */
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.2); /* Subtle color for the scrollbar thumb */
+    border-radius: 4px; /* Rounded corners for the thumb */
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.4); /* Slightly darker on hover */
+  }
+
+  /* For Firefox */
+  .custom-scrollbar {
+    scrollbar-width: thin; /* Thin scrollbar */
+    scrollbar-color: rgba(0, 0, 0, 0.2) transparent; /* Thumb and track colors */
+  }
+}
+
+/* Embla Carousel Utilities */
+@layer utilities {
+  .carousel .is-in-view:not(.is-snapped) {
+    @apply opacity-60;
+  }
+}

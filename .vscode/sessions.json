@@ -1,0 +1,46 @@
+{
+  "$schema": "https://cdn.statically.io/gh/nguyenngoclongdev/cdn/main/schema/v10/terminal-keeper.json",
+  "theme": "tribe",
+  "active": "default",
+  "activateOnStartup": true,
+  "keepExistingTerminals": false,
+  "sessions": {
+    "default": [
+      [
+        {
+          "name": "Server SSR",
+          "icon": "server-process",
+          "color": "terminal.ansiGreen",
+          "autoExecuteCommands": false,
+          "focus": true,
+          "commands": [
+            "cd app/ssr",
+            "rm -rf .next",
+            "pnpm install",
+            "pnpm dev"
+          ]
+        },
+        {
+          "name": "Server CSR",
+          "icon": "server-process",
+          "color": "terminal.ansiGreen",
+          "autoExecuteCommands": false,
+          "commands": [
+            "cd app/csr",
+            "pnpm install",
+            "pnpm dev"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "Git",
+          "icon": "git-branch",
+          "color": "terminal.ansiCyan",
+          "autoExecuteCommands": false,
+          "commands": []
+        }
+      ]
+    ]
+  }
+}

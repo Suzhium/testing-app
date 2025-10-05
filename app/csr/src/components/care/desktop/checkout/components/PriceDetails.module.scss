@@ -1,0 +1,140 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/utils/breakpoints";
+@import "@styles/index";
+
+.priceDetails {
+  width: 524px;
+
+  &__title {
+    display: block;
+    margin-top: 40px;
+    color: $gray-dark;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 130%;
+    letter-spacing: 0.5px;
+  }
+
+  &__button {
+    width: 100%;
+    margin-top: 32px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 150%;
+    letter-spacing: 1px;
+    padding: 12px 0;
+    @include primary-button;
+  }
+}
+
+.promo {
+  &__title {
+    color: $gray-dark;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 130%;
+    letter-spacing: 0.5px;
+  }
+
+  &__field {
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  &__input {
+    border-radius: 4px;
+    border: 1px solid $gray-lightest;
+    background: $white;
+    padding: 14px 16px;
+    flex-grow: 1;
+    font-size: 16px;
+    box-sizing: border-box;
+  }
+
+  &__button {
+    @include secondary-button;
+    padding: 12px 16px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 150%;
+    letter-spacing: 1px;
+  }
+
+  &__caption {
+    padding: 10px;
+    color: $gray-dark;
+    font-size: 12px;
+  }
+}
+
+.calculation {
+  margin-top: 20px;
+
+  &__numbers {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid $gray-lightest;
+  }
+
+  &__cost {
+    display: flex;
+    justify-content: space-between;
+    color: $gray-dark;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0.5px;
+  }
+
+  &__discount {
+    display: flex;
+    justify-content: space-between;
+    color: $zora-star;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0.5px;
+  }
+
+  &__total {
+    margin-top: 16px;
+    display: flex;
+    justify-content: space-between;
+
+    & > span {
+      color: $gray-darker;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 130%;
+      letter-spacing: 0.5px;
+    }
+  }
+
+  &__final {
+    display: flex;
+    flex-direction: column;
+
+    &Price {
+      color: $gray-darker;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 130%;
+      letter-spacing: 0.5px;
+      text-align: right;
+    }
+
+    &Discount {
+      color: $zora-star;
+      font-size: 14px;
+      line-height: 140%;
+      letter-spacing: 0.5px;
+    }
+  }
+}
+
+
+

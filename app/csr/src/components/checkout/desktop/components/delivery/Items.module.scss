@@ -1,0 +1,86 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/utils/breakpoints";
+@import "@styles/index";
+
+.items {
+  margin-top: 40px;
+
+  &__header {
+    color: $gray-dark;
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  &__container {
+    margin-top: 20px;
+    background: $gray-neutral-2;
+    border-radius: 8px;
+    padding: 16px;
+  }
+}
+
+.item {
+  display: flex;
+  gap: 20px;
+
+  &__bordered {
+    margin-bottom: 20px;
+    border-bottom: 1px solid $gray-lightest;
+    padding-bottom: 20px;
+  }
+
+  &__image {
+    background: $white;
+    border-radius: 8px;
+    padding: 12px;
+    & > img {
+      width: 50px;
+      height: 40px;
+    }
+  }
+
+  &__detail {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__title {
+    color: $gray-dark;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  &__quantity {
+    color: $gray-neutral;
+    font-size: 16px;
+  }
+
+  &__pricing {
+    margin-left: auto;
+    display: flex;
+    flex-direction: column;
+    @include text-right;
+  }
+
+  &__discountedPrice {
+    color: $gray-dark;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  &__originalPrice {
+    color: $gray-neutral-3;
+    font-size: 14px;
+    text-decoration: line-through;
+    line-height: 140%;
+  }
+
+  &__border {
+    margin: 20px;
+    border-color: $gray-lightest;
+    color: $gray-lightest;
+    background-color: $gray-lightest;
+  }
+}

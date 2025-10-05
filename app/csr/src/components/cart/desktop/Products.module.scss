@@ -1,0 +1,75 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/utils/breakpoints";
+@import "@styles/index";
+
+.products {
+  background: $white;
+  padding: 20px 24px;
+  border: 1px solid $gray-neutral-4;
+  background: $white;
+  @include rounded-lg;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    width: calc(100% - 60px);
+    @media (min-width: 872px) {
+      width: calc(100% - 40px);
+    }
+    @include bg-red-300;
+    @include p-5;
+    @include bg-white;
+    @include border;
+    @include border-solid;
+    @include rounded-lg;
+    @include border-gray-200;
+  }
+
+  &__items {
+    color: $gray-dark;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  &__clear {
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    color: $zora-star;
+    font-weight: 600;
+    font-size: 16px;
+  }
+
+  &__title {
+    color: $gray-dark;
+    font-size: 16px;
+    font-weight: 600;
+  }
+}
+
+.freeShipping {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 16px;
+  background: $gray-neutral-2;
+
+  &__description {
+    margin-bottom: 16px;
+    color: $gray-dark;
+    font-size: 16px;
+    display: block;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &__price {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+    color: $gray-dark;
+    font-size: 14px;
+  }
+}

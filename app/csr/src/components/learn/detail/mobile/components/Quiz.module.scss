@@ -1,0 +1,39 @@
+@import '@styles/utils/colors';
+@import '@styles/utils/mixins';
+
+.quiz {
+    margin-top: 24px;
+
+    &__question {
+        color: $gray-dark;
+        font-size: 17px;
+        font-weight: 600;
+        text-align: center;
+        width: 100%;
+        display: block;
+    }
+
+    &__answers {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    &__choice {
+        color: $gray-dark;
+        font-size: 15px;
+        border: 2px solid $gray-lightest;
+        border-radius: 8px;
+        padding: 12px 8px;
+        text-align: center;
+        transition: 0.3s;
+    }
+
+    &__selected {
+        border: 2px solid $zora-star-disabled;
+        background: $zora-star-background;
+        transition: 0.3s;
+    }
+    
+}

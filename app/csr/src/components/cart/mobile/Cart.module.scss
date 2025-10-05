@@ -1,0 +1,237 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/index";
+
+.cart {
+  background: $gray-neutral-2;
+  &__header {
+    padding: 16px;
+    background: $gray-neutral-2;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    position: fixed;
+    width: 100%;
+    box-sizing: border-box;
+    top: 0;
+    box-shadow: 0px 4px 8px 2px rgba(0, 20, 46, 0.05);
+
+    & > svg {
+      color: $gray-neutral;
+    }
+
+    & > span {
+      color: $gray-dark;
+      font-size: 24px;
+      font-weight: 700;
+    }
+  }
+
+  &__cost {
+    @include bg-white;
+    @include mt-5;
+    @include mx-4;
+    @include p-4;
+    border-radius: 12px;
+    border: 1px solid $gray-neutral-4;
+
+    &Item {
+      color: $gray-dark;
+      font-size: 15px;
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+  }
+
+  &__total {
+    padding-top: 20px;
+    border-top: 1px solid $gray-lightest;
+    color: $gray-darker;
+    display: flex;
+    font-size: 17px;
+    font-weight: 600;
+    justify-content: space-between;
+  }
+
+  &__empty_container {
+    @include px-10;
+    @include py-32;
+    @include mx-auto;
+    @include flex;
+    @include items-center;
+    @include flex-col;
+    @include gap-y-6;
+    @include h-full;
+  }
+
+  &__empty_image {
+    width: 240px;
+    height: 240px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      user-select: none;
+      pointer-events: none;
+    }
+  }
+
+  &__empty_title {
+    @include text-2xl;
+    @include font-semibold;
+    @include text-gray-700;
+  }
+
+  &__empty_subtitle {
+    @include text-gray-700;
+    @include text-center;
+  }
+
+  &__empty_button {
+    @include primary-button;
+    @include text-base;
+    @include font-semibold;
+    @include py-2_5;
+    @include px-10;
+  }
+}
+
+.items {
+  @include bg-white;
+  @include mx-4;
+  margin-top: 84px;
+  border-radius: 12px;
+  border: 1px solid $gray-neutral-4;
+  padding: 24px 16px;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__title {
+    color: $gray-dark;
+    font-size: 17px;
+    font-weight: 600;
+  }
+
+  &__clearButton {
+    color: $zora-star;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    background: none;
+  }
+
+  &__divider {
+    @include -mx-8;
+    @include h-2;
+    @include bg-gray-100;
+
+    border: none;
+  }
+}
+
+.footer {
+  @include my-0;
+  @include px-4;
+  top: 0;
+  bottom: 0;
+
+  position: sticky;
+  background-color: $white;
+  box-shadow: 0px -4px 8px 2px rgba(0, 20, 46, 0.05);
+  height: fit-content;
+
+  padding: 20px 16px;
+
+  &__total {
+    display: flex;
+    justify-content: space-between;
+    color: $gray-dark;
+  }
+
+  &__text {
+    font-size: 15px;
+  }
+
+  &__price {
+    font-size: 17px;
+    font-weight: 600;
+  }
+
+  &__button {
+    @include primary-button;
+    font-size: 15px;
+    padding: 12px 0;
+    width: 100%;
+    margin-top: 16px;
+  }
+}
+
+.pricing {
+  background: $white;
+  padding: 24px;
+  border: 1px solid $gray-neutral-4;
+  background: $white;
+  border-radius: 12px;
+  height: fit-content;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 10px;
+
+  // width: 33%;
+  @media (min-width: 872px) {
+    // width: unset;
+    width: 30%;
+  }
+
+  &__calculation {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 16px;
+  }
+
+  &__discount {
+    color: $zora-star;
+  }
+
+  &__cost {
+    color: $gray-dark;
+  }
+
+  &__button {
+    @include primary-button;
+    font-size: 16px;
+    width: 100%;
+    padding: 12px 0;
+    margin-top: 32px;
+  }
+
+  &__weAccept {
+    display: block;
+    margin-top: 20px;
+    color: $gray-darker;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 130%;
+  }
+
+  &__paymentMethods {
+    margin-top: 14px;
+    display: flex;
+    gap: 10px;
+
+    & > img {
+      width: 35px;
+      @media (min-width: 872px) {
+        width: 46px;
+      }
+      height: auto;
+      object-fit: cover;
+    }
+  }
+}

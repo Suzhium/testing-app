@@ -1,0 +1,60 @@
+@import '@styles/utils/mixins';
+@import '@styles/utils/colors';
+
+.filters {
+    margin-top: 23px;
+
+    .lifeStage {
+        overflow: auto;
+        white-space: nowrap;
+        -ms-overflow-style: none;  
+        scrollbar-width: none;
+        border-bottom: 1px solid $gray-neutral-4;
+        margin: -16px;
+        padding: 16px 16px 0;
+        margin-bottom: 16px;
+
+        &__item {
+            cursor: pointer;
+            display: inline-block;
+            padding: 12px 16px 10px;
+            color: $gray-neutral;
+            font-size: 13px;
+            font-weight: 600;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        &__active {
+            color: $gray-dark;
+            border-bottom: 2px solid $zora-star;
+        }
+    }
+
+    .productType {
+        margin-top: 20px;
+        overflow: auto;
+        white-space: nowrap;
+        -ms-overflow-style: none;  
+        scrollbar-width: none;
+        display: flex;
+        gap: 12px;
+
+        &__item {
+            transition: 0.3s;
+            cursor: pointer;
+            display: inline-block;
+            padding: 6px 12px;
+            color: $gray-neutral; 
+            font-size: 13px; 
+            border-radius: 8px;
+            border: 1px solid $gray-lightest;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        &__active {
+            transition: 0.3s;
+            color: $zora-star;
+            border: 1px solid $zora-star;
+        }
+    }
+}

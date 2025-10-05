@@ -1,0 +1,46 @@
+@import "@styles/utils/colors";
+@import "@styles/utils/mixins";
+@import "@styles/utils/breakpoints";
+@import "@styles/index";
+
+.services {
+  margin-top: 12px;
+  margin-bottom: 48px;
+  background: $white;
+  padding: 20px 24px;
+  border: 1px solid $gray-neutral-4;
+  background: $white;
+  @include rounded-lg;
+
+  width: 85%;
+  @media (min-width: 872px) {
+    width: unset;
+  }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 24px;
+  }
+
+  &__items {
+    color: $gray-dark;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  &__clear {
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    color: $zora-star;
+    font-weight: 600;
+    font-size: 16px;
+  }
+
+  &__title {
+    color: $gray-dark;
+    font-size: 16px;
+    font-weight: 600;
+  }
+}
